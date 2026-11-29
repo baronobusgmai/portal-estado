@@ -44,8 +44,9 @@
     function render() {
       if (!R) return;
       const data = hasData(), est = R.estado;
-      $("#e-estado").textContent = est === "sin_datos" ? "Sin resultados aún" : est === "provisional" ? "Escrutinio provisional" : "Escrutinio definitivo";
-      $("#e-estado").className = "estado " + est;
+      const unverified = data && R.escrutado == null && est === "provisional";
+      $("#e-estado").textContent = est === "sin_datos" ? "Sin resultados aún" : unverified ? "Datos sin verificar (sin % escrutado)" : est === "provisional" ? "Escrutinio provisional" : "Escrutinio definitivo";
+      $("#e-estado").className = "estado " + (unverified ? "sin_datos" : est);
       $("#livedot").className = "live" + (est === "provisional" ? " on" : "");
       $("#e-sub").textContent = data ? `Fuente: ${R.fuente || "—"}` : "Los colegios cierran a las 20:00; el Ministerio del Interior publica los primeros resultados desde las 21:00.";
       $("#e-esc").textContent = R.escrutado == null ? "—" : fmt(R.escrutado) + " %";
@@ -160,7 +161,12 @@
           el("b", {}, party[id].siglas), el("input", { "data-p": id, "data-f": "escanos", type: "number", min: 0, max: 350, placeholder: "esc." }),
           el("input", { "data-p": id, "data-f": "pct", type: "number", step: "any", min: 0, max: 100, placeholder: "% voto" })))),
         el("label", { class: "paste" }, "O pega texto:", el("textarea", { id: "f-txt", rows: 2, placeholder: "PP 137, PSOE 121, Vox 33, Sumar 31 …" })),
-        el("div", { class: "arow" }, el("button", { class: "chip on", id: "f-save" }, "Guardar y publicar"), el("span", { id: "f-msg", class: "vs" })));
+        el("div", { class: "arow" }, el("button", { class: "chip on", id: "f-save" }, "Guardar y publicar"),
+          el("button", { class: "chip", id: "f-reset", style: "border-color:#b3261e;color:#ff8a80" }, "Vaciar resultados"), el("span", { id: "f-msg", class: "vs" })));
+      $("#f-reset").addEventListener("click", async () => {
+        if (!confirm("¿Vaciar TODOS los resultados cargados y volver a «sin datos»?")) return;
+        const r = await fetch("/api/results", { method: "POST", headers: HDR({ "Content-Type": "application/json" }), body: JSON.stringify({ reset: true }) });
+        $("#f-msg").textContent = r.ok ? "✓ Vaciado" : "✗ " + r.status; load(); });
       $("#f-save").addEventListener("click", async () => {
         const body = { estado: $("#f-est").value, fuente: $("#f-src").value, texto: $("#f-txt").value, partidos: {} };
         if ($("#f-esc").value) body.escrutado = $("#f-esc").value; if ($("#f-par").value) body.participacion = $("#f-par").value;
