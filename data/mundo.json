@@ -1,0 +1,476 @@
+{
+ "nota": "Cargos según Wikipedia y prensa a 29-nov-2026; población aproximada (millones). Puede haber errores: contrastar con la web oficial. Israel y España en transición de gobierno. Israel es potencia nuclear no declarada (no incluida en 'Nuclear').",
+ "orgs": {
+  "ONU-P5": "Miembros permanentes del Consejo de Seguridad",
+  "G7": "Grupo de los Siete",
+  "G20": "Grupo de los Veinte",
+  "OTAN": "Alianza Atlántica",
+  "BRICS": "BRICS (miembros plenos)",
+  "UE": "Unión Europea",
+  "Nuclear": "Potencias nucleares declaradas"
+ },
+ "paises": [
+  {
+   "id": "us",
+   "nombre": "Estados Unidos",
+   "region": "América",
+   "capital": "Washington D. C.",
+   "sistema": "República presidencialista federal",
+   "jefe_estado": "Donald Trump (presidente y jefe de Gobierno)",
+   "gobierno": "JD Vance (vicepresidente)",
+   "poblacion_m": 340,
+   "orgs": [
+    "ONU-P5",
+    "G7",
+    "G20",
+    "OTAN",
+    "Nuclear"
+   ],
+   "web": "https://www.whitehouse.gov",
+   "wiki": "https://es.wikipedia.org/wiki/Estados_Unidos",
+   "verificar": ""
+  },
+  {
+   "id": "cn",
+   "nombre": "China",
+   "region": "Asia",
+   "capital": "Pekín",
+   "sistema": "República popular de partido único",
+   "jefe_estado": "Xi Jinping (presidente y secretario general del PCCh)",
+   "gobierno": "Li Qiang (primer ministro)",
+   "poblacion_m": 1410,
+   "orgs": [
+    "ONU-P5",
+    "G20",
+    "BRICS",
+    "Nuclear"
+   ],
+   "web": "https://english.www.gov.cn",
+   "wiki": "https://es.wikipedia.org/wiki/China",
+   "verificar": ""
+  },
+  {
+   "id": "ru",
+   "nombre": "Rusia",
+   "region": "Europa/Asia",
+   "capital": "Moscú",
+   "sistema": "República federal semipresidencialista",
+   "jefe_estado": "Vladímir Putin (presidente)",
+   "gobierno": "Mijaíl Mishustin (primer ministro)",
+   "poblacion_m": 144,
+   "orgs": [
+    "ONU-P5",
+    "G20",
+    "BRICS",
+    "Nuclear"
+   ],
+   "web": "http://en.kremlin.ru",
+   "wiki": "https://es.wikipedia.org/wiki/Rusia",
+   "verificar": ""
+  },
+  {
+   "id": "in",
+   "nombre": "India",
+   "region": "Asia",
+   "capital": "Nueva Delhi",
+   "sistema": "República parlamentaria federal",
+   "jefe_estado": "Droupadi Murmu (presidenta)",
+   "gobierno": "Narendra Modi (primer ministro)",
+   "poblacion_m": 1430,
+   "orgs": [
+    "G20",
+    "BRICS",
+    "Nuclear"
+   ],
+   "web": "https://www.india.gov.in",
+   "wiki": "https://es.wikipedia.org/wiki/India",
+   "verificar": ""
+  },
+  {
+   "id": "jp",
+   "nombre": "Japón",
+   "region": "Asia",
+   "capital": "Tokio",
+   "sistema": "Monarquía parlamentaria",
+   "jefe_estado": "Emperador Naruhito",
+   "gobierno": "Primer ministro: Sanae Takaichi",
+   "poblacion_m": 124,
+   "orgs": [
+    "G7",
+    "G20"
+   ],
+   "web": "https://www.kantei.go.jp/jp/index-e.html",
+   "wiki": "https://es.wikipedia.org/wiki/Japón",
+   "verificar": "Primer ministro no reconfirmado en nov-2026"
+  },
+  {
+   "id": "gb",
+   "nombre": "Reino Unido",
+   "region": "Europa",
+   "capital": "Londres",
+   "sistema": "Monarquía parlamentaria",
+   "jefe_estado": "Carlos III (rey)",
+   "gobierno": "Andy Burnham (primer ministro desde 20-jul-2026)",
+   "poblacion_m": 68,
+   "orgs": [
+    "ONU-P5",
+    "G7",
+    "G20",
+    "OTAN",
+    "Nuclear"
+   ],
+   "web": "https://www.gov.uk",
+   "wiki": "https://es.wikipedia.org/wiki/Reino_Unido",
+   "verificar": ""
+  },
+  {
+   "id": "fr",
+   "nombre": "Francia",
+   "region": "Europa",
+   "capital": "París",
+   "sistema": "República semipresidencialista",
+   "jefe_estado": "Emmanuel Macron (presidente)",
+   "gobierno": "Sébastien Lecornu (primer ministro)",
+   "poblacion_m": 68,
+   "orgs": [
+    "ONU-P5",
+    "G7",
+    "G20",
+    "OTAN",
+    "UE",
+    "Nuclear"
+   ],
+   "web": "https://www.elysee.fr",
+   "wiki": "https://es.wikipedia.org/wiki/Francia",
+   "verificar": ""
+  },
+  {
+   "id": "de",
+   "nombre": "Alemania",
+   "region": "Europa",
+   "capital": "Berlín",
+   "sistema": "República parlamentaria federal",
+   "jefe_estado": "Frank-Walter Steinmeier (presidente)",
+   "gobierno": "Friedrich Merz (canciller)",
+   "poblacion_m": 84,
+   "orgs": [
+    "G7",
+    "G20",
+    "OTAN",
+    "UE"
+   ],
+   "web": "https://www.bundesregierung.de",
+   "wiki": "https://es.wikipedia.org/wiki/Alemania",
+   "verificar": ""
+  },
+  {
+   "id": "it",
+   "nombre": "Italia",
+   "region": "Europa",
+   "capital": "Roma",
+   "sistema": "República parlamentaria",
+   "jefe_estado": "Sergio Mattarella (presidente)",
+   "gobierno": "Giorgia Meloni (presidenta del Consejo)",
+   "poblacion_m": 59,
+   "orgs": [
+    "G7",
+    "G20",
+    "OTAN",
+    "UE"
+   ],
+   "web": "https://www.governo.it",
+   "wiki": "https://es.wikipedia.org/wiki/Italia",
+   "verificar": ""
+  },
+  {
+   "id": "es",
+   "nombre": "España",
+   "region": "Europa",
+   "capital": "Madrid",
+   "sistema": "Monarquía parlamentaria",
+   "jefe_estado": "Felipe VI (rey)",
+   "gobierno": "Gobierno: ver pestañas Instituciones y Elecciones 29-N",
+   "poblacion_m": 48,
+   "orgs": [
+    "OTAN",
+    "UE"
+   ],
+   "web": "/",
+   "wiki": "https://es.wikipedia.org/wiki/España",
+   "verificar": ""
+  },
+  {
+   "id": "pl",
+   "nombre": "Polonia",
+   "region": "Europa",
+   "capital": "Varsovia",
+   "sistema": "República parlamentaria",
+   "jefe_estado": "Karol Nawrocki (presidente)",
+   "gobierno": "Donald Tusk (primer ministro)",
+   "poblacion_m": 37,
+   "orgs": [
+    "OTAN",
+    "UE"
+   ],
+   "web": "https://www.gov.pl",
+   "wiki": "https://es.wikipedia.org/wiki/Polonia",
+   "verificar": ""
+  },
+  {
+   "id": "ua",
+   "nombre": "Ucrania",
+   "region": "Europa",
+   "capital": "Kiev",
+   "sistema": "República semipresidencialista (ley marcial)",
+   "jefe_estado": "Volodímir Zelenski (presidente)",
+   "gobierno": "Serhii Koretskyi (primer ministro desde 16-jul-2026)",
+   "poblacion_m": 38,
+   "orgs": [],
+   "web": "https://www.president.gov.ua/en",
+   "wiki": "https://es.wikipedia.org/wiki/Ucrania",
+   "verificar": ""
+  },
+  {
+   "id": "tr",
+   "nombre": "Turquía",
+   "region": "Asia/Europa",
+   "capital": "Ankara",
+   "sistema": "República presidencialista",
+   "jefe_estado": "Recep Tayyip Erdoğan (presidente)",
+   "gobierno": "—",
+   "poblacion_m": 86,
+   "orgs": [
+    "G20",
+    "OTAN"
+   ],
+   "web": "https://www.tccb.gov.tr/en",
+   "wiki": "https://es.wikipedia.org/wiki/Turquía",
+   "verificar": ""
+  },
+  {
+   "id": "il",
+   "nombre": "Israel",
+   "region": "Asia",
+   "capital": "Jerusalén",
+   "sistema": "República parlamentaria",
+   "jefe_estado": "Isaac Herzog (presidente)",
+   "gobierno": "Benjamín Netanyahu (primer ministro; formación de nuevo gobierno en curso, posiblemente en funciones)",
+   "poblacion_m": 10,
+   "orgs": [],
+   "web": "https://www.gov.il/en",
+   "wiki": "https://es.wikipedia.org/wiki/Israel",
+   "verificar": "Gobierno en transición tras las elecciones: verificar"
+  },
+  {
+   "id": "ir",
+   "nombre": "Irán",
+   "region": "Asia",
+   "capital": "Teherán",
+   "sistema": "República islámica teocrática",
+   "jefe_estado": "Mojtaba Jameneí (líder supremo desde mar-2026)",
+   "gobierno": "Masoud Pezeshkian (presidente)",
+   "poblacion_m": 90,
+   "orgs": [
+    "BRICS"
+   ],
+   "web": "https://president.ir/en",
+   "wiki": "https://es.wikipedia.org/wiki/Irán",
+   "verificar": ""
+  },
+  {
+   "id": "sa",
+   "nombre": "Arabia Saudí",
+   "region": "Asia",
+   "capital": "Riad",
+   "sistema": "Monarquía absoluta",
+   "jefe_estado": "Salmán bin Abdulaziz (rey)",
+   "gobierno": "Mohamed bin Salmán (príncipe heredero y primer ministro)",
+   "poblacion_m": 35,
+   "orgs": [
+    "G20"
+   ],
+   "web": "https://www.my.gov.sa",
+   "wiki": "https://es.wikipedia.org/wiki/Arabia_Saudí",
+   "verificar": ""
+  },
+  {
+   "id": "pk",
+   "nombre": "Pakistán",
+   "region": "Asia",
+   "capital": "Islamabad",
+   "sistema": "República parlamentaria federal",
+   "jefe_estado": "Asif Ali Zardari (presidente)",
+   "gobierno": "Shehbaz Sharif (primer ministro)",
+   "poblacion_m": 245,
+   "orgs": [
+    "Nuclear"
+   ],
+   "web": "https://pakistan.gov.pk",
+   "wiki": "https://es.wikipedia.org/wiki/Pakistán",
+   "verificar": "Cargos no reverificados en nov-2026"
+  },
+  {
+   "id": "id",
+   "nombre": "Indonesia",
+   "region": "Asia",
+   "capital": "Yakarta",
+   "sistema": "República presidencialista",
+   "jefe_estado": "Prabowo Subianto (presidente y jefe de Gobierno)",
+   "gobierno": "—",
+   "poblacion_m": 280,
+   "orgs": [
+    "G20",
+    "BRICS"
+   ],
+   "web": "https://indonesia.go.id",
+   "wiki": "https://es.wikipedia.org/wiki/Indonesia",
+   "verificar": ""
+  },
+  {
+   "id": "kr",
+   "nombre": "Corea del Sur",
+   "region": "Asia",
+   "capital": "Seúl",
+   "sistema": "República presidencialista",
+   "jefe_estado": "Lee Jae-myung (presidente)",
+   "gobierno": "—",
+   "poblacion_m": 52,
+   "orgs": [
+    "G20"
+   ],
+   "web": "https://english.president.go.kr",
+   "wiki": "https://es.wikipedia.org/wiki/Corea_del_Sur",
+   "verificar": ""
+  },
+  {
+   "id": "au",
+   "nombre": "Australia",
+   "region": "Oceanía",
+   "capital": "Canberra",
+   "sistema": "Monarquía parlamentaria federal",
+   "jefe_estado": "Carlos III (rey; gobernadora general Sam Mostyn)",
+   "gobierno": "Anthony Albanese (primer ministro)",
+   "poblacion_m": 27,
+   "orgs": [
+    "G20"
+   ],
+   "web": "https://www.pm.gov.au",
+   "wiki": "https://es.wikipedia.org/wiki/Australia",
+   "verificar": ""
+  },
+  {
+   "id": "ca",
+   "nombre": "Canadá",
+   "region": "América",
+   "capital": "Ottawa",
+   "sistema": "Monarquía parlamentaria federal",
+   "jefe_estado": "Carlos III (rey; gobernadora general Louise Arbour desde 8-jun-2026)",
+   "gobierno": "Mark Carney (primer ministro)",
+   "poblacion_m": 41,
+   "orgs": [
+    "G7",
+    "G20",
+    "OTAN"
+   ],
+   "web": "https://www.pm.gc.ca",
+   "wiki": "https://es.wikipedia.org/wiki/Canadá",
+   "verificar": ""
+  },
+  {
+   "id": "mx",
+   "nombre": "México",
+   "region": "América",
+   "capital": "Ciudad de México",
+   "sistema": "República presidencialista federal",
+   "jefe_estado": "Claudia Sheinbaum (presidenta)",
+   "gobierno": "—",
+   "poblacion_m": 130,
+   "orgs": [
+    "G20"
+   ],
+   "web": "https://www.gob.mx",
+   "wiki": "https://es.wikipedia.org/wiki/México",
+   "verificar": ""
+  },
+  {
+   "id": "br",
+   "nombre": "Brasil",
+   "region": "América",
+   "capital": "Brasilia",
+   "sistema": "República presidencialista federal",
+   "jefe_estado": "Luiz Inácio Lula da Silva (presidente)",
+   "gobierno": "—",
+   "poblacion_m": 212,
+   "orgs": [
+    "G20",
+    "BRICS"
+   ],
+   "web": "https://www.gov.br/planalto",
+   "wiki": "https://es.wikipedia.org/wiki/Brasil",
+   "verificar": ""
+  },
+  {
+   "id": "ar",
+   "nombre": "Argentina",
+   "region": "América",
+   "capital": "Buenos Aires",
+   "sistema": "República presidencialista federal",
+   "jefe_estado": "Javier Milei (presidente)",
+   "gobierno": "—",
+   "poblacion_m": 46,
+   "orgs": [
+    "G20"
+   ],
+   "web": "https://www.argentina.gob.ar",
+   "wiki": "https://es.wikipedia.org/wiki/Argentina",
+   "verificar": ""
+  },
+  {
+   "id": "za",
+   "nombre": "Sudáfrica",
+   "region": "África",
+   "capital": "Pretoria",
+   "sistema": "República parlamentaria",
+   "jefe_estado": "Cyril Ramaphosa (presidente)",
+   "gobierno": "—",
+   "poblacion_m": 63,
+   "orgs": [
+    "G20",
+    "BRICS"
+   ],
+   "web": "https://www.gov.za",
+   "wiki": "https://es.wikipedia.org/wiki/Sudáfrica",
+   "verificar": ""
+  },
+  {
+   "id": "ng",
+   "nombre": "Nigeria",
+   "region": "África",
+   "capital": "Abuya",
+   "sistema": "República presidencialista federal",
+   "jefe_estado": "Bola Tinubu (presidente)",
+   "gobierno": "—",
+   "poblacion_m": 225,
+   "orgs": [],
+   "web": "https://statehouse.gov.ng",
+   "wiki": "https://es.wikipedia.org/wiki/Nigeria",
+   "verificar": ""
+  },
+  {
+   "id": "eg",
+   "nombre": "Egipto",
+   "region": "África",
+   "capital": "El Cairo",
+   "sistema": "República semipresidencialista",
+   "jefe_estado": "Abdelfatah al-Sisi (presidente)",
+   "gobierno": "Mostafa Madbouly (primer ministro)",
+   "poblacion_m": 115,
+   "orgs": [
+    "BRICS"
+   ],
+   "web": "https://www.sis.gov.eg",
+   "wiki": "https://es.wikipedia.org/wiki/Egipto",
+   "verificar": "Cargos no reverificados en nov-2026"
+  }
+ ]
+}
