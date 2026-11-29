@@ -5,152 +5,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Estado español · Portal institucional</title>
 <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-<link rel="stylesheet" href="{{ url_for('static', filename='theme.css') }}">
-<script>try{document.documentElement.dataset.theme=(function(t){return t==="classic"?t:"csi"})(localStorage.getItem("theme"))}catch(e){document.documentElement.dataset.theme="csi"}</script>
 </head>
 <body>
 <header class="top">
-  <div class="strip"><div class="wrap"><span><i></i>Servidor · {{ request.host }}</span><span>Expediente: <b>Estado español</b></span><span>Datos revisados: <b>{{ meta.last_review }}</b></span><span id="clock2"></span><span id="strip-e"></span></div></div>
   <div class="flag" aria-hidden="true"></div>
   <div class="wrap bar">
     <div>
-      <p class="eyebrow">Reino de España · <span id="clock"></span></p>
+      <p class="eyebrow">Reino de España</p>
       <h1>Estructura institucional del Estado</h1>
     </div>
-    <div class="bar-r">
-      <div class="stamp" id="stamp" title="{{ meta.note }}">Revisión: <b>{{ meta.last_review }}</b></div>
-      <button class="chip" id="btn-theme" title="Cambiar tema">◐ Tema</button>
-    </div>
+    <div class="stamp" id="stamp" title="{{ meta.note }}">Revisión: <b>{{ meta.last_review }}</b></div>
   </div>
-  <nav class="wrap tabs" aria-label="Vistas">
-    <button class="tab on" data-view="inst">Instituciones</button>
-    <button class="tab" data-view="elec">Elecciones 29-N <i class="live" id="livedot"></i></button>
-    <button class="tab" data-view="auto">Mapa de autonomías</button>
-    <button class="tab" data-view="parl">Congreso y partidos</button>
-    <button class="tab" data-view="world">Mundo</button>
-    <button class="tab" data-view="links">Enlaces</button>
-    <button class="tab" data-view="gallery">Infografías</button>
-  </nav>
 </header>
 
 <main class="wrap">
-  <section class="stats" id="stats" aria-label="Cifras"></section>
-
   <section class="controls" aria-label="Controles">
     <label class="search"><span class="sr">Buscar</span>
-      <input id="q" type="search" placeholder="Buscar institución, cargo, persona o enlace…  ( / )" autocomplete="off">
+      <input id="q" type="search" placeholder="Buscar institución, cargo o persona…  ( / )" autocomplete="off">
     </label>
-    <div class="chips" role="group" aria-label="Filtros" id="inst-chips">
+    <div class="chips" role="group" aria-label="Filtros">
       <button class="chip on" data-filter="all">Todo</button>
       <button class="chip" data-filter="attention">Requiere atención <span id="n-att" class="count"></span></button>
-      <button class="chip" id="btn-fold">Desplegar secciones</button>
       <button class="chip" id="btn-expand">Expandir todo</button>
       <button class="chip" id="btn-log">Cambios recientes</button>
     </div>
   </section>
 
-  <div id="view-inst" class="view">
-    <section class="crown" id="crown"></section>
-    <div class="trunk" aria-hidden="true"></div>
-    <section id="grid" class="grid" aria-live="polite"></section>
-    <p id="empty" class="empty" hidden>Sin resultados para esa búsqueda.</p>
-  </div>
-
-  <div id="view-elec" class="view" hidden>
-    <div class="elec-head">
-      <div><span class="estado" id="e-estado">—</span><h2 class="vt" style="margin:8px 0 2px">Elecciones generales · 29 de noviembre de 2026</h2>
-        <p class="vs" id="e-sub" style="margin:0"></p></div>
-      <div class="count-box"><span id="e-cd-l">Cierre de colegios</span><b id="e-cd">--:--:--</b></div>
-    </div>
-    <p class="autowarn" id="e-auto" hidden></p>
-    <div class="kpis">
-      <div class="kpi"><span>Escrutado</span><b id="e-esc">—</b><div class="meter"><i id="e-escbar"></i></div></div>
-      <div class="kpi"><span>Participación</span><b id="e-par">—</b><div class="meter"><i id="e-parbar"></i></div></div>
-      <div class="kpi"><span>Escaños asignados</span><b id="e-asig">0 / 350</b><div class="meter"><i id="e-asigbar"></i></div></div>
-      <div class="kpi"><span>Última actualización</span><b id="e-upd" style="font-size:15px">—</b><em id="e-src"></em></div>
-    </div>
-    <div class="two">
-      <div><h3 class="vt2">Hemiciclo <small id="e-hemi-t"></small></h3>
-        <div class="hemi-wrap"><svg id="hemi2" viewBox="0 0 400 215" role="img" aria-label="Hemiciclo en directo"></svg><div id="hemi2-c" class="hemi-c"></div></div>
-        <div id="legend2" class="legend"></div></div>
-      <div><h3 class="vt2">Variación frente a 2023</h3><div id="delta" class="delta"></div></div>
-    </div>
-    <h3 class="vt2">Porcentaje de voto</h3><div id="votes" class="votes"></div>
-    <h3 class="vt2">Simulador de mayorías <small>suma de escaños · mayoría absoluta = 176</small></h3>
-    <div class="coal">
-      <div class="coal-ch" id="coal-ch"></div>
-      <div class="coal-bar"><i id="coal-fill"></i><u></u></div>
-      <p id="coal-txt" class="vs"></p>
-      <div class="presets" id="coal-pre"></div>
-    </div>
-    <details class="admin" id="admin" hidden>
-      <summary>⚙ Modo escrutinio (solo desde este ordenador)</summary>
-      <p class="vs">Introduce las cifras oficiales según vayan saliendo. Todo el portal se actualiza solo en unos segundos. También puedes pegar el texto de la web oficial («PP 137, PSOE 121, Vox 33…»).</p>
-      <div class="aform" id="aform"></div>
-      <div class="autobox" id="autobox"></div>
-    </details>
-    <h3 class="vt2">Noche electoral</h3>
-    <ol class="timeline" id="timeline"></ol>
-    <h3 class="vt2">Cómo funciona <small>referencia general; verifica en fuentes oficiales</small></h3>
-    <div class="cards" id="howto"></div>
-    <h3 class="vt2">Seguimiento oficial</h3>
-    <div class="lgrid" id="e-links"></div>
-  </div>
-
-  <div id="view-auto" class="view" hidden>
-    <h2 class="vt">Comunidades y ciudades autónomas</h2>
-    <p class="vs">Mapa esquemático (cartograma): cada casilla es un territorio, colocado aproximadamente donde está. El borde indica el partido del presidente. Pulsa una casilla para ver su ficha.</p>
-    <div id="partybar" class="partybar"></div>
-    <div id="tilemap" class="tilemap"></div>
-  </div>
-
-  <div id="view-parl" class="view" hidden>
-    <h2 class="vt">Congreso de los Diputados</h2>
-    <div class="seg" id="yearseg"></div>
-    <div class="hemi-wrap"><svg id="hemi" viewBox="0 0 400 215" role="img" aria-label="Hemiciclo del Congreso"></svg><div id="hemi-c" class="hemi-c"></div></div>
-    <div id="legend" class="legend"></div>
-    <p class="vs" id="parl-note"></p>
-    <h2 class="vt">Partidos</h2>
-    <div id="parties" class="parties"></div>
-  </div>
-
-  <div id="view-world" class="view" hidden>
-    <h2 class="vt">Principales países y potencias</h2>
-    <p class="vs" id="w-note"></p>
-    <div class="chips" id="w-chips"></div>
-    <input id="w-q" class="wq" type="search" placeholder="Buscar país, líder o capital…" aria-label="Buscar país">
-    <div id="w-matrix" class="wmat"></div>
-    <div id="w-grid" class="wgrid"></div>
-  </div>
-  <dialog id="w-dlg" class="wdlg"></dialog>
-
-  <div id="view-links" class="view" hidden>
-    <h2 class="vt">Directorio de enlaces oficiales</h2>
-    <div id="linkdir"></div>
-  </div>
-
-  <div id="view-gallery" class="view" hidden>
-    <h2 class="vt">Infografías</h2>
-    <p class="vs">Gráficos de apoyo generados con IA. Pueden contener errores: la información de referencia es la del portal (<code>data/*.json</code>).</p>
-    <div class="gallery">
-      <button class="shot" data-img="{{ url_for('static', filename='img/info-1.jpg') }}"><img loading="lazy" src="{{ url_for('static', filename='img/info-1.jpg') }}" alt="Infografía: jerarquía del Estado español, versión 1"><span>Jerarquía del Estado · Cuadro de titulares</span></button>
-      <button class="shot" data-img="{{ url_for('static', filename='img/info-2.jpg') }}"><img loading="lazy" src="{{ url_for('static', filename='img/info-2.jpg') }}" alt="Infografía: jerarquía del Estado español, versión 2"><span>Jerarquía del Estado · Pirámides</span></button>
-    </div>
-  </div>
-
+  <section class="crown" id="crown"></section>
+  <div class="trunk" aria-hidden="true"></div>
+  <section id="grid" class="grid" aria-live="polite"></section>
+  <p id="empty" class="empty" hidden>Sin resultados para esa búsqueda.</p>
   <footer class="foot">
-    {% if health.checked_at %}<p class="health">Última comprobación automática: {{ health.checked_at.replace('T',' ') }} · enlaces {{ health.links_ok }}/{{ health.links_total }} · datos {{ 'válidos' if health.data_valid else 'con errores' }}</p>{% endif %}
-    <p>Datos en <code>data/*.json</code> · Fuentes oficiales enlazadas en cada ficha · Esto es una guía institucional, no una fuente oficial. · <a href="#" id="adm-link">acceso admin</a></p>
+    <p>Datos en <code>data/*.json</code> · Fuentes oficiales enlazadas en cada ficha · Esto es una guía institucional, no una fuente oficial.</p>
   </footer>
 </main>
 
 <aside id="drawer" class="drawer" aria-hidden="true" aria-label="Detalle"></aside>
 <div id="scrim" class="scrim" hidden></div>
 <dialog id="log"><form method="dialog"><h2>Cambios recientes</h2><ul id="log-list"></ul><button class="chip">Cerrar</button></form></dialog>
-<dialog id="lightbox" class="lb"><form method="dialog"><button class="chip">Cerrar ✕</button></form><img id="lb-img" alt=""></dialog>
 <script src="{{ url_for('static', filename='app.js') }}"></script>
-<script src="{{ url_for('static', filename='extra.js') }}"></script>
-<script src="{{ url_for('static', filename='elec.js') }}"></script>
-  <script src="{{ url_for('static', filename='world.js') }}"></script>
 </body>
 </html>
