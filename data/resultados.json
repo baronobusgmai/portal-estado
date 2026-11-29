@@ -1,0 +1,18 @@
+{
+ "estado": "sin_datos",
+ "fecha_eleccion": "2026-11-29",
+ "cierre_colegios": "2026-11-29T20:00:00+01:00",
+ "primeros_resultados": "2026-11-29T21:00:00+01:00",
+ "actualizado": null,
+ "escrutado": null,
+ "participacion": null,
+ "fuente": "",
+ "partidos": {},
+ "auto": {
+  "activo": false,
+  "url": "https://eleccionesenespana.es/resultados/",
+  "intervalo": 120,
+  "ultimo_intento": null,
+  "ultimo_estado": ""
+ }
+}

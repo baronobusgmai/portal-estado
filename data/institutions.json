@@ -1,0 +1,1907 @@
+[
+ {
+  "id": "corona",
+  "name": "La Corona",
+  "branch": "corona",
+  "parent": null,
+  "summary": "Jefe del Estado, símbolo de su unidad y permanencia. Mando Supremo de las Fuerzas Armadas (art. 56 y 62.h CE).",
+  "holders": [
+   {
+    "role": "Rey de España",
+    "name": "Felipe VI",
+    "since": "2014-06-19",
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Casa de S.M. el Rey",
+    "url": "https://www.casareal.es"
+   },
+   {
+    "label": "Constitución Española (BOE)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+   }
+  ],
+  "tags": [],
+  "order": 0
+ },
+ {
+  "id": "cortes",
+  "name": "Cortes Generales",
+  "branch": "legislativo",
+  "parent": "corona",
+  "summary": "Representan al pueblo español: aprueban las leyes, los presupuestos y controlan al Gobierno. Disueltas por el RD 806/2026; la Diputación Permanente actúa hasta la constitución de las nuevas.",
+  "holders": [],
+  "links": [
+   {
+    "label": "Congreso de los Diputados",
+    "url": "https://www.congreso.es"
+   },
+   {
+    "label": "Senado",
+    "url": "https://www.senado.es"
+   }
+  ],
+  "tags": [],
+  "order": 1
+ },
+ {
+  "id": "congreso",
+  "name": "Congreso de los Diputados",
+  "branch": "legislativo",
+  "parent": "cortes",
+  "summary": "350 diputados elegidos por sufragio universal.",
+  "holders": [
+   {
+    "role": "Presidenta",
+    "name": "Francina Armengol",
+    "since": "2023-08-17",
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Web oficial",
+    "url": "https://www.congreso.es"
+   }
+  ],
+  "tags": [],
+  "order": 2
+ },
+ {
+  "id": "senado",
+  "name": "Senado",
+  "branch": "legislativo",
+  "parent": "cortes",
+  "summary": "Cámara de representación territorial.",
+  "holders": [
+   {
+    "role": "Presidente",
+    "name": "Pedro Rollán",
+    "since": "2023-08-17",
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Web oficial",
+    "url": "https://www.senado.es"
+   }
+  ],
+  "tags": [],
+  "order": 3
+ },
+ {
+  "id": "dip-permanente",
+  "name": "Diputación Permanente",
+  "branch": "legislativo",
+  "parent": "cortes",
+  "summary": "Vela por las competencias de las Cámaras mientras estén disueltas (art. 78 CE).",
+  "holders": [],
+  "links": [
+   {
+    "label": "Congreso",
+    "url": "https://www.congreso.es"
+   }
+  ],
+  "tags": [],
+  "order": 4
+ },
+ {
+  "id": "gobierno",
+  "name": "Gobierno de España",
+  "branch": "ejecutivo",
+  "parent": "corona",
+  "summary": "Dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado (art. 97 CE). Tras las elecciones continúa en funciones hasta la toma de posesión del nuevo Gobierno (art. 101 CE).",
+  "holders": [
+   {
+    "role": "Presidente del Gobierno",
+    "name": "Pedro Sánchez Pérez-Castejón",
+    "since": "2018-06-02",
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "La Moncloa · Composición del Gobierno",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   },
+   {
+    "label": "Consejo de Ministros · Resúmenes",
+    "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/index.aspx"
+   }
+  ],
+  "tags": [],
+  "order": 5
+ },
+ {
+  "id": "vp1",
+  "name": "Vicepresidencia Primera · Economía, Comercio y Empresa",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Vicepresidente primero",
+    "name": "Carlos Cuerpo",
+    "since": "2026-03-27",
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Ministerio",
+    "url": "https://economia.gob.es"
+   },
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 6
+ },
+ {
+  "id": "vp2",
+  "name": "Vicepresidencia Segunda · Trabajo y Economía Social",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Vicepresidenta segunda",
+    "name": "Yolanda Díaz",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Ministerio",
+    "url": "https://www.mites.gob.es"
+   },
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 7
+ },
+ {
+  "id": "vp3",
+  "name": "Vicepresidencia Tercera · Transición Ecológica y Reto Demográfico",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Vicepresidenta tercera",
+    "name": "Sara Aagesen",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Ministerio",
+    "url": "https://www.miteco.gob.es"
+   },
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 8
+ },
+ {
+  "id": "m-exteriores",
+  "name": "Asuntos Exteriores, UE y Cooperación",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministro",
+    "name": "José Manuel Albares",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Ministerio",
+    "url": "https://www.exteriores.gob.es"
+   },
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 9
+ },
+ {
+  "id": "m-presidencia",
+  "name": "Presidencia, Justicia y Relaciones con las Cortes",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministro",
+    "name": "Félix Bolaños",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Justicia",
+    "url": "https://www.mjusticia.gob.es"
+   },
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 10
+ },
+ {
+  "id": "m-defensa",
+  "name": "Defensa",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministra",
+    "name": "Margarita Robles",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Ministerio",
+    "url": "https://www.defensa.gob.es"
+   },
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 11
+ },
+ {
+  "id": "m-hacienda",
+  "name": "Hacienda",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministro",
+    "name": "Arcadi España",
+    "since": "2026-03-27",
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Ministerio",
+    "url": "https://www.hacienda.gob.es"
+   },
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 12
+ },
+ {
+  "id": "m-interior",
+  "name": "Interior",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministro",
+    "name": "Fernando Grande-Marlaska",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Ministerio",
+    "url": "https://www.interior.gob.es"
+   },
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 13
+ },
+ {
+  "id": "m-educacion",
+  "name": "Educación, Formación Profesional y Deportes",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministra",
+    "name": "Milagros Tolón",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 14
+ },
+ {
+  "id": "m-industria",
+  "name": "Industria y Turismo",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministro",
+    "name": "Jordi Hereu",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 15
+ },
+ {
+  "id": "m-agricultura",
+  "name": "Agricultura, Pesca y Alimentación",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministro",
+    "name": "Luis Planas",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 16
+ },
+ {
+  "id": "m-politica-territorial",
+  "name": "Política Territorial y Memoria Democrática",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministro",
+    "name": "Ángel Víctor Torres",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 17
+ },
+ {
+  "id": "m-vivienda",
+  "name": "Vivienda y Agenda Urbana",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministra",
+    "name": "Isabel Rodríguez",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 18
+ },
+ {
+  "id": "m-cultura",
+  "name": "Cultura",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministro",
+    "name": "Ernest Urtasun",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 19
+ },
+ {
+  "id": "m-sanidad",
+  "name": "Sanidad",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministra",
+    "name": "Mónica García",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Ministerio",
+    "url": "https://www.sanidad.gob.es"
+   },
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 20
+ },
+ {
+  "id": "m-derechos-sociales",
+  "name": "Derechos Sociales, Consumo y Agenda 2030",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministro",
+    "name": "Pablo Bustinduy",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 21
+ },
+ {
+  "id": "m-ciencia",
+  "name": "Ciencia, Innovación y Universidades",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministra",
+    "name": "Diana Morant",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 22
+ },
+ {
+  "id": "m-igualdad",
+  "name": "Igualdad",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministra",
+    "name": "Ana Redondo",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 23
+ },
+ {
+  "id": "m-inclusion",
+  "name": "Inclusión, Seguridad Social y Migraciones",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministra y portavoz del Gobierno",
+    "name": "Elma Saiz",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 24
+ },
+ {
+  "id": "m-digital",
+  "name": "Transformación Digital y Función Pública",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministro",
+    "name": "Óscar López",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 25
+ },
+ {
+  "id": "m-juventud",
+  "name": "Juventud e Infancia",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Ministra",
+    "name": "Sira Rego",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 26
+ },
+ {
+  "id": "m-transportes",
+  "name": "Transportes y Movilidad Sostenible",
+  "branch": "ejecutivo",
+  "parent": "gobierno",
+  "summary": "Cartera vacante desde noviembre de 2026; despacho ordinario a cargo del vicepresidente primero.",
+  "holders": [
+   {
+    "role": "Ministro/a",
+    "name": null,
+    "since": null,
+    "until": null,
+    "status": "vacante",
+    "note": "Despacho ordinario de los asuntos: Carlos Cuerpo (BOE, 4-nov-2026).",
+    "history": [
+     {
+      "name": "Óscar Puente",
+      "since": "2023-11-29",
+      "until": "2026-11-04",
+      "note": "Cese/renuncia publicada en el BOE el 4-nov-2026."
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "label": "Ministerio",
+    "url": "https://www.transportes.gob.es"
+   },
+   {
+    "label": "Composición del Gobierno (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [
+   "ministerio"
+  ],
+  "order": 27
+ },
+ {
+  "id": "judicial",
+  "name": "Poder Judicial",
+  "branch": "judicial",
+  "parent": "corona",
+  "summary": "Jueces y magistrados independientes, inamovibles y sometidos únicamente al imperio de la ley (art. 117 CE).",
+  "holders": [],
+  "links": [
+   {
+    "label": "Poder Judicial",
+    "url": "https://www.poderjudicial.es"
+   }
+  ],
+  "tags": [],
+  "order": 28
+ },
+ {
+  "id": "cgpj",
+  "name": "Consejo General del Poder Judicial",
+  "branch": "judicial",
+  "parent": "judicial",
+  "summary": "Órgano de gobierno de los jueces.",
+  "holders": [
+   {
+    "role": "Presidenta (también del Tribunal Supremo)",
+    "name": "Isabel Perelló Doménech",
+    "since": "2024-09-04",
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "CGPJ",
+    "url": "https://www.poderjudicial.es"
+   }
+  ],
+  "tags": [],
+  "order": 29
+ },
+ {
+  "id": "ts",
+  "name": "Tribunal Supremo",
+  "branch": "judicial",
+  "parent": "judicial",
+  "summary": "Órgano jurisdiccional superior en todos los órdenes, salvo garantías constitucionales.",
+  "holders": [
+   {
+    "role": "Presidenta",
+    "name": "Isabel Perelló Doménech",
+    "since": "2024-09-04",
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Tribunal Supremo",
+    "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo"
+   }
+  ],
+  "tags": [],
+  "order": 30
+ },
+ {
+  "id": "an",
+  "name": "Audiencia Nacional",
+  "branch": "judicial",
+  "parent": "judicial",
+  "summary": "Competencia en todo el territorio nacional para determinadas materias.",
+  "holders": [],
+  "links": [
+   {
+    "label": "Audiencia Nacional",
+    "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional"
+   }
+  ],
+  "tags": [],
+  "order": 31
+ },
+ {
+  "id": "tsj",
+  "name": "Tribunales Superiores de Justicia",
+  "branch": "judicial",
+  "parent": "judicial",
+  "summary": "Uno por comunidad autónoma.",
+  "holders": [],
+  "links": [
+   {
+    "label": "TSJ",
+    "url": "https://www.poderjudicial.es"
+   }
+  ],
+  "tags": [],
+  "order": 32
+ },
+ {
+  "id": "ap",
+  "name": "Audiencias Provinciales y Juzgados",
+  "branch": "judicial",
+  "parent": "judicial",
+  "summary": "Primera y segunda instancia.",
+  "holders": [],
+  "links": [
+   {
+    "label": "Poder Judicial",
+    "url": "https://www.poderjudicial.es"
+   }
+  ],
+  "tags": [],
+  "order": 33
+ },
+ {
+  "id": "fiscalia",
+  "name": "Ministerio Fiscal",
+  "branch": "judicial",
+  "parent": "judicial",
+  "summary": "Promueve la acción de la justicia en defensa de la legalidad y de los derechos de los ciudadanos (art. 124 CE).",
+  "holders": [
+   {
+    "role": "Fiscal General del Estado",
+    "name": "Teresa Peramato Martín",
+    "since": "2025-12-11",
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Fiscalía General del Estado",
+    "url": "https://www.fiscal.es"
+   }
+  ],
+  "tags": [],
+  "order": 34
+ },
+ {
+  "id": "tc",
+  "name": "Tribunal Constitucional",
+  "branch": "constitucional",
+  "parent": "corona",
+  "summary": "Intérprete supremo de la Constitución. 12 magistrados. Resuelve recursos de inconstitucionalidad, de amparo y conflictos de competencia.",
+  "holders": [
+   {
+    "role": "Presidente",
+    "name": "Cándido Conde-Pumpido",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   },
+   {
+    "role": "Vicepresidenta",
+    "name": "Inmaculada Montalbán",
+    "since": "2023-01-11",
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Tribunal Constitucional",
+    "url": "https://www.tribunalconstitucional.es"
+   }
+  ],
+  "tags": [],
+  "order": 35
+ },
+ {
+  "id": "defensor",
+  "name": "Defensor del Pueblo",
+  "branch": "otros",
+  "parent": "corona",
+  "summary": "Alto comisionado de las Cortes Generales para la defensa de los derechos del Título I. Se elige por mayoría de 3/5 de las Cortes.",
+  "holders": [
+   {
+    "role": "Defensora del Pueblo",
+    "name": "Teresa Jiménez-Becerril",
+    "since": "2026-11-18",
+    "until": null,
+    "status": "en_funciones",
+    "note": "Adjunta primera; asume por ley al terminar el mandato (LO 3/1981, art. 5.4).",
+    "history": [
+     {
+      "name": "Ángel Gabilondo",
+      "since": "2021-11-18",
+      "until": "2026-11-18",
+      "note": "Fin de mandato."
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "label": "Defensor del Pueblo",
+    "url": "https://www.defensordelpueblo.es"
+   },
+   {
+    "label": "Comunicado oficial (20-nov-2026)",
+    "url": "https://www.defensordelpueblo.es/noticias/teresa-jimenez-becerril-nueva-defensora-del-pueblo-en-funciones/"
+   }
+  ],
+  "tags": [],
+  "order": 36
+ },
+ {
+  "id": "tcuentas",
+  "name": "Tribunal de Cuentas",
+  "branch": "otros",
+  "parent": "corona",
+  "summary": "Supremo órgano fiscalizador de las cuentas y de la gestión económica del Estado.",
+  "holders": [
+   {
+    "role": "Presidenta",
+    "name": "Enriqueta Chicano Jávega",
+    "since": "2021-11-22",
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Tribunal de Cuentas",
+    "url": "https://www.tcu.es"
+   }
+  ],
+  "tags": [],
+  "order": 37
+ },
+ {
+  "id": "cestado",
+  "name": "Consejo de Estado",
+  "branch": "otros",
+  "parent": "corona",
+  "summary": "Supremo órgano consultivo del Gobierno.",
+  "holders": [
+   {
+    "role": "Presidenta",
+    "name": "Carmen Calvo",
+    "since": "2024-02-28",
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Consejo de Estado",
+    "url": "https://www.consejo-estado.es"
+   }
+  ],
+  "tags": [],
+  "order": 38
+ },
+ {
+  "id": "ces",
+  "name": "Consejo Económico y Social",
+  "branch": "otros",
+  "parent": "corona",
+  "summary": "Órgano consultivo del Gobierno en materia socioeconómica y laboral.",
+  "holders": [
+   {
+    "role": "Presidente",
+    "name": "Antón Costas",
+    "since": "2021-05",
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "CES",
+    "url": "https://www.ces.es"
+   }
+  ],
+  "tags": [],
+  "order": 39
+ },
+ {
+  "id": "jec",
+  "name": "Junta Electoral Central",
+  "branch": "otros",
+  "parent": "corona",
+  "summary": "Garantiza la transparencia y objetividad del proceso electoral.",
+  "holders": [],
+  "links": [
+   {
+    "label": "Junta Electoral Central",
+    "url": "https://www.juntaelectoralcentral.es"
+   }
+  ],
+  "tags": [],
+  "order": 40
+ },
+ {
+  "id": "territorial",
+  "name": "Organización territorial",
+  "branch": "territorial",
+  "parent": "corona",
+  "summary": "Estado autonómico: Administración General del Estado (con Delegaciones y Subdelegaciones del Gobierno), 17 comunidades autónomas y 2 ciudades autónomas.",
+  "holders": [],
+  "links": [
+   {
+    "label": "Política Territorial (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/gobierno/composiciondelgobierno/paginas/index.aspx"
+   }
+  ],
+  "tags": [],
+  "order": 41
+ },
+ {
+  "id": "ca-andalucia",
+  "name": "Andalucía",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "Juan Manuel Moreno",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.juntadeandalucia.es"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 42
+ },
+ {
+  "id": "ca-aragon",
+  "name": "Aragón",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "Jorge Azcón",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.aragon.es"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 43
+ },
+ {
+  "id": "ca-asturias",
+  "name": "Principado de Asturias",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "Adrián Barbón",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.asturias.es"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 44
+ },
+ {
+  "id": "ca-baleares",
+  "name": "Illes Balears",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "Marga Prohens",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.caib.es"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 45
+ },
+ {
+  "id": "ca-canarias",
+  "name": "Canarias",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "Fernando Clavijo",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.gobiernodecanarias.org"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 46
+ },
+ {
+  "id": "ca-cantabria",
+  "name": "Cantabria",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "María José Sáenz de Buruaga",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.cantabria.es"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 47
+ },
+ {
+  "id": "ca-cyl",
+  "name": "Castilla y León",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "Alfonso Fernández Mañueco",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.jcyl.es"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 48
+ },
+ {
+  "id": "ca-clm",
+  "name": "Castilla-La Mancha",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "Emiliano García-Page",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.castillalamancha.es"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 49
+ },
+ {
+  "id": "ca-cataluna",
+  "name": "Cataluña",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "Salvador Illa",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://web.gencat.cat"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 50
+ },
+ {
+  "id": "ca-valencia",
+  "name": "Comunitat Valenciana",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "Juanfran Pérez Llorca",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.gva.es"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 51
+ },
+ {
+  "id": "ca-extremadura",
+  "name": "Extremadura",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "María Guardiola",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.juntaex.es"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 52
+ },
+ {
+  "id": "ca-galicia",
+  "name": "Galicia",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "Alfonso Rueda",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.xunta.gal"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 53
+ },
+ {
+  "id": "ca-madrid",
+  "name": "Comunidad de Madrid",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "Isabel Díaz Ayuso",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.comunidad.madrid"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 54
+ },
+ {
+  "id": "ca-murcia",
+  "name": "Región de Murcia",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "Fernando López Miras",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.carm.es"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 55
+ },
+ {
+  "id": "ca-navarra",
+  "name": "Comunidad Foral de Navarra",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "María Chivite",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.navarra.es"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 56
+ },
+ {
+  "id": "ca-euskadi",
+  "name": "País Vasco",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "Imanol Pradales",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.euskadi.eus"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 57
+ },
+ {
+  "id": "ca-larioja",
+  "name": "La Rioja",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "Gonzalo Capellán",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.larioja.org"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 58
+ },
+ {
+  "id": "ca-ceuta",
+  "name": "Ciudad Autónoma de Ceuta",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "Juan Jesús Vivas",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.ceuta.es"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 59
+ },
+ {
+  "id": "ca-melilla",
+  "name": "Ciudad Autónoma de Melilla",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "",
+  "holders": [
+   {
+    "role": "Presidente/a",
+    "name": "Juan José Imbroda",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Gobierno autonómico",
+    "url": "https://www.melilla.es"
+   }
+  ],
+  "tags": [
+   "ccaa"
+  ],
+  "order": 60
+ },
+ {
+  "id": "local",
+  "name": "Administración local",
+  "branch": "territorial",
+  "parent": "territorial",
+  "summary": "Provincias (Diputaciones, Cabildos y Consells insulares) y municipios (Alcalde, Pleno y Junta de Gobierno Local). Autonomía para la gestión de sus intereses (art. 137 CE).",
+  "holders": [],
+  "links": [],
+  "tags": [],
+  "order": 61
+ },
+ {
+  "id": "ffaa",
+  "name": "Fuerzas Armadas",
+  "branch": "militar",
+  "parent": "corona",
+  "summary": "Misión constitucional: garantizar la soberanía e independencia de España y defender su integridad territorial y el ordenamiento constitucional (art. 8 CE).",
+  "holders": [],
+  "links": [
+   {
+    "label": "Ministerio de Defensa",
+    "url": "https://www.defensa.gob.es"
+   }
+  ],
+  "tags": [],
+  "order": 62
+ },
+ {
+  "id": "jemad",
+  "name": "Estado Mayor de la Defensa",
+  "branch": "militar",
+  "parent": "ffaa",
+  "summary": "Mando operativo de las Fuerzas Armadas bajo la dirección política del presidente del Gobierno y la ministra de Defensa.",
+  "holders": [
+   {
+    "role": "JEMAD",
+    "name": "Almirante general Teodoro Esteban López Calderón",
+    "since": "2021-01-27",
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "EMAD",
+    "url": "https://emad.defensa.gob.es"
+   }
+  ],
+  "tags": [],
+  "order": 63
+ },
+ {
+  "id": "et",
+  "name": "Ejército de Tierra",
+  "branch": "militar",
+  "parent": "ffaa",
+  "summary": "",
+  "holders": [
+   {
+    "role": "JEME",
+    "name": "General de Ejército Amador Enseñat y Berea",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Ejército de Tierra",
+    "url": "https://ejercito.defensa.gob.es"
+   }
+  ],
+  "tags": [],
+  "order": 64
+ },
+ {
+  "id": "armada",
+  "name": "Armada",
+  "branch": "militar",
+  "parent": "ffaa",
+  "summary": "",
+  "holders": [
+   {
+    "role": "AJEMA",
+    "name": "Almirante general Antonio Piñeiro Sánchez",
+    "since": null,
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Armada",
+    "url": "https://armada.defensa.gob.es"
+   }
+  ],
+  "tags": [],
+  "order": 65
+ },
+ {
+  "id": "aire",
+  "name": "Ejército del Aire y del Espacio",
+  "branch": "militar",
+  "parent": "ffaa",
+  "summary": "",
+  "holders": [
+   {
+    "role": "JEMA",
+    "name": "General del Aire Francisco Braco Carbó",
+    "since": "2024-07-23",
+    "until": null,
+    "status": "titular",
+    "note": "",
+    "history": []
+   }
+  ],
+  "links": [
+   {
+    "label": "Ejército del Aire y del Espacio",
+    "url": "https://ejercitodelaire.defensa.gob.es"
+   }
+  ],
+  "tags": [],
+  "order": 66
+ },
+ {
+  "id": "seguridad",
+  "name": "Seguridad pública",
+  "branch": "seguridad",
+  "parent": "corona",
+  "summary": "Cuerpos y fuerzas de seguridad estatales, autonómicos y locales (art. 104 CE).",
+  "holders": [],
+  "links": [
+   {
+    "label": "Ministerio del Interior",
+    "url": "https://www.interior.gob.es"
+   }
+  ],
+  "tags": [],
+  "order": 67
+ },
+ {
+  "id": "pn",
+  "name": "Policía Nacional",
+  "branch": "seguridad",
+  "parent": "seguridad",
+  "summary": "",
+  "holders": [],
+  "links": [
+   {
+    "label": "Policía Nacional",
+    "url": "https://www.policia.es"
+   }
+  ],
+  "tags": [],
+  "order": 68
+ },
+ {
+  "id": "gc",
+  "name": "Guardia Civil",
+  "branch": "seguridad",
+  "parent": "seguridad",
+  "summary": "",
+  "holders": [],
+  "links": [
+   {
+    "label": "Guardia Civil",
+    "url": "https://www.guardiacivil.es"
+   }
+  ],
+  "tags": [],
+  "order": 69
+ },
+ {
+  "id": "pol-aut",
+  "name": "Policías autonómicas",
+  "branch": "seguridad",
+  "parent": "seguridad",
+  "summary": "Mossos d'Esquadra, Ertzaintza y Policía Foral de Navarra.",
+  "holders": [],
+  "links": [
+   {
+    "label": "Mossos d'Esquadra",
+    "url": "https://mossos.gencat.cat"
+   },
+   {
+    "label": "Ertzaintza",
+    "url": "https://www.ertzaintza.eus"
+   },
+   {
+    "label": "Policía Foral",
+    "url": "https://www.navarra.es"
+   }
+  ],
+  "tags": [],
+  "order": 70
+ },
+ {
+  "id": "pol-loc",
+  "name": "Policías locales",
+  "branch": "seguridad",
+  "parent": "seguridad",
+  "summary": "",
+  "holders": [],
+  "links": [],
+  "tags": [],
+  "order": 71
+ },
+ {
+  "id": "elecciones",
+  "name": "Elecciones generales 29-N",
+  "branch": "electoral",
+  "parent": "corona",
+  "summary": "Convocadas por el RD 806/2026 (5-oct). Campaña 13–27 nov.; reflexión 28 nov.; votación 29 nov. Se renuevan los 350 escaños del Congreso y los senadores correspondientes. Tras el escrutinio: constitución de las Cortes, consultas del Rey, investidura y nuevo Gobierno.",
+  "holders": [],
+  "links": [
+   {
+    "label": "Sitio oficial 29-N",
+    "url": "https://29neleccionesgenerales.es/"
+   },
+   {
+    "label": "Infoelectoral (Interior)",
+    "url": "https://infoelectoral.interior.gob.es"
+   },
+   {
+    "label": "BOE",
+    "url": "https://www.boe.es"
+   }
+  ],
+  "tags": [],
+  "order": 72
+ }
+]

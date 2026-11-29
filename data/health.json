@@ -1,0 +1,104 @@
+{
+ "checked_at": "2026-11-29T08:00:27",
+ "data_valid": true,
+ "errors": [],
+ "offline": false,
+ "links_total": 155,
+ "links_ok": 140,
+ "broken": [
+  {
+   "node": "ca-clm",
+   "url": "https://cortesclm.es",
+   "status": "ERR URLError",
+   "ok": false
+  },
+  {
+   "node": "vp1",
+   "url": "https://economia.gob.es",
+   "status": "ERR URLError",
+   "ok": false
+  },
+  {
+   "node": "ca-andalucia",
+   "url": "https://es.wikipedia.org/wiki/Andalucía",
+   "status": "ERR UnicodeEncodeError",
+   "ok": false
+  },
+  {
+   "node": "ca-aragon",
+   "url": "https://es.wikipedia.org/wiki/Aragón",
+   "status": "ERR UnicodeEncodeError",
+   "ok": false
+  },
+  {
+   "node": "ca-cyl",
+   "url": "https://es.wikipedia.org/wiki/Castilla_y_León",
+   "status": "ERR UnicodeEncodeError",
+   "ok": false
+  },
+  {
+   "node": "ca-cataluna",
+   "url": "https://es.wikipedia.org/wiki/Cataluña",
+   "status": "ERR UnicodeEncodeError",
+   "ok": false
+  },
+  {
+   "node": "ca-larioja",
+   "url": "https://es.wikipedia.org/wiki/La_Rioja_(España)",
+   "status": "ERR UnicodeEncodeError",
+   "ok": false
+  },
+  {
+   "node": "ca-euskadi",
+   "url": "https://es.wikipedia.org/wiki/País_Vasco",
+   "status": "ERR UnicodeEncodeError",
+   "ok": false
+  },
+  {
+   "node": "ca-murcia",
+   "url": "https://es.wikipedia.org/wiki/Región_de_Murcia",
+   "status": "ERR UnicodeEncodeError",
+   "ok": false
+  },
+  {
+   "node": "ca-murcia",
+   "url": "https://www.asambleamurcia.es",
+   "status": 400,
+   "ok": false
+  },
+  {
+   "node": "ca-cyl",
+   "url": "https://www.cortescyl.es",
+   "status": "ERR URLError",
+   "ok": false
+  },
+  {
+   "node": "vp2",
+   "url": "https://www.mites.gob.es",
+   "status": "ERR URLError",
+   "ok": false
+  },
+  {
+   "node": "ca-baleares",
+   "url": "https://www.parlamentib.es",
+   "status": "ERR URLError",
+   "ok": false
+  },
+  {
+   "node": "ca-cantabria",
+   "url": "https://www.parlamentodecantabria.es",
+   "status": "ERR URLError",
+   "ok": false
+  },
+  {
+   "node": "partido:psn-psoe",
+   "url": "https://www.socialistasdenavarra.es",
+   "status": "ERR URLError",
+   "ok": false
+  }
+ ],
+ "attention": [
+  "m-transportes: Ministro/a (vacante)",
+  "defensor: Defensora del Pueblo (en_funciones)"
+ ]
+}

@@ -1,0 +1,159 @@
+[
+ {
+  "grupo": "Seguimiento electoral 29-N",
+  "links": [
+   [
+    "Resultados oficiales 29-N (Ministerio del Interior)",
+    "https://29neleccionesgenerales.es"
+   ],
+   [
+    "Infoelectoral · resultados históricos",
+    "https://infoelectoral.interior.gob.es"
+   ],
+   [
+    "Junta Electoral Central",
+    "https://www.juntaelectoralcentral.es"
+   ],
+   [
+    "Oficina del Censo Electoral (INE)",
+    "https://www.ine.es/oce/"
+   ],
+   [
+    "Elecciones en España (guía independiente, no oficial)",
+    "https://eleccionesenespana.es/resultados/"
+   ]
+  ]
+ },
+ {
+  "grupo": "Boletines y legislación",
+  "links": [
+   [
+    "BOE · Boletín Oficial del Estado",
+    "https://www.boe.es"
+   ],
+   [
+    "Diario Oficial de la UE (EUR-Lex)",
+    "https://eur-lex.europa.eu"
+   ],
+   [
+    "Constitución Española 1978",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+   ]
+  ]
+ },
+ {
+  "grupo": "Elecciones",
+  "links": [
+   [
+    "Infoelectoral (Ministerio del Interior)",
+    "https://infoelectoral.interior.gob.es"
+   ],
+   [
+    "Junta Electoral Central",
+    "https://www.juntaelectoralcentral.es"
+   ]
+  ]
+ },
+ {
+  "grupo": "Estadística y opinión",
+  "links": [
+   [
+    "INE · Instituto Nacional de Estadística",
+    "https://www.ine.es"
+   ],
+   [
+    "CIS · Centro de Investigaciones Sociológicas",
+    "https://www.cis.es"
+   ]
+  ]
+ },
+ {
+  "grupo": "Transparencia y datos abiertos",
+  "links": [
+   [
+    "Portal de Transparencia",
+    "https://transparencia.gob.es"
+   ],
+   [
+    "datos.gob.es",
+    "https://datos.gob.es"
+   ]
+  ]
+ },
+ {
+  "grupo": "Unión Europea",
+  "links": [
+   [
+    "Parlamento Europeo en España",
+    "https://www.europarl.europa.eu/spain/es"
+   ],
+   [
+    "Representación de la Comisión Europea en España",
+    "https://spain.representation.ec.europa.eu"
+   ]
+  ]
+ },
+ {
+  "grupo": "Instituciones y referencia",
+  "links": [
+   [
+    "La Moncloa",
+    "https://www.lamoncloa.gob.es"
+   ],
+   [
+    "Congreso de los Diputados",
+    "https://www.congreso.es"
+   ],
+   [
+    "Senado",
+    "https://www.senado.es"
+   ],
+   [
+    "Poder Judicial",
+    "https://www.poderjudicial.es"
+   ],
+   [
+    "Tribunal Constitucional",
+    "https://www.tribunalconstitucional.es"
+   ]
+  ]
+ },
+ {
+  "grupo": "Medios públicos y parlamentos",
+  "links": [
+   [
+    "RTVE",
+    "https://www.rtve.es"
+   ],
+   [
+    "Agencia EFE",
+    "https://efe.com"
+   ],
+   [
+    "Parlamento Europeo",
+    "https://www.europarl.europa.eu"
+   ],
+   [
+    "Consejo de la Unión Europea",
+    "https://www.consilium.europa.eu/es/"
+   ]
+  ]
+ },
+ {
+  "grupo": "Poder Judicial y garantías",
+  "links": [
+   [
+    "Defensor del Pueblo",
+    "https://www.defensordelpueblo.es"
+   ],
+   [
+    "Consejo de Transparencia y Buen Gobierno",
+    "https://www.consejodetransparencia.es"
+   ],
+   [
+    "AEPD · Protección de datos",
+    "https://www.aepd.es"
+   ]
+  ]
+ }
+]

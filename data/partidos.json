@@ -1,0 +1,169 @@
+{
+ "nota": "Escaños 2023 = composición inicial de la XV legislatura (23-J-2023), de memoria del autor: VERIFICAR en congreso.es. Líderes: VERIFICAR. Los resultados 2026 viven en data/resultados.json.",
+ "partidos": [
+  {
+   "id": "sumar",
+   "siglas": "Sumar",
+   "nombre": "Sumar",
+   "color": "#e5195e",
+   "ideologia": "Izquierda / plataforma ecosocial",
+   "web": "https://sumar.es",
+   "escanos_2023": 31,
+   "wiki": "https://es.wikipedia.org/wiki/Sumar_(partido)",
+   "ambito": "Estatal (plataforma)"
+  },
+  {
+   "id": "bildu",
+   "siglas": "EH Bildu",
+   "nombre": "Bildu",
+   "color": "#b5cf18",
+   "ideologia": "Izquierda soberanista vasca",
+   "web": "https://ehbildu.eus",
+   "escanos_2023": 6,
+   "wiki": "https://es.wikipedia.org/wiki/EH_Bildu",
+   "lider": "Arnaldo Otegi",
+   "ambito": "País Vasco y Navarra"
+  },
+  {
+   "id": "erc",
+   "siglas": "ERC",
+   "nombre": "Esquerra Republicana",
+   "color": "#ffb232",
+   "ideologia": "Independentismo catalán de izquierda",
+   "web": "https://www.esquerra.cat",
+   "escanos_2023": 7,
+   "wiki": "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya",
+   "lider": "Oriol Junqueras",
+   "ambito": "Cataluña"
+  },
+  {
+   "id": "bng",
+   "siglas": "BNG",
+   "nombre": "Bloque Nacionalista Galego",
+   "color": "#6dbbea",
+   "ideologia": "Nacionalismo gallego de izquierda",
+   "web": "https://www.bng.gal",
+   "escanos_2023": 1,
+   "wiki": "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+   "lider": "Ana Pontón",
+   "ambito": "Galicia"
+  },
+  {
+   "id": "psoe",
+   "siglas": "PSOE",
+   "nombre": "Partido Socialista Obrero Español",
+   "color": "#e30613",
+   "ideologia": "Socialdemocracia",
+   "web": "https://www.psoe.es",
+   "escanos_2023": 121,
+   "wiki": "https://es.wikipedia.org/wiki/Partido_Socialista_Obrero_Español",
+   "lider": "Pedro Sánchez",
+   "ambito": "Estatal"
+  },
+  {
+   "id": "pnv",
+   "siglas": "PNV",
+   "nombre": "Partido Nacionalista Vasco",
+   "color": "#2e8b3d",
+   "ideologia": "Nacionalismo vasco, democristiano",
+   "web": "https://www.eaj-pnv.eus",
+   "escanos_2023": 5,
+   "wiki": "https://es.wikipedia.org/wiki/Partido_Nacionalista_Vasco",
+   "lider": "Aitor Esteban",
+   "ambito": "País Vasco"
+  },
+  {
+   "id": "cca",
+   "siglas": "CCa",
+   "nombre": "Coalición Canaria",
+   "color": "#f2c500",
+   "ideologia": "Nacionalismo canario",
+   "web": "https://coalicioncanaria.org",
+   "escanos_2023": 1,
+   "wiki": "https://es.wikipedia.org/wiki/Coalición_Canaria",
+   "ambito": "Canarias"
+  },
+  {
+   "id": "junts",
+   "siglas": "Junts",
+   "nombre": "Junts per Catalunya",
+   "color": "#00c3b2",
+   "ideologia": "Independentismo catalán de centroderecha",
+   "web": "https://www.junts.cat",
+   "escanos_2023": 7,
+   "wiki": "https://es.wikipedia.org/wiki/Junts_per_Catalunya",
+   "lider": "Carles Puigdemont",
+   "ambito": "Cataluña"
+  },
+  {
+   "id": "upn",
+   "siglas": "UPN",
+   "nombre": "Unión del Pueblo Navarro",
+   "color": "#1d4a9d",
+   "ideologia": "Regionalismo navarro, centroderecha",
+   "web": "https://upn.org",
+   "escanos_2023": 1,
+   "wiki": "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+   "lider": "Javier Esparza",
+   "ambito": "Navarra"
+  },
+  {
+   "id": "pp",
+   "siglas": "PP",
+   "nombre": "Partido Popular",
+   "color": "#1e8fd5",
+   "ideologia": "Centroderecha / democristiano-liberal",
+   "web": "https://www.pp.es",
+   "escanos_2023": 137,
+   "wiki": "https://es.wikipedia.org/wiki/Partido_Popular_(España)",
+   "lider": "Alberto Núñez Feijóo",
+   "ambito": "Estatal"
+  },
+  {
+   "id": "vox",
+   "siglas": "Vox",
+   "nombre": "Vox",
+   "color": "#63be21",
+   "ideologia": "Derecha nacional-conservadora",
+   "web": "https://www.voxespana.es",
+   "escanos_2023": 33,
+   "wiki": "https://es.wikipedia.org/wiki/Vox_(partido_político)",
+   "lider": "Santiago Abascal",
+   "ambito": "Estatal"
+  },
+  {
+   "id": "psc",
+   "siglas": "PSC",
+   "nombre": "Partit dels Socialistes de Catalunya",
+   "color": "#e8434f",
+   "ideologia": "Socialdemocracia (federado con el PSOE)",
+   "web": "https://www.socialistes.cat",
+   "escanos_2023": null,
+   "wiki": "https://es.wikipedia.org/wiki/Partit_dels_Socialistes_de_Catalunya",
+   "ambito": "Cataluña (federado PSOE)"
+  },
+  {
+   "id": "psn-psoe",
+   "siglas": "PSN-PSOE",
+   "nombre": "Partido Socialista de Navarra",
+   "color": "#c9252f",
+   "ideologia": "Socialdemocracia (federado con el PSOE)",
+   "web": "https://www.socialistasdenavarra.es",
+   "escanos_2023": null,
+   "wiki": "https://es.wikipedia.org/wiki/Partido_Socialista_de_Navarra",
+   "ambito": "Navarra (federado PSOE)"
+  },
+  {
+   "id": "podemos",
+   "siglas": "Podemos",
+   "nombre": "Podemos",
+   "color": "#6a2c70",
+   "ideologia": "Izquierda",
+   "web": "https://podemos.info",
+   "escanos_2023": null,
+   "wiki": "https://es.wikipedia.org/wiki/Podemos_(partido_político)",
+   "lider": "Ione Belarra",
+   "ambito": "Estatal"
+  }
+ ]
+}

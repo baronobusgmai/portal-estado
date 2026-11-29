@@ -1,0 +1,211 @@
+{
+ "ca-andalucia": {
+  "capital": "Sevilla",
+  "estatuto": "1981 (reforma 2007)",
+  "parlamento": {
+   "nombre": "Parlamento de Andalucía",
+   "url": "https://www.parlamentodeandalucia.es"
+  },
+  "lenguas": "Castellano",
+  "partido": "PP",
+  "wiki": "https://es.wikipedia.org/wiki/Andalucía"
+ },
+ "ca-aragon": {
+  "capital": "Zaragoza",
+  "estatuto": "1982 (reforma 2007)",
+  "parlamento": {
+   "nombre": "Cortes de Aragón",
+   "url": "https://www.cortesaragon.es"
+  },
+  "lenguas": "Castellano (aragonés y catalán, lenguas propias protegidas)",
+  "partido": "PP",
+  "wiki": "https://es.wikipedia.org/wiki/Aragón"
+ },
+ "ca-asturias": {
+  "capital": "Oviedo",
+  "estatuto": "1981",
+  "parlamento": {
+   "nombre": "Junta General del Principado",
+   "url": "https://www.jgpa.es"
+  },
+  "lenguas": "Castellano (asturiano/bable, protegido)",
+  "partido": "PSOE",
+  "wiki": "https://es.wikipedia.org/wiki/Principado_de_Asturias"
+ },
+ "ca-baleares": {
+  "capital": "Palma",
+  "estatuto": "1983 (reforma 2007)",
+  "parlamento": {
+   "nombre": "Parlament de les Illes Balears",
+   "url": "https://www.parlamentib.es"
+  },
+  "lenguas": "Castellano y catalán",
+  "partido": "PP",
+  "wiki": "https://es.wikipedia.org/wiki/Islas_Baleares"
+ },
+ "ca-canarias": {
+  "capital": "Santa Cruz de Tenerife y Las Palmas de G.C. (capitalidad compartida)",
+  "estatuto": "1982 (reforma 2018)",
+  "parlamento": {
+   "nombre": "Parlamento de Canarias",
+   "url": "https://www.parcan.es"
+  },
+  "lenguas": "Castellano",
+  "partido": "CCa",
+  "wiki": "https://es.wikipedia.org/wiki/Canarias"
+ },
+ "ca-cantabria": {
+  "capital": "Santander",
+  "estatuto": "1981 (reforma 1998)",
+  "parlamento": {
+   "nombre": "Parlamento de Cantabria",
+   "url": "https://www.parlamentodecantabria.es"
+  },
+  "lenguas": "Castellano",
+  "partido": "PP",
+  "wiki": "https://es.wikipedia.org/wiki/Cantabria"
+ },
+ "ca-clm": {
+  "capital": "Toledo",
+  "estatuto": "1982",
+  "parlamento": {
+   "nombre": "Cortes de Castilla-La Mancha",
+   "url": "https://cortesclm.es"
+  },
+  "lenguas": "Castellano",
+  "partido": "PSOE",
+  "wiki": "https://es.wikipedia.org/wiki/Castilla-La_Mancha"
+ },
+ "ca-cyl": {
+  "capital": "Valladolid (sede de las instituciones)",
+  "estatuto": "1983 (reforma 2007)",
+  "parlamento": {
+   "nombre": "Cortes de Castilla y León",
+   "url": "https://www.cortescyl.es"
+  },
+  "lenguas": "Castellano",
+  "partido": "PP",
+  "wiki": "https://es.wikipedia.org/wiki/Castilla_y_León"
+ },
+ "ca-cataluna": {
+  "capital": "Barcelona",
+  "estatuto": "1979 (nuevo Estatut 2006)",
+  "parlamento": {
+   "nombre": "Parlament de Catalunya",
+   "url": "https://www.parlament.cat"
+  },
+  "lenguas": "Castellano, catalán y aranés",
+  "partido": "PSC",
+  "wiki": "https://es.wikipedia.org/wiki/Cataluña"
+ },
+ "ca-valencia": {
+  "capital": "València",
+  "estatuto": "1982 (reforma 2006)",
+  "parlamento": {
+   "nombre": "Corts Valencianes",
+   "url": "https://www.cortsvalencianes.es"
+  },
+  "lenguas": "Castellano y valenciano",
+  "partido": "PP",
+  "wiki": "https://es.wikipedia.org/wiki/Comunidad_Valenciana"
+ },
+ "ca-extremadura": {
+  "capital": "Mérida",
+  "estatuto": "1983",
+  "parlamento": {
+   "nombre": "Asamblea de Extremadura",
+   "url": "https://www.asambleaex.es"
+  },
+  "lenguas": "Castellano",
+  "partido": "PP",
+  "wiki": "https://es.wikipedia.org/wiki/Extremadura"
+ },
+ "ca-galicia": {
+  "capital": "Santiago de Compostela",
+  "estatuto": "1981",
+  "parlamento": {
+   "nombre": "Parlamento de Galicia",
+   "url": "https://www.parlamentodegalicia.gal"
+  },
+  "lenguas": "Castellano y gallego",
+  "partido": "PP",
+  "wiki": "https://es.wikipedia.org/wiki/Galicia"
+ },
+ "ca-madrid": {
+  "capital": "Madrid",
+  "estatuto": "1983",
+  "parlamento": {
+   "nombre": "Asamblea de Madrid",
+   "url": "https://www.asambleamadrid.es"
+  },
+  "lenguas": "Castellano",
+  "partido": "PP",
+  "wiki": "https://es.wikipedia.org/wiki/Comunidad_de_Madrid"
+ },
+ "ca-murcia": {
+  "capital": "Murcia",
+  "estatuto": "1982",
+  "parlamento": {
+   "nombre": "Asamblea Regional de Murcia",
+   "url": "https://www.asambleamurcia.es"
+  },
+  "lenguas": "Castellano",
+  "partido": "PP",
+  "wiki": "https://es.wikipedia.org/wiki/Región_de_Murcia"
+ },
+ "ca-navarra": {
+  "capital": "Pamplona",
+  "estatuto": "1982 (LORAFNA, régimen foral)",
+  "parlamento": {
+   "nombre": "Parlamento de Navarra",
+   "url": "https://www.parlamentodenavarra.es"
+  },
+  "lenguas": "Castellano y euskera (según zonas)",
+  "partido": "PSN-PSOE",
+  "wiki": "https://es.wikipedia.org/wiki/Comunidad_Foral_de_Navarra"
+ },
+ "ca-euskadi": {
+  "capital": "Vitoria-Gasteiz",
+  "estatuto": "1979",
+  "parlamento": {
+   "nombre": "Parlamento Vasco",
+   "url": "https://www.legebiltzarra.eus"
+  },
+  "lenguas": "Castellano y euskera",
+  "partido": "PNV",
+  "wiki": "https://es.wikipedia.org/wiki/País_Vasco"
+ },
+ "ca-larioja": {
+  "capital": "Logroño",
+  "estatuto": "1982",
+  "parlamento": {
+   "nombre": "Parlamento de La Rioja",
+   "url": "https://www.parlamento-larioja.org"
+  },
+  "lenguas": "Castellano",
+  "partido": "PP",
+  "wiki": "https://es.wikipedia.org/wiki/La_Rioja_(España)"
+ },
+ "ca-ceuta": {
+  "capital": "Ceuta",
+  "estatuto": "1995 (Estatuto de Autonomía)",
+  "parlamento": {
+   "nombre": "Asamblea de Ceuta",
+   "url": null
+  },
+  "lenguas": "Castellano",
+  "partido": "PP",
+  "wiki": "https://es.wikipedia.org/wiki/Ceuta"
+ },
+ "ca-melilla": {
+  "capital": "Melilla",
+  "estatuto": "1995 (Estatuto de Autonomía)",
+  "parlamento": {
+   "nombre": "Asamblea de Melilla",
+   "url": null
+  },
+  "lenguas": "Castellano",
+  "partido": "PP",
+  "wiki": "https://es.wikipedia.org/wiki/Melilla"
+ }
+}
