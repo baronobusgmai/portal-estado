@@ -81,6 +81,22 @@ y pásame el resultado para ajustar el extractor (`extract_results` en app.py).
 Los datos van a `data/resultados.json` (con copia de seguridad y registro en «Cambios recientes»).
 La escritura solo se admite desde 127.0.0.1.
 
+## Despliegue público (Render u otro)
+
+En un servidor público el formulario y el modo automático **no** se aceptan desde «localhost»: hace falta una clave.
+Variables de entorno del servicio:
+
+| Variable | Para qué |
+|---|---|
+| `PORTAL_ADMIN_TOKEN` | Clave de administrador (elige una larga). Se introduce en el enlace «acceso admin» del pie. |
+| `PORTAL_AUTO_URL` | Activa la lectura automática al arrancar, p. ej. `https://eleccionesenespana.es/resultados/` |
+| `PORTAL_AUTO_INTERVAL` | Segundos entre lecturas (mín. 60, por defecto 120) |
+| `PORTAL_PUBLIC=1` | Fuerza modo público (Render ya lo activa con `RENDER`) |
+
+Si usas gunicorn: `gunicorn "app:create_app()" --workers 1 --threads 4` (un solo worker, para no duplicar la lectura).
+El disco de Render gratuito es efímero y el servicio se duerme: los datos se **reconstruyen desde la web al arrancar**,
+pero lo que guardes a mano se pierde al reiniciar. Para cambios permanentes (titulares, etc.) edita `data/*.json` y haz `git push`.
+
 ## Actualización automática y en lote
 
 ```bash
@@ -126,4 +142,3 @@ Ramas disponibles: `corona, legislativo, ejecutivo, judicial, constitucional, ot
 - Los enlaces no se verificaron en vivo al crear el proyecto: ejecuta `python3 app.py check-links`.
 - Es una guía institucional, no una fuente oficial. Los resultados electorales no se almacenan aquí; enlaza a las fuentes oficiales.
 - Ideas de crecimiento: SQLite en lugar de JSON, autenticación para edición web, vista de grafo, histórico por legislatura, exportación a PDF/PNG.
-# portal-estado

@@ -10,7 +10,7 @@
 </head>
 <body>
 <header class="top">
-  <div class="strip"><div class="wrap"><span><i></i>Servidor local · 127.0.0.1:5000</span><span>Expediente: <b>Estado español</b></span><span>Datos revisados: <b>{{ meta.last_review }}</b></span><span id="clock2"></span><span id="strip-e"></span></div></div>
+  <div class="strip"><div class="wrap"><span><i></i>Servidor · {{ request.host }}</span><span>Expediente: <b>Estado español</b></span><span>Datos revisados: <b>{{ meta.last_review }}</b></span><span id="clock2"></span><span id="strip-e"></span></div></div>
   <div class="flag" aria-hidden="true"></div>
   <div class="wrap bar">
     <div>
@@ -129,7 +129,7 @@
 
   <footer class="foot">
     {% if health.checked_at %}<p class="health">Última comprobación automática: {{ health.checked_at.replace('T',' ') }} · enlaces {{ health.links_ok }}/{{ health.links_total }} · datos {{ 'válidos' if health.data_valid else 'con errores' }}</p>{% endif %}
-    <p>Datos en <code>data/*.json</code> · Fuentes oficiales enlazadas en cada ficha · Esto es una guía institucional, no una fuente oficial.</p>
+    <p>Datos en <code>data/*.json</code> · Fuentes oficiales enlazadas en cada ficha · Esto es una guía institucional, no una fuente oficial. · <a href="#" id="adm-link">acceso admin</a></p>
   </footer>
 </main>
 

@@ -56,6 +56,17 @@ class PortalTests(unittest.TestCase):
         self.assertFalse(ref["valido"])
         self.assertFalse(A.extract_results("<p>nada</p>")["valido"])
 
+    def test_admin_publico(self):
+        import os
+        os.environ["RENDER"] = "true"; os.environ["PORTAL_ADMIN_TOKEN"] = "secreto123"
+        try:
+            self.assertEqual(self.c.post("/api/results/probe", json={"url": "http://x"}).status_code, 403)   # loopback no vale en público
+            self.assertFalse(self.c.get("/api/results").get_json()["can_edit"])
+            self.assertEqual(self.c.post("/api/results/auto", json={"activo": False}, headers={"X-Admin-Token": "mal"}).status_code, 403)
+            self.assertTrue(self.c.get("/api/results", headers={"X-Admin-Token": "secreto123"}).get_json()["can_edit"])
+        finally:
+            os.environ.pop("RENDER"); os.environ.pop("PORTAL_ADMIN_TOKEN")
+
     def test_404(self):
         self.assertEqual(self.c.get("/api/node/nope").status_code, 404)
 

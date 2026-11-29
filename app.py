@@ -19,6 +19,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import hmac
+import os
 import re
 import threading
 import time
@@ -166,6 +168,39 @@ def enrich(node: dict) -> dict:
     return {**node, "links": links, "path": path, "children": children,
             "attention": bool(flags & {"en_funciones", "vacante"}),
             "flag": f"/flag/{node['id']}" if auto or node["id"] == "espana" else None}
+
+
+# ----------------------------------------------------------------- acceso de administrador
+def is_admin() -> bool:
+    """En local: solo 127.0.0.1. En un servidor público (Render o PORTAL_PUBLIC=1): solo con la clave PORTAL_ADMIN_TOKEN."""
+    public = bool(os.environ.get("RENDER") or os.environ.get("PORTAL_PUBLIC"))
+    tok = os.environ.get("PORTAL_ADMIN_TOKEN", "")
+    if tok and hmac.compare_digest(request.headers.get("X-Admin-Token", ""), tok):
+        return True
+    return (not public) and request.remote_addr in ("127.0.0.1", "::1")
+
+
+_auto_started = False
+_kick = {"t": 0.0}
+
+
+def start_auto_thread() -> None:
+    global _auto_started
+    if not _auto_started:
+        _auto_started = True
+        threading.Thread(target=auto_loop, daemon=True).start()
+
+
+def boot_auto_from_env() -> None:
+    """PORTAL_AUTO_URL activa el modo automático al arrancar (necesario en Render: el disco es efímero)."""
+    url = os.environ.get("PORTAL_AUTO_URL")
+    if not url:
+        return
+    with _rlock:
+        doc = _read(RESULTS_FILE)
+        doc.setdefault("auto", {}).update(activo=True, url=url, intervalo=max(60, int(os.environ.get("PORTAL_AUTO_INTERVAL", "120"))))
+        _write(RESULTS_FILE, doc)
+    start_auto_thread()
 
 
 # ----------------------------------------------------------------- resultados
@@ -353,6 +388,7 @@ def create_app() -> Flask:
     app = Flask(__name__)
     app.json.ensure_ascii = False
     app.config["TEMPLATES_AUTO_RELOAD"] = True
+    boot_auto_from_env()
     app.config["SEND_FILE_MAX_AGE_DEFAULT"] = 0
 
     @app.get("/")
@@ -382,14 +418,18 @@ def create_app() -> Flask:
     def api_results():
         doc = cached(RESULTS_FILE)
         base = {p["id"]: p.get("escanos_2023") for p in cached(PARTY_FILE)["partidos"]}
-        local = request.remote_addr in ("127.0.0.1", "::1")
+        local = is_admin()
+        au = doc.get("auto", {})
+        if au.get("activo") and time.time() - _kick["t"] > max(60, int(au.get("intervalo", 120))):
+            _kick["t"] = time.time()
+            threading.Thread(target=auto_once, daemon=True).start()
         resp = jsonify({**doc, "base2023": base, "can_edit": local, "server_time": datetime.now().astimezone().isoformat(timespec="seconds")})
         resp.headers["Cache-Control"] = "no-store"
         return resp
 
     @app.post("/api/results/probe")
     def api_probe():
-        if request.remote_addr not in ("127.0.0.1", "::1"):
+        if not is_admin():
             abort(403)
         url = (request.get_json(silent=True) or {}).get("url", "")
         try:
@@ -399,7 +439,7 @@ def create_app() -> Flask:
 
     @app.post("/api/results/auto")
     def api_auto():
-        if request.remote_addr not in ("127.0.0.1", "::1"):
+        if not is_admin():
             abort(403)
         d = request.get_json(silent=True) or {}
         with _rlock:
@@ -420,7 +460,7 @@ def create_app() -> Flask:
 
     @app.post("/api/results")
     def api_results_post():
-        if request.remote_addr not in ("127.0.0.1", "::1"):
+        if not is_admin():
             abort(403)
         data = request.get_json(silent=True) or {}
         upd = {k: data.get(k) for k in ("escrutado", "participacion", "estado", "fuente")}
@@ -676,7 +716,7 @@ def cmd_apply(a) -> None:
 
 
 def cmd_serve(a) -> None:
-    threading.Thread(target=auto_loop, daemon=True).start()  # actualización automática (si está activada en el portal)
+    start_auto_thread()  # actualización automática (si está activada en el portal)
     create_app().run(host=a.host, port=a.port, debug=a.debug, use_reloader=False)
 
 

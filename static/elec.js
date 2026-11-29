@@ -4,6 +4,8 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const ORDER = ["sumar", "podemos", "bildu", "erc", "bng", "psoe", "pnv", "cca", "junts", "upn", "pp", "vox"];
   const MAJ = 176, TOTAL = 350;
+  const tok = () => { try { return sessionStorage.getItem("tok") || ""; } catch (e) { return ""; } };
+  const HDR = (extra = {}) => ({ "X-Admin-Token": tok(), ...extra });
 
   document.addEventListener("portal:ready", () => {
     const P = window.Portal, el = P.el, ex = P.state.extra;
@@ -134,7 +136,7 @@
           el("label", { class: "chk" }, el("input", { id: "a-on", type: "checkbox", checked: !!a.activo }), " Activar")),
         el("div", { id: "a-out", class: "a-out" }), el("p", { class: "vs" }, "Estado: ", el("b", { id: "a-state" }, "—")));
       $("#a-sel").addEventListener("change", e => { if (e.target.value) $("#a-url").value = e.target.value; });
-      const post = (u, b) => fetch(u, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) });
+      const post = (u, b) => fetch(u, { method: "POST", headers: HDR({ "Content-Type": "application/json" }), body: JSON.stringify(b) });
       $("#a-probe").addEventListener("click", async () => {
         $("#a-out").textContent = "Leyendo…";
         const r = await post("/api/results/probe", { url: $("#a-url").value }), j = await r.json();
@@ -163,7 +165,7 @@
         const body = { estado: $("#f-est").value, fuente: $("#f-src").value, texto: $("#f-txt").value, partidos: {} };
         if ($("#f-esc").value) body.escrutado = $("#f-esc").value; if ($("#f-par").value) body.participacion = $("#f-par").value;
         $$("#aform [data-p]").forEach(i => { if (i.value !== "") (body.partidos[i.dataset.p] ||= {})[i.dataset.f] = i.value; });
-        const r = await fetch("/api/results", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+        const r = await fetch("/api/results", { method: "POST", headers: HDR({ "Content-Type": "application/json" }), body: JSON.stringify(body) });
         const j = await r.json(); $("#f-msg").textContent = r.ok ? "✓ Guardado" : "✗ " + (j.error || r.status);
         if (r.ok) { $("#f-txt").value = ""; $$("#aform [data-p]").forEach(i => i.value = ""); load(); }
       });
@@ -172,7 +174,7 @@
     // ---------- carga + sondeo periódico
     async function load() {
       try {
-        const j = await (await fetch("/api/results", { cache: "no-store" })).json();
+        const j = await (await fetch("/api/results", { cache: "no-store", headers: HDR() })).json();
         offset = Date.parse(j.server_time) - Date.now();
         const changed = lastUpd !== null && j.actualizado !== lastUpd;
         R = j; lastUpd = j.actualizado; render(); tick();
@@ -196,6 +198,8 @@
     $("#howto").replaceChildren(...HOW.map(([b, t]) => el("div", { class: "card" }, el("b", {}, b), el("span", {}, t))));
     const L = ex.enlaces.find(g => g.grupo.startsWith("Seguimiento"));
     if (L) $("#e-links").replaceChildren(...L.links.map(([l, u]) => el("a", { href: u, target: "_blank", rel: "noopener noreferrer" }, el("b", {}, l), el("span", {}, new URL(u).hostname.replace(/^www\./, "")))));
+    const adm = document.getElementById("adm-link");
+    if (adm) adm.addEventListener("click", ev => { ev.preventDefault(); const t = prompt("Clave de administrador:"); if (t !== null) { try { sessionStorage.setItem("tok", t); } catch (e) {} seen = false; load(); document.querySelector("[data-view=elec]").click(); } });
     load();
   });
 })();
