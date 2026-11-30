@@ -263,3 +263,12 @@ dialog.wdlg::backdrop{background:rgba(0,0,0,.55)}
 .dipt{border-collapse:collapse;width:100%;font-size:.85rem}.dipt th{position:sticky;top:0;background:#14202b;text-align:left;padding:6px 8px}
 .dipt td{padding:5px 8px;border-bottom:1px solid rgba(127,127,127,.2)}.dipt tbody tr{cursor:pointer}.dipt tbody tr:hover{background:rgba(127,127,127,.14)}
 .dipt .n{text-align:right;white-space:nowrap}.dipt tr.baja{opacity:.5;text-decoration:line-through}
+
+/* ---- mapa de autonomías: rejilla uniforme, bandera completa arriba ---- */
+.tilemap{grid-template-columns:repeat(auto-fill,minmax(168px,1fr))!important;grid-auto-rows:auto!important;gap:12px!important}
+.tile{justify-content:flex-start!important;padding:0!important;gap:0!important;background:#0d1722!important}
+.tile::after{display:none!important}
+.tile .tf{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:3/2;background:rgba(127,127,127,.15);border-bottom:2px solid var(--p);overflow:hidden}
+.tile .tf img{position:static!important;width:100%;height:100%;object-fit:contain!important;filter:none!important}
+.tile>span:not(.tf){padding:0 10px}.tile .tn{margin-top:8px}.tile .tp{min-height:2.4em;margin-bottom:2px;line-height:1.2}
+.tile .pchip{margin:4px 10px 10px!important}

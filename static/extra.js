@@ -52,13 +52,13 @@
       "ca-andalucia": [1, 3, 3, 1], "ca-murcia": [4, 3], "ca-canarias": [0, 4], "ca-ceuta": [2, 4], "ca-melilla": [4, 4]
     };
     const cnt = {};
-    Object.entries(POS).forEach(([id, [c, r, w = 1, h = 1]]) => {
+    Object.entries(POS).sort((a, b) => a[1][1] - b[1][1] || a[1][0] - b[1][0]).forEach(([id]) => {
       const n = P.state.byId[id], a = ex.autonomias[id]; if (!n) return;
       const p = partyOf(a.partido), h0 = n.holders[0];
       cnt[a.partido] = (cnt[a.partido] || 0) + 1;
-      const t = el("button", { class: "tile", style: `grid-column:${c + 1}/span ${w};grid-row:${r + 1}/span ${h};--p:${p ? p.color : "#888"}`,
+      const t = el("button", { class: "tile", style: `--p:${p ? p.color : "#888"}`,
         onclick: () => P.openNode(id), title: n.name },
-        el("img", { src: n.flag, alt: "", loading: "lazy" }),
+        el("span", { class: "tf" }, el("img", { src: n.flag, alt: "", loading: "lazy" })),
         el("span", { class: "tn" }, n.name.replace("Ciudad Autónoma de ", "").replace("Comunidad Foral de ", "").replace("Principado de ", "").replace("Comunidad de ", "").replace("Región de ", "")),
         el("span", { class: "tp" }, h0 && h0.name ? h0.name : "—"),
         el("span", { class: "pchip" }, a.partido));
