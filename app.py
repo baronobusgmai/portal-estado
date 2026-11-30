@@ -206,7 +206,8 @@ def boot_auto_from_env() -> None:
 
 # ----------------------------------------------------------------- resultados
 ALIAS = {"cc": "cca", "ehbildu": "bildu", "eh": "bildu", "junts": "junts", "juntsxcat": "junts", "ciu": "junts", "unp": "upn",
-         "sumar": "sumar", "vox": "vox", "pp": "pp", "psoe": "psoe", "erc": "erc", "pnv": "pnv", "bng": "bng", "podemos": "podemos"}
+         "sumar": "sumar", "vox": "vox", "pp": "pp", "psoe": "psoe", "erc": "erc", "pnv": "pnv", "bng": "bng", "podemos": "podemos",
+         "amplio": "frente-amplio", "frenteamplio": "frente-amplio", "fa": "frente-amplio", "adelante": "adelante", "andalucia": "adelante"}
 _rlock = threading.Lock()
 
 

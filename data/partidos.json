@@ -164,6 +164,30 @@
    "wiki": "https://es.wikipedia.org/wiki/Podemos_(partido_político)",
    "lider": "Ione Belarra",
    "ambito": "Estatal"
+  },
+  {
+   "id": "frente-amplio",
+   "siglas": "Frente Amplio",
+   "nombre": "Frente Amplio (bloque a la izquierda del PSOE, antes Sumar; verificar)",
+   "color": "#e5007d",
+   "ideologia": "Izquierda",
+   "web": "https://es.wikipedia.org/wiki/Frente_Amplio",
+   "escanos_2023": 0,
+   "wiki": "https://es.wikipedia.org/wiki/Frente_Amplio",
+   "ambito": "verificar",
+   "lider": ""
+  },
+  {
+   "id": "adelante",
+   "siglas": "Adelante Andalucía",
+   "nombre": "Adelante Andalucía",
+   "color": "#2e8b57",
+   "ideologia": "Izquierda",
+   "web": "https://es.wikipedia.org/wiki/Adelante_Andalucía",
+   "escanos_2023": 0,
+   "wiki": "https://es.wikipedia.org/wiki/Adelante_Andalucía",
+   "ambito": "verificar",
+   "lider": ""
   }
  ]
 }

@@ -1,13 +1,47 @@
 {
- "estado": "sin_datos",
+ "estado": "provisional",
  "fecha_eleccion": "2026-11-29",
  "cierre_colegios": "2026-11-29T20:00:00+01:00",
  "primeros_resultados": "2026-11-29T21:00:00+01:00",
- "actualizado": null,
- "escrutado": null,
- "participacion": null,
- "fuente": "",
- "partidos": {},
+ "actualizado": "2026-11-30T09:48:41+01:00",
+ "escrutado": 99.99,
+ "participacion": 79.52,
+ "fuente": "El Español (escrutinio provisional Interior), 30-nov-2026; PP incluye 2 UPN",
+ "partidos": {
+  "pp": {
+   "escanos": 134
+  },
+  "psoe": {
+   "escanos": 116
+  },
+  "vox": {
+   "escanos": 52
+  },
+  "erc": {
+   "escanos": 11
+  },
+  "bildu": {
+   "escanos": 7
+  },
+  "junts": {
+   "escanos": 5
+  },
+  "bng": {
+   "escanos": 3
+  },
+  "pnv": {
+   "escanos": 3
+  },
+  "cca": {
+   "escanos": 2
+  },
+  "frente-amplio": {
+   "escanos": 13
+  },
+  "adelante": {
+   "escanos": 4
+  }
+ },
  "auto": {
   "activo": false,
   "url": "https://eleccionesenespana.es/resultados/",
