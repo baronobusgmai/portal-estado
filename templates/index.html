@@ -29,6 +29,7 @@
     <button class="tab" data-view="parl">Congreso y partidos</button>
     <button class="tab" data-view="world">Mundo</button>
     <button class="tab" data-view="links">Enlaces</button>
+    <button class="tab" data-view="cambios">Cambios y transición</button>
     <button class="tab" data-view="gallery">Infografías</button>
   </nav>
 </header>
@@ -50,6 +51,7 @@
   </section>
 
   <div id="view-inst" class="view">
+    <div id="funciones" class="funciones" hidden></div>
     <section class="crown" id="crown"></section>
     <div class="trunk" aria-hidden="true"></div>
     <section id="grid" class="grid" aria-live="polite"></section>
@@ -142,6 +144,16 @@
     <div id="linkdir"></div>
   </div>
 
+  <div id="view-cambios" class="view" hidden>
+    <h2 class="vt">Transición de Gobierno</h2>
+    <p class="vs" id="tr-nota"></p>
+    <ol id="tr-line" class="trline"></ol>
+    <h2 class="vt">Historial de cambios</h2>
+    <div class="dipbar"><input id="ch-q" type="search" placeholder="Buscar persona, cargo o texto…" aria-label="Buscar cambios"><select id="ch-n" aria-label="Cargo"></select></div>
+    <p class="vs" id="ch-sum"></p>
+    <ul id="ch-list" class="chlist"></ul>
+  </div>
+
   <div id="view-gallery" class="view" hidden>
     <h2 class="vt">Infografías</h2>
     <p class="vs">Gráficos de apoyo generados con IA. Pueden contener errores: la información de referencia es la del portal (<code>data/*.json</code>).</p>
@@ -166,5 +178,6 @@
 <script src="{{ url_for('static', filename='elec.js') }}"></script>
   <script src="{{ url_for('static', filename='world.js') }}"></script>
   <script src="{{ url_for('static', filename='dip.js') }}"></script>
+  <script src="{{ url_for('static', filename='cambios.js') }}"></script>
 </body>
 </html>

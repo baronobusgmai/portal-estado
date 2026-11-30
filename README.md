@@ -154,3 +154,10 @@ python3 app.py dip cargo "Nombre" --cargo vicepresidente        # presidente|vic
 python3 app.py dip alta "Nuevo Nombre" --circ Madrid --grupo pp --detalle "Sustituye a X"
 python3 app.py dip grupo "Nombre" --grupo fa
 ```
+
+## Transición de Gobierno y cambios
+Pestaña «Cambios y transición»: línea de hitos (`data/transicion.json`) e historial de `changelog.json` con buscador. Mientras `gobierno_en_funciones` sea true, la pestaña Instituciones muestra un aviso. Actualizar:
+```
+python3 app.py hito constitucion --fecha 2026-12-17 --detalle "Mesa: …"
+python3 app.py hito en-funciones --estado hecho --fecha 2026-12-20   # fin del Gobierno en funciones
+```

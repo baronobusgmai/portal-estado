@@ -49,6 +49,7 @@ PARTY_FILE = DATA / "partidos.json"
 LINKS_FILE = DATA / "enlaces.json"
 WORLD_FILE = DATA / "mundo.json"
 DIP_FILE = DATA / "diputados.json"
+TRANS_FILE = DATA / "transicion.json"
 RESULTS_FILE = DATA / "resultados.json"
 FLAG_DIR = BASE / "static" / "flags"
 CONGRESS_SEATS = 350
@@ -487,6 +488,14 @@ def create_app() -> Flask:
             return jsonify({"error": str(e)}), 400
         return jsonify(doc)
 
+    @app.get("/api/cambios")
+    def api_cambios():
+        log = cached(LOG_FILE)
+        nodes = {n["id"]: n["name"] for n in cached(NODES_FILE)}
+        ents = [{**e, "nodo": nodes.get(e["node"], e["node"])} for e in log["entries"]]
+        ents.sort(key=lambda e: e["date"], reverse=True)
+        return jsonify({"last_review": log.get("last_review"), "note": log.get("note", ""), "entries": ents, "transicion": cached(TRANS_FILE)})
+
     @app.get("/api/diputados")
     def api_diputados():
         return jsonify(cached(DIP_FILE))
@@ -601,6 +610,30 @@ def cmd_dip(a) -> None:
     print(f"OK · {d['nombre']} · {a.tipo} · {when}")
 
 
+def cmd_hito(a) -> None:
+    """Actualiza la transición de Gobierno: un hito o el modo 'en funciones'."""
+    doc = _read(TRANS_FILE)
+    when = _check_date(a.fecha) if a.fecha else ""
+    if a.hito == "en-funciones":
+        doc["gobierno_en_funciones"] = a.estado != "hecho"
+        if a.estado == "hecho":
+            doc["fin"] = when or date.today().isoformat()
+        txt = "Gobierno en funciones" if doc["gobierno_en_funciones"] else "Fin del Gobierno en funciones"
+    else:
+        h = next((x for x in doc["hitos"] if x["id"] == a.hito), None)
+        if not h:
+            sys.exit("Hito desconocido. Usa: en-funciones, " + ", ".join(x["id"] for x in doc["hitos"]))
+        h["estado"] = a.estado
+        if when:
+            h["fecha"] = when
+        if a.detalle:
+            h["detalle"] = a.detalle
+        txt = f"{h['titulo']}: {a.estado}" + (f" ({a.detalle})" if a.detalle else "")
+    _write(TRANS_FILE, doc)
+    _log("congreso", "Transición de Gobierno · " + txt, when or date.today().isoformat())
+    print("OK ·", txt)
+
+
 def cmd_set(a) -> None:
     nodes = _read(NODES_FILE)
     node = next((n for n in nodes if n["id"] == a.node), None)
@@ -695,6 +728,8 @@ def validate() -> list[str]:
     errors += [f"mundo.json: id duplicado '{i}'" for i in set(ids) if ids.count(i) > 1]
     for c in w["paises"]:
         errors += [f"mundo.json: {c['id']}: organización desconocida '{o}'" for o in c["orgs"] if o not in w["orgs"]]
+    tr = _read(TRANS_FILE)
+    errors += [f"transicion.json: estado inválido en '{h['id']}'" for h in tr["hitos"] if h["estado"] not in ("pendiente", "hecho")]
     dd = _read(DIP_FILE)
     ids = [d["id"] for d in dd["diputados"]]
     errors += [f"diputados.json: id duplicado '{i}'" for i in set(ids) if ids.count(i) > 1]
@@ -995,6 +1030,8 @@ def main() -> None:
     s = sub.add_parser("dip", help="historial de diputados (alta/baja/cargo/grupo/otro)")
     s.add_argument("tipo", choices=["alta", "baja", "cargo", "grupo", "otro"]); s.add_argument("quien", help="id o parte del nombre (en 'alta', el nombre completo)")
     s.add_argument("--detalle"); s.add_argument("--fecha"); s.add_argument("--cargo"); s.add_argument("--circ"); s.add_argument("--grupo"); s.set_defaults(fn=cmd_dip)
+    s = sub.add_parser("hito", help="transición de Gobierno: hito o 'en-funciones'")
+    s.add_argument("hito"); s.add_argument("--estado", choices=["pendiente", "hecho"], default="hecho"); s.add_argument("--fecha"); s.add_argument("--detalle"); s.set_defaults(fn=cmd_hito)
     sub.add_parser("validate").set_defaults(fn=cmd_validate)
     s = sub.add_parser("check-links"); s.add_argument("--timeout", type=int, default=10); s.set_defaults(fn=cmd_check_links)
 

@@ -272,3 +272,14 @@ dialog.wdlg::backdrop{background:rgba(0,0,0,.55)}
 .tile .tf img{position:static!important;width:100%;height:100%;object-fit:contain!important;filter:none!important}
 .tile>span:not(.tf){padding:0 10px}.tile .tn{margin-top:8px}.tile .tp{min-height:2.4em;margin-bottom:2px;line-height:1.2}
 .tile .pchip{margin:4px 10px 10px!important}
+
+/* ---- Transición y cambios ---- */
+.funciones{border:1px solid #d9a000;background:rgba(217,160,0,.12);border-radius:8px;padding:.6rem .9rem;margin:0 0 1rem;font-size:.9rem}
+.trline{list-style:none;margin:.8rem 0 1.5rem;padding:0;border-left:2px solid rgba(127,127,127,.4)}
+.trline li{display:flex;gap:.7rem;padding:.45rem 0 .45rem .8rem;position:relative;opacity:.75}.trline li.ok{opacity:1}
+.trline li i{font-style:normal;width:1.4rem;height:1.4rem;border-radius:50%;border:2px solid rgba(127,127,127,.6);display:flex;align-items:center;justify-content:center;font-size:.8rem;flex:none;margin-left:-1.7rem;background:#0d1722}
+.trline li.ok i{border-color:#2e9b5a;color:#2e9b5a}.trline small{display:block;opacity:.75}
+.chlist{list-style:none;padding:0;margin:0}.chlist li{display:grid;grid-template-columns:150px 1fr;gap:.2rem .8rem;padding:.55rem 0;border-bottom:1px solid rgba(127,127,127,.25)}
+.chlist time{opacity:.7;font-size:.8rem}.chlist b{grid-column:2}.chlist span{grid-column:2;font-size:.9rem}
+@media(max-width:600px){.chlist li{grid-template-columns:1fr}.chlist b,.chlist span{grid-column:1}}
+.tabs{flex-wrap:wrap!important;overflow-x:visible!important}

@@ -96,3 +96,12 @@ def test_diputados():
     assert len(d["diputados"]) > 300 and d["meta"]["retribuciones"]["asignacion_constitucional"] == 3366.99
     assert not [e for e in A.validate() if "diputados" in e]
     assert b"dip-t" in c.get("/").data
+
+
+def test_cambios_transicion():
+    import app as A
+    c = A.create_app().test_client()
+    d = c.get("/api/cambios").get_json()
+    assert d["entries"] and d["transicion"]["gobierno_en_funciones"] and len(d["transicion"]["hitos"]) >= 6
+    assert d["entries"] == sorted(d["entries"], key=lambda e: e["date"], reverse=True)
+    assert not [e for e in A.validate() if "transicion" in e]

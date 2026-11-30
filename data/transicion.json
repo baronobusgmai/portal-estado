@@ -1,0 +1,15 @@
+{
+ "gobierno_en_funciones": true,
+ "desde": "2026-11-29",
+ "nota": "Tras las elecciones, el Gobierno anterior continúa en funciones hasta que tome posesión el nuevo (art. 101 CE). Plazos legales: Cortes constituidas en 25 días desde las elecciones (art. 68.6 CE); si ningún candidato obtiene la confianza en 2 meses desde la primera votación, se disuelven las Cortes (art. 99.5 CE). Las fechas concretas no están confirmadas: se rellenan con `python3 app.py hito`.",
+ "hitos": [
+  {"id": "elecciones", "titulo": "Elecciones generales", "estado": "hecho", "fecha": "2026-11-29", "detalle": "Escrutinio provisional: PP 134, PSOE 116, Vox 52…"},
+  {"id": "proclamacion", "titulo": "Proclamación de electos (Juntas Electorales)", "estado": "pendiente", "fecha": "", "detalle": "Publicación en el BOE"},
+  {"id": "constitucion", "titulo": "Constitución de las Cortes y elección de la Mesa", "estado": "pendiente", "fecha": "", "detalle": "Plazo legal: antes del 24-dic-2026 (25 días desde el 29-N)"},
+  {"id": "consultas", "titulo": "Ronda de consultas del Rey con los grupos", "estado": "pendiente", "fecha": "", "detalle": ""},
+  {"id": "propuesta", "titulo": "Propuesta de candidato a la Presidencia", "estado": "pendiente", "fecha": "", "detalle": "Por el Rey, con refrendo de la Presidencia del Congreso"},
+  {"id": "investidura", "titulo": "Debate y votación de investidura", "estado": "pendiente", "fecha": "", "detalle": "Mayoría absoluta (176) en 1.ª votación; simple en la 2.ª, 48 h después"},
+  {"id": "nombramiento", "titulo": "Nombramiento y toma de posesión del Presidente", "estado": "pendiente", "fecha": "", "detalle": ""},
+  {"id": "ministros", "titulo": "Nombramiento y toma de posesión de ministros", "estado": "pendiente", "fecha": "", "detalle": "Fin del Gobierno en funciones"}
+ ]
+}
