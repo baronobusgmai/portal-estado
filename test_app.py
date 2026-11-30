@@ -113,3 +113,14 @@ def test_historia():
     d = c.get("/api/historia").get_json()
     assert len(d["eventos"]) > 30 and any(x["id"] == "dhondt" for x in d["conceptos"])
     assert not [e for e in A.validate() if "historia" in e]
+
+
+def test_legislaturas_export_import(tmp_path, monkeypatch):
+    import app as A
+    c = A.create_app().test_client()
+    d = c.get("/api/legislaturas").get_json()
+    assert [e["id"] for e in d["elecciones"][:3]] == ["2019a", "2019n", "2023"]
+    for e in d["elecciones"]:
+        assert sum(e["escanos"].values()) <= 350
+    assert c.get("/api/export").status_code == 200  # loopback = admin en local
+    assert A.seed_data() == []                      # sin PORTAL_DATA_DIR no hace nada

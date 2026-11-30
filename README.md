@@ -164,3 +164,14 @@ python3 app.py hito en-funciones --estado hecho --fecha 2026-12-20   # fin del G
 
 ## Historia y conceptos
 Pestaña «Historia y conceptos» (`data/historia.json`, API `/api/historia`): cronología 1812-2026 por épocas, con buscador y chips ⓘ que abren la explicación de cada concepto; glosario de 31 conceptos (D'Hondt, investidura, moción de censura, art. 155…) y calculadora D'Hondt interactiva. Texto redactado por IA a partir de conocimiento general: contrastar fechas antes de publicar.
+
+## Persistencia de datos en Render
+Por defecto el disco de Render es efímero. Opciones:
+1. **Disco persistente** (plan de pago): crea un Disk montado en `/var/data` y define `PORTAL_DATA_DIR=/var/data`. Al arrancar se copian los JSON que falten desde el repo; los cambios del panel admin se conservan. `python3 app.py reseed [--only fichero.json]` restaura desde la semilla.
+2. **Sin disco**: edita con la CLI en local y haz `git push`. Si has editado en la web, descarga una copia con `GET /api/export` (cabecera `X-Admin-Token`) y súbela al repo.
+
+## Lista oficial de diputados
+`python3 app.py dip-check` cuadra la lista con los escaños de `resultados.json`. Cuando haya lista oficial en CSV (`nombre;circ;grupo;marca`): `python3 app.py dip-import lista.csv` (conserva el historial de quien ya estaba).
+
+## Otras utilidades
+Comparador de legislaturas y simulador de mayorías (pestaña Congreso), buscador global (`/` o botón «Buscar»), botón «Imprimir» (hoja de estilos de impresión), aviso de novedades en «Cambios y transición», revisión semanal de enlaces (`.github/workflows/links.yml`).

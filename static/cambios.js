@@ -14,11 +14,22 @@
       next ? el("span", {}, "Siguiente hito: " + next.titulo + ".") : null);
     b.hidden = false;
   }
+  const SEEN = "portal_seen";
+  const seen = () => { try { return localStorage.getItem(SEEN); } catch (e) { return null; } };
+  const markSeen = () => { try { localStorage.setItem(SEEN, new Date().toISOString().slice(0, 10)); } catch (e) {} };
+  function badge(d) {
+    const t = document.querySelector('.tab[data-view="cambios"]'); if (!t) return;
+    const s0 = seen();
+    if (!s0) { markSeen(); return; }  // primera visita: nada es "nuevo"
+    const n = d.entries.filter(e => e.date > s0).length + d.transicion.hitos.filter(h => h.estado === "hecho" && h.fecha > s0).length;
+    t.querySelector(".nbadge") && t.querySelector(".nbadge").remove();
+    if (n) t.append(el("span", { class: "nbadge", title: `${n} novedades desde tu última visita (${fmt(s0)})` }, String(n)));
+  }
   function list() {
     const q = norm($("#ch-q").value), n = $("#ch-n").value;
     const L = C.entries.filter(e => (!n || e.node === n) && (!q || norm(e.text + " " + e.nodo).includes(q)));
     $("#ch-sum").textContent = `${L.length} de ${C.entries.length} cambios · última revisión: ${fmt(C.last_review)}${C.note ? " · " + C.note : ""}`;
-    $("#ch-list").replaceChildren(...L.map(e => el("li", {}, el("time", {}, fmt(e.date)), el("b", {}, e.nodo), el("span", {}, e.text))));
+    $("#ch-list").replaceChildren(...L.map(e => el("li", { class: seen() && e.date > seen() ? "nuevo" : "" }, el("time", {}, fmt(e.date)), el("b", {}, e.nodo), el("span", {}, e.text))));
   }
   async function load() {
     if (loaded) return; loaded = true;
@@ -31,9 +42,10 @@
     $("#ch-n").replaceChildren(el("option", { value: "" }, "Todos los cargos"), ...nodes.map(([id, nm]) => el("option", { value: id }, nm)));
     $("#ch-q").addEventListener("input", list); $("#ch-n").addEventListener("input", list);
     list();
+    markSeen(); const nb = document.querySelector(".nbadge"); if (nb) nb.remove();
   }
   // el aviso debe verse desde el inicio, aunque no se abra la pestaña
-  fetch("/api/cambios").then(r => r.json()).then(d => { C = d; banner(d.transicion); }).catch(() => {});
+  fetch("/api/cambios").then(r => r.json()).then(d => { C = d; banner(d.transicion); badge(d); }).catch(() => {});
   window.addEventListener("view", e => { if (e.detail === "cambios") load(); });
   const t = document.querySelector('.tab[data-view="cambios"]'); if (t) t.addEventListener("click", load);
 })();

@@ -296,3 +296,21 @@ dialog.wdlg::backdrop{background:rgba(0,0,0,.55)}
 .calc label input{width:90px}.dt,.dq{border-collapse:collapse;width:100%;margin:.6rem 0;font-size:.85rem}.dt th,.dt td,.dq th,.dq td{padding:4px 8px;border-bottom:1px solid rgba(127,127,127,.25);text-align:left}
 .dt td.s{font-weight:700;font-size:1.1rem;color:var(--accent,#4af)}.dq td.w{background:rgba(74,170,255,.25);font-weight:700}
 @media(max-width:600px){.hev{grid-template-columns:1fr}}
+
+/* ---- Comparador, búsqueda, novedades, impresión ---- */
+.cmpbars{overflow-x:auto}.cmpsvg{width:100%;min-width:560px;height:auto}.cmpsvg .cl{fill:currentColor;font:600 12px sans-serif}.cmpsvg .cv{fill:currentColor;font:11px sans-serif;opacity:.85}
+.cmpleg{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.8rem;opacity:.8;margin:.3rem 0 1rem}
+.majbar{position:relative;height:16px;background:rgba(127,127,127,.25);border-radius:8px;overflow:visible;margin:.4rem 0}.majbar i{display:block;height:100%;border-radius:8px}.majbar u{position:absolute;left:50.29%;top:-4px;bottom:-4px;width:2px;background:#fff;text-decoration:none}
+#cmp-sim select{padding:.4rem;border:1px solid rgba(127,127,127,.5);background:transparent;color:inherit;border-radius:6px;margin-bottom:.5rem}#cmp-sim option,.calc option{background:#14202b;color:#fff}
+.calc select{padding:.3rem;border:1px solid rgba(127,127,127,.5);background:transparent;color:inherit;border-radius:5px}
+.sresl{max-height:60vh;overflow:auto;margin-top:.6rem}.sres{display:flex;gap:.6rem;align-items:baseline;width:100%;text-align:left;padding:.5rem .4rem;border:0;border-bottom:1px solid rgba(127,127,127,.25);background:transparent;color:inherit;font:inherit;cursor:pointer}.sres:hover{background:rgba(127,127,127,.15)}.sres .wtag{flex:none;min-width:5.5rem;text-align:center}.sres small{opacity:.65;margin-left:auto;text-align:right}
+.nbadge{margin-left:.4rem;background:#d9a000;color:#000;border-radius:9px;padding:0 6px;font:700 .7rem sans-serif}.chlist li.nuevo{border-left:3px solid #d9a000;padding-left:.6rem}.chlist li.nuevo b::after{content:" · NUEVO";color:#d9a000;font-size:.7rem}
+@media print{
+  body{background:#fff!important;color:#000!important}
+  .strip,.tabs,.controls,#btn-theme,#btn-search,#btn-print,.foot,#drawer,dialog,.dipbar,.chips,.seg,.wq,#h-eras{display:none!important}
+  .view[hidden]{display:none!important}.view{display:block!important}
+  *{box-shadow:none!important;text-shadow:none!important}
+  .dipwrap{max-height:none!important;overflow:visible!important}.dipt th{position:static!important;background:#eee!important;color:#000!important}
+  .hev,.gcard,.wcard,.tile,.calc{break-inside:avoid;border-color:#999!important;background:#fff!important;color:#000!important}
+  a{color:#000!important}
+}

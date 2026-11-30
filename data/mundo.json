@@ -28,7 +28,8 @@
    ],
    "web": "https://www.whitehouse.gov",
    "wiki": "https://es.wikipedia.org/wiki/Estados_Unidos",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "cn",
@@ -47,7 +48,8 @@
    ],
    "web": "https://english.www.gov.cn",
    "wiki": "https://es.wikipedia.org/wiki/China",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "ru",
@@ -66,7 +68,8 @@
    ],
    "web": "http://en.kremlin.ru",
    "wiki": "https://es.wikipedia.org/wiki/Rusia",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "in",
@@ -84,7 +87,8 @@
    ],
    "web": "https://www.india.gov.in",
    "wiki": "https://es.wikipedia.org/wiki/India",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "jp",
@@ -101,7 +105,8 @@
    ],
    "web": "https://www.kantei.go.jp/jp/index-e.html",
    "wiki": "https://es.wikipedia.org/wiki/Japón",
-   "verificar": "Primer ministro no reconfirmado en nov-2026"
+   "verificar": "Primer ministro no reconfirmado en nov-2026",
+   "verificado": "pendiente"
   },
   {
    "id": "gb",
@@ -121,7 +126,8 @@
    ],
    "web": "https://www.gov.uk",
    "wiki": "https://es.wikipedia.org/wiki/Reino_Unido",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "fr",
@@ -142,7 +148,8 @@
    ],
    "web": "https://www.elysee.fr",
    "wiki": "https://es.wikipedia.org/wiki/Francia",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "de",
@@ -161,7 +168,8 @@
    ],
    "web": "https://www.bundesregierung.de",
    "wiki": "https://es.wikipedia.org/wiki/Alemania",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "it",
@@ -180,7 +188,8 @@
    ],
    "web": "https://www.governo.it",
    "wiki": "https://es.wikipedia.org/wiki/Italia",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "es",
@@ -197,7 +206,8 @@
    ],
    "web": "/",
    "wiki": "https://es.wikipedia.org/wiki/España",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "pl",
@@ -214,7 +224,8 @@
    ],
    "web": "https://www.gov.pl",
    "wiki": "https://es.wikipedia.org/wiki/Polonia",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "ua",
@@ -228,7 +239,8 @@
    "orgs": [],
    "web": "https://www.president.gov.ua/en",
    "wiki": "https://es.wikipedia.org/wiki/Ucrania",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "tr",
@@ -245,7 +257,8 @@
    ],
    "web": "https://www.tccb.gov.tr/en",
    "wiki": "https://es.wikipedia.org/wiki/Turquía",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "il",
@@ -259,7 +272,8 @@
    "orgs": [],
    "web": "https://www.gov.il/en",
    "wiki": "https://es.wikipedia.org/wiki/Israel",
-   "verificar": "Gobierno en transición tras las elecciones: verificar"
+   "verificar": "Gobierno en transición tras las elecciones: verificar",
+   "verificado": "pendiente"
   },
   {
    "id": "ir",
@@ -275,7 +289,8 @@
    ],
    "web": "https://president.ir/en",
    "wiki": "https://es.wikipedia.org/wiki/Irán",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "sa",
@@ -291,7 +306,8 @@
    ],
    "web": "https://www.my.gov.sa",
    "wiki": "https://es.wikipedia.org/wiki/Arabia_Saudí",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "pk",
@@ -307,7 +323,8 @@
    ],
    "web": "https://pakistan.gov.pk",
    "wiki": "https://es.wikipedia.org/wiki/Pakistán",
-   "verificar": "Cargos no reverificados en nov-2026"
+   "verificar": "Cargos no reverificados en nov-2026",
+   "verificado": "pendiente"
   },
   {
    "id": "id",
@@ -324,7 +341,8 @@
    ],
    "web": "https://indonesia.go.id",
    "wiki": "https://es.wikipedia.org/wiki/Indonesia",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "kr",
@@ -340,7 +358,8 @@
    ],
    "web": "https://english.president.go.kr",
    "wiki": "https://es.wikipedia.org/wiki/Corea_del_Sur",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "au",
@@ -356,7 +375,8 @@
    ],
    "web": "https://www.pm.gov.au",
    "wiki": "https://es.wikipedia.org/wiki/Australia",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "ca",
@@ -374,7 +394,8 @@
    ],
    "web": "https://www.pm.gc.ca",
    "wiki": "https://es.wikipedia.org/wiki/Canadá",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "mx",
@@ -390,7 +411,8 @@
    ],
    "web": "https://www.gob.mx",
    "wiki": "https://es.wikipedia.org/wiki/México",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "br",
@@ -407,7 +429,8 @@
    ],
    "web": "https://www.gov.br/planalto",
    "wiki": "https://es.wikipedia.org/wiki/Brasil",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "ar",
@@ -423,7 +446,8 @@
    ],
    "web": "https://www.argentina.gob.ar",
    "wiki": "https://es.wikipedia.org/wiki/Argentina",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "za",
@@ -440,7 +464,8 @@
    ],
    "web": "https://www.gov.za",
    "wiki": "https://es.wikipedia.org/wiki/Sudáfrica",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "ng",
@@ -454,7 +479,8 @@
    "orgs": [],
    "web": "https://statehouse.gov.ng",
    "wiki": "https://es.wikipedia.org/wiki/Nigeria",
-   "verificar": ""
+   "verificar": "",
+   "verificado": "2026-11-29"
   },
   {
    "id": "eg",
@@ -470,7 +496,8 @@
    ],
    "web": "https://www.sis.gov.eg",
    "wiki": "https://es.wikipedia.org/wiki/Egipto",
-   "verificar": "Cargos no reverificados en nov-2026"
+   "verificar": "Cargos no reverificados en nov-2026",
+   "verificado": "pendiente"
   }
  ]
 }

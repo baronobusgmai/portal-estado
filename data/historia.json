@@ -677,5 +677,57 @@
    "texto": "Cuando ningún partido alcanza la mayoría absoluta, el candidato necesita acuerdos con otros grupos, ya sea en un Gobierno de coalición o con un apoyo externo (investidura y presupuestos).",
    "calc": false
   }
- ]
+ ],
+ "presidentes": [
+  {
+   "nombre": "Adolfo Suárez",
+   "partido": "UCD",
+   "desde": "jul-1976",
+   "hasta": "ene-1981",
+   "nota": "Impulsó la Ley para la Reforma Política, ganó las elecciones de 1977 y 1979 y legalizó el PCE. Dimitió en enero de 1981."
+  },
+  {
+   "nombre": "Leopoldo Calvo-Sotelo",
+   "partido": "UCD",
+   "desde": "feb-1981",
+   "hasta": "dic-1982",
+   "nota": "Investido durante el 23-F. Culminó el ingreso de España en la OTAN (1982)."
+  },
+  {
+   "nombre": "Felipe González",
+   "partido": "PSOE",
+   "desde": "dic-1982",
+   "hasta": "may-1996",
+   "nota": "Cuatro legislaturas: ingreso en la CEE (1986), modernización económica y del Estado del bienestar."
+  },
+  {
+   "nombre": "José María Aznar",
+   "partido": "PP",
+   "desde": "may-1996",
+   "hasta": "abr-2004",
+   "nota": "Primero gobernó en minoría con apoyos nacionalistas; mayoría absoluta en 2000. Entrada en el euro (2002)."
+  },
+  {
+   "nombre": "José Luis Rodríguez Zapatero",
+   "partido": "PSOE",
+   "desde": "abr-2004",
+   "hasta": "dic-2011",
+   "nota": "Ganó tras el 11-M. Leyes sociales (matrimonio igualitario, dependencia) y gestión de la crisis económica."
+  },
+  {
+   "nombre": "Mariano Rajoy",
+   "partido": "PP",
+   "desde": "dic-2011",
+   "hasta": "jun-2018",
+   "nota": "Mayoría absoluta en 2011; gobernó en minoría tras 2016. Cayó con la primera moción de censura con éxito."
+  },
+  {
+   "nombre": "Pedro Sánchez",
+   "partido": "PSOE",
+   "desde": "jun-2018",
+   "hasta": "en funciones (nov-2026)",
+   "nota": "Llegó por moción de censura. Primer Gobierno de coalición en 2020. Su Gobierno está en funciones tras el 29-N."
+  }
+ ],
+ "presidentes_aviso": "Fechas aproximadas (mes/año); contrastar con la web de La Moncloa antes de publicar."
 }

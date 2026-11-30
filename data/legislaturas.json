@@ -1,0 +1,108 @@
+{
+ "aviso": "Escaños de 2019 y 2023 de memoria/conocimiento general (suman 350 cada elección): verificar con el Ministerio del Interior. 2026 se toma en vivo de resultados.json (provisional).",
+ "grupos": [
+  {
+   "id": "pp",
+   "nombre": "PP",
+   "color": "#1e8fd5"
+  },
+  {
+   "id": "psoe",
+   "nombre": "PSOE",
+   "color": "#e30613"
+  },
+  {
+   "id": "vox",
+   "nombre": "Vox",
+   "color": "#63be21"
+  },
+  {
+   "id": "izq",
+   "nombre": "Izquierda a la izq. del PSOE (UP/Sumar/Frente Amplio/Más País)",
+   "color": "#e5195e"
+  },
+  {
+   "id": "cs",
+   "nombre": "Cs",
+   "color": "#eb6109"
+  },
+  {
+   "id": "erc",
+   "nombre": "ERC",
+   "color": "#ffb232"
+  },
+  {
+   "id": "junts",
+   "nombre": "Junts/JxCat",
+   "color": "#00c3b2"
+  },
+  {
+   "id": "bildu",
+   "nombre": "EH Bildu",
+   "color": "#b5cf18"
+  },
+  {
+   "id": "pnv",
+   "nombre": "PNV",
+   "color": "#2f8f4e"
+  },
+  {
+   "id": "otros",
+   "nombre": "Otros",
+   "color": "#888888"
+  }
+ ],
+ "elecciones": [
+  {
+   "id": "2019a",
+   "nombre": "Abril 2019",
+   "fecha": "2019-04-28",
+   "participacion": 75.75,
+   "escanos": {
+    "pp": 66,
+    "psoe": 123,
+    "vox": 24,
+    "izq": 42,
+    "cs": 57,
+    "erc": 15,
+    "junts": 7,
+    "bildu": 4,
+    "pnv": 6
+   }
+  },
+  {
+   "id": "2019n",
+   "nombre": "Noviembre 2019",
+   "fecha": "2019-11-10",
+   "participacion": 66.23,
+   "escanos": {
+    "pp": 89,
+    "psoe": 120,
+    "vox": 52,
+    "izq": 38,
+    "cs": 10,
+    "erc": 13,
+    "junts": 8,
+    "bildu": 5,
+    "pnv": 6
+   }
+  },
+  {
+   "id": "2023",
+   "nombre": "Julio 2023",
+   "fecha": "2023-07-23",
+   "participacion": 70.37,
+   "escanos": {
+    "pp": 137,
+    "psoe": 121,
+    "vox": 33,
+    "izq": 31,
+    "cs": 0,
+    "erc": 7,
+    "junts": 7,
+    "bildu": 6,
+    "pnv": 5
+   }
+  }
+ ]
+}

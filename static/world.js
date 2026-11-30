@@ -42,7 +42,7 @@
       el("div", { class: "win" }, flag(c), el("table", { class: "wt" }, el("tbody", {},
         row("Capital", c.capital), row("Región", c.region), row("Sistema", c.sistema),
         row("Jefe de Estado", c.jefe_estado), row("Gobierno", c.gobierno),
-        row("Población", "≈ " + c.poblacion_m + " M"), row("Organizaciones", c.orgs.join(", ") || "—"))),
+        row("Población", "≈ " + c.poblacion_m + " M"), row("Organizaciones", c.orgs.join(", ") || "—"), row("Verificado", c.verificado === "pendiente" ? "⚠ pendiente de verificar" : (c.verificado || "—")))),
         c.verificar ? el("p", { class: "wver" }, "⚠ " + c.verificar) : null,
         el("p", { class: "wl" },
           c.web.startsWith("http") ? el("a", { href: c.web, target: "_blank", rel: "noopener noreferrer" }, "Web oficial ↗") : el("a", { href: c.web }, "Ver en este portal →"),

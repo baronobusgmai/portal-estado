@@ -116,6 +116,12 @@
     <h2 class="vt">Partidos</h2>
     <div id="parties" class="parties"></div>
 
+    <h2 class="vt">Comparador de legislaturas y mayorías</h2>
+    <p class="vs" id="cmp-aviso"></p>
+    <div id="cmp-bars" class="cmpbars"></div>
+    <div id="cmp-leg" class="cmpleg"></div>
+    <div class="calc" id="cmp-sim"></div>
+
     <h2 class="vt">Diputados y retribuciones · historial</h2>
     <p class="vs" id="dip-aviso"></p>
     <div class="dipbar">
@@ -153,6 +159,9 @@
       <div class="chips" id="h-eras"></div>
       <input id="h-q" class="wq" type="search" placeholder="Buscar en la cronología…" aria-label="Buscar en la cronología">
       <div id="h-line" class="hline"></div>
+      <h3 class="heraname">Presidentes del Gobierno desde 1976</h3>
+      <p class="vs" id="h-pres-aviso"></p>
+      <div id="h-pres" class="ggrid"></div>
     </div>
     <div id="h-glos" hidden>
       <input id="g-q" class="wq" type="search" placeholder="Buscar un concepto (D'Hondt, investidura…)" aria-label="Buscar concepto">
@@ -199,5 +208,7 @@
   <script src="{{ url_for('static', filename='dip.js') }}"></script>
   <script src="{{ url_for('static', filename='cambios.js') }}"></script>
   <script src="{{ url_for('static', filename='historia.js') }}"></script>
+  <script src="{{ url_for('static', filename='comparador.js') }}"></script>
+  <script src="{{ url_for('static', filename='search.js') }}"></script>
 </body>
 </html>

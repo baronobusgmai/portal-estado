@@ -40,7 +40,26 @@ from flask import Flask, Response, abort, jsonify, render_template, request, sen
 import flags
 
 BASE = Path(__file__).resolve().parent
-DATA = BASE / "data"
+SEED = BASE / "data"
+DATA = Path(os.environ["PORTAL_DATA_DIR"]) if os.environ.get("PORTAL_DATA_DIR") else SEED
+
+
+def seed_data(force: bool = False, only: str = "") -> list[str]:
+    """Con PORTAL_DATA_DIR (disco persistente) copia los JSON semilla que falten (o todos con force)."""
+    done = []
+    if DATA == SEED:
+        return done
+    DATA.mkdir(parents=True, exist_ok=True)
+    for f in SEED.glob("*.json"):
+        if only and f.name != only:
+            continue
+        dst = DATA / f.name
+        if force or not dst.exists():
+            shutil.copy2(f, dst); done.append(f.name)
+    return done
+
+
+seed_data()
 NODES_FILE = DATA / "institutions.json"
 LOG_FILE = DATA / "changelog.json"
 HEALTH_FILE = DATA / "health.json"
@@ -51,6 +70,7 @@ WORLD_FILE = DATA / "mundo.json"
 DIP_FILE = DATA / "diputados.json"
 TRANS_FILE = DATA / "transicion.json"
 HIST_FILE = DATA / "historia.json"
+LEG_FILE = DATA / "legislaturas.json"
 RESULTS_FILE = DATA / "resultados.json"
 FLAG_DIR = BASE / "static" / "flags"
 CONGRESS_SEATS = 350
@@ -489,6 +509,31 @@ def create_app() -> Flask:
             return jsonify({"error": str(e)}), 400
         return jsonify(doc)
 
+    @app.get("/api/legislaturas")
+    def api_legislaturas():
+        leg = json.loads(json.dumps(cached(LEG_FILE)))
+        r = cached(RESULTS_FILE)
+        if r.get("partidos"):
+            m = {"frente-amplio": "izq", "sumar": "izq", "podemos": "izq", "bildu": "bildu", "junts": "junts"}
+            esc = {}
+            for k, v in r["partidos"].items():
+                g = m.get(k, k if k in ("pp", "psoe", "vox", "erc", "pnv", "cs") else "otros")
+                esc[g] = esc.get(g, 0) + (v.get("escanos") or 0)
+            leg["elecciones"].append({"id": "2026", "nombre": "29-N 2026" + (" (provisional)" if r.get("estado") != "definitivo" else ""),
+                                      "fecha": r.get("fecha_eleccion"), "participacion": r.get("participacion"), "escanos": esc})
+        return jsonify(leg)
+
+    @app.get("/api/export")
+    def api_export():
+        if not is_admin():
+            abort(403)
+        import io, zipfile
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
+            for f in sorted(DATA.glob("*.json")):
+                z.write(f, "data/" + f.name)
+        return Response(buf.getvalue(), mimetype="application/zip", headers={"Content-Disposition": "attachment; filename=portal-data.zip", "Cache-Control": "no-store"})
+
     @app.get("/api/historia")
     def api_historia():
         return jsonify(cached(HIST_FILE))
@@ -613,6 +658,68 @@ def cmd_dip(a) -> None:
     _write(DIP_FILE, doc)
     _log("congreso", f"Diputados: {a.tipo} · {d['nombre']}" + (f" · {a.detalle}" if a.detalle else ""), when)
     print(f"OK · {d['nombre']} · {a.tipo} · {when}")
+
+
+def cmd_reseed(a) -> None:
+    done = seed_data(force=True, only=a.only or "")
+    print("Restaurados desde la semilla:", ", ".join(done) or "(nada: PORTAL_DATA_DIR no está definido)")
+
+
+def cmd_dip_check(a) -> None:
+    """Cuadra la lista de diputados con los escaños de resultados.json y con el nº de escaños por provincia."""
+    doc = _read(DIP_FILE)
+    res = _read(RESULTS_FILE)["partidos"]
+    act = [d for d in doc["diputados"] if d["estado"] == "activo"]
+    print(f"Activos: {len(act)} (esperado {CONGRESS_SEATS})")
+    cnt = {}
+    for d in act:
+        g = {"fa": "frente-amplio", "bildu": "bildu"}.get(d["grupo"], d["grupo"])
+        cnt[g] = cnt.get(g, 0) + 1
+    for k in sorted(set(cnt) | set(res)):
+        e = (res.get(k) or {}).get("escanos")
+        flag = "" if e is None or e == cnt.get(k, 0) else "  ← NO CUADRA"
+        print(f"  {k:<14} lista {cnt.get(k, 0):>3} · resultados {e if e is not None else '—'}{flag}")
+    circ = {}
+    for d in act:
+        circ[d["circ"]] = circ.get(d["circ"], 0) + 1
+    print("Circunscripciones:", ", ".join(f"{c} {n}" for c, n in sorted(circ.items())))
+
+
+def cmd_dip_import(a) -> None:
+    """Sustituye la lista por una oficial (CSV con cabecera: nombre;circ;grupo;marca). Conserva el historial de quien ya existía."""
+    import csv
+    doc = _read(DIP_FILE)
+    ret = doc["meta"]["retribuciones"]
+    raw = open(a.file, encoding="utf-8-sig").read()
+    delim = ";" if raw.splitlines()[0].count(";") >= raw.splitlines()[0].count(",") else ","
+    rows = list(csv.DictReader(raw.splitlines(), delimiter=delim))
+    old = {(re.sub(r"[^a-z]", "", d["nombre"].lower()), d["circ"]): d for d in doc["diputados"]}
+    new, kept = [], 0
+    for r in rows:
+        key = (re.sub(r"[^a-z]", "", r["nombre"].lower()), r["circ"])
+        if key in old:
+            d = old[key]; d["grupo"] = r["grupo"].lower(); d["marca"] = r.get("marca", ""); d["nota"] = ""
+            kept += 1
+        else:
+            base = re.sub(r"[^a-z0-9]+", "-", r["nombre"].lower()).strip("-")
+            ind = ret["indemnizacion_madrid"] if r["circ"] == "Madrid" else ret["indemnizacion_resto"]
+            d = {"id": base, "nombre": r["nombre"], "circ": r["circ"], "grupo": r["grupo"].lower(), "marca": r.get("marca", ""), "estado": "activo", "cargo": "", "nota": "",
+                 "historial": [{"fecha": date.today().isoformat(), "tipo": "alta", "detalle": "Alta según lista oficial", "asignacion": ret["asignacion_constitucional"], "indemnizacion": ind, "complemento": 0}]}
+        new.append(d)
+    ids = [d["id"] for d in new]
+    for i in set(ids):
+        if ids.count(i) > 1:
+            n = 0
+            for d in new:
+                if d["id"] == i:
+                    n += 1
+                    if n > 1:
+                        d["id"] = f"{i}-{n}"
+    removed = [d for k, d in old.items() if d not in new]
+    doc["diputados"] = new
+    doc["meta"].update(actualizado=date.today().isoformat(), fuente=f"Lista oficial importada de {Path(a.file).name}", aviso="Lista importada desde fichero: verificar con el BOE.")
+    _write(DIP_FILE, doc)
+    print(f"OK · {len(new)} diputados ({kept} conservan historial) · {len(removed)} de la lista anterior ya no figuran: " + ", ".join(d["nombre"] for d in removed[:10]))
 
 
 def cmd_hito(a) -> None:
@@ -1042,6 +1149,9 @@ def main() -> None:
     s = sub.add_parser("dip", help="historial de diputados (alta/baja/cargo/grupo/otro)")
     s.add_argument("tipo", choices=["alta", "baja", "cargo", "grupo", "otro"]); s.add_argument("quien", help="id o parte del nombre (en 'alta', el nombre completo)")
     s.add_argument("--detalle"); s.add_argument("--fecha"); s.add_argument("--cargo"); s.add_argument("--circ"); s.add_argument("--grupo"); s.set_defaults(fn=cmd_dip)
+    s = sub.add_parser("reseed", help="restaura los JSON desde la semilla (con PORTAL_DATA_DIR)"); s.add_argument("--only"); s.set_defaults(fn=cmd_reseed)
+    sub.add_parser("dip-check", help="cuadra la lista de diputados con los resultados").set_defaults(fn=cmd_dip_check)
+    s = sub.add_parser("dip-import", help="importa la lista oficial de diputados (CSV)"); s.add_argument("file"); s.set_defaults(fn=cmd_dip_import)
     s = sub.add_parser("hito", help="transición de Gobierno: hito o 'en-funciones'")
     s.add_argument("hito"); s.add_argument("--estado", choices=["pendiente", "hecho"], default="hecho"); s.add_argument("--fecha"); s.add_argument("--detalle"); s.set_defaults(fn=cmd_hito)
     sub.add_parser("validate").set_defaults(fn=cmd_validate)
