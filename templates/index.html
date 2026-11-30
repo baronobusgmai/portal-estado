@@ -112,6 +112,19 @@
     <p class="vs" id="parl-note"></p>
     <h2 class="vt">Partidos</h2>
     <div id="parties" class="parties"></div>
+
+    <h2 class="vt">Diputados y retribuciones · historial</h2>
+    <p class="vs" id="dip-aviso"></p>
+    <div class="dipbar">
+      <input id="dip-q" type="search" placeholder="Buscar diputado…" aria-label="Buscar diputado">
+      <select id="dip-g" aria-label="Grupo"></select>
+      <select id="dip-c" aria-label="Circunscripción"></select>
+      <select id="dip-e" aria-label="Estado"><option value="">Todos</option><option value="activo">Activos</option><option value="baja">Bajas</option></select>
+      <button class="chip" id="dip-csv">Descargar CSV</button>
+    </div>
+    <p class="vs" id="dip-sum"></p>
+    <div class="dipwrap"><table class="dipt" id="dip-t"></table></div>
+    <dialog id="dip-dlg" class="wdlg"></dialog>
   </div>
 
   <div id="view-world" class="view" hidden>
@@ -152,5 +165,6 @@
 <script src="{{ url_for('static', filename='extra.js') }}"></script>
 <script src="{{ url_for('static', filename='elec.js') }}"></script>
   <script src="{{ url_for('static', filename='world.js') }}"></script>
+  <script src="{{ url_for('static', filename='dip.js') }}"></script>
 </body>
 </html>

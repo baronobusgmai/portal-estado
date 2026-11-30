@@ -145,3 +145,12 @@ Ramas disponibles: `corona, legislativo, ejecutivo, judicial, constitucional, ot
 
 ## Mundo
 Pestaña «Mundo»: 27 países/potencias (`data/mundo.json`, API `/api/world`) con filtros por organización (ONU-P5, G7, G20, OTAN, BRICS, UE, nuclear) y región, buscador, matriz países×organizaciones y ficha flotante. Banderas desde flagcdn.com (si no cargan, se muestra el código ISO). Los cargos son de Wikipedia/prensa a 29-nov-2026: verificar los marcados con ⚠.
+
+## Diputados y retribuciones (historial)
+`data/diputados.json` (API `/api/diputados`): 351 nombres de la lista de agencias del 30-nov-2026 (PROVISIONAL, con desajustes señalados) y las cuantías 2026 de congreso.es. Cada diputado tiene un `historial` de eventos con sueldo. Registrar cambios:
+```
+python3 app.py dip baja "Nombre" --detalle "Nombrado ministro"
+python3 app.py dip cargo "Nombre" --cargo vicepresidente        # presidente|vicepresidente|secretario|portavoz|portavoz_adjunto|presidente_comision...
+python3 app.py dip alta "Nuevo Nombre" --circ Madrid --grupo pp --detalle "Sustituye a X"
+python3 app.py dip grupo "Nombre" --grupo fa
+```

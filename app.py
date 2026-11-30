@@ -48,6 +48,7 @@ AUTO_FILE = DATA / "autonomias.json"
 PARTY_FILE = DATA / "partidos.json"
 LINKS_FILE = DATA / "enlaces.json"
 WORLD_FILE = DATA / "mundo.json"
+DIP_FILE = DATA / "diputados.json"
 RESULTS_FILE = DATA / "resultados.json"
 FLAG_DIR = BASE / "static" / "flags"
 CONGRESS_SEATS = 350
@@ -486,6 +487,10 @@ def create_app() -> Flask:
             return jsonify({"error": str(e)}), 400
         return jsonify(doc)
 
+    @app.get("/api/diputados")
+    def api_diputados():
+        return jsonify(cached(DIP_FILE))
+
     @app.get("/api/world")
     def api_world():
         return jsonify(cached(WORLD_FILE))
@@ -541,6 +546,59 @@ def _log(node_id: str, text: str, when: str) -> None:
     log["entries"].append({"date": when, "node": node_id, "text": text})
     log["last_review"] = max(log.get("last_review", ""), when)
     _write(LOG_FILE, log)
+
+
+DIP_GRUPO = {"fa": "frente-amplio", "bildu": "bildu", "cca": "cca", "adelante": "adelante"}
+
+
+def _dip_find(doc: dict, q: str) -> dict:
+    qn = re.sub(r"[^a-z0-9]+", "", q.lower())
+    hits = [d for d in doc["diputados"] if d["id"] == q] or \
+           [d for d in doc["diputados"] if qn and qn in re.sub(r"[^a-z0-9]+", "", (d["id"] + d["nombre"]).lower().replace("-", ""))]
+    if len(hits) != 1:
+        sys.exit(f"'{q}' coincide con {len(hits)} diputados" + (": " + ", ".join(h["id"] for h in hits[:8]) if hits else ""))
+    return hits[0]
+
+
+def cmd_dip(a) -> None:
+    """Historial de cambios de diputados: baja, alta (sustituto), cargo, grupo, otro."""
+    doc = _read(DIP_FILE)
+    ret = doc["meta"]["retribuciones"]
+    when = _check_date(a.fecha or date.today().isoformat())
+    if a.tipo == "alta":
+        if not (a.circ and a.grupo):
+            sys.exit("alta requiere --circ y --grupo (y el nombre en el primer argumento)")
+        base = re.sub(r"[^a-z0-9]+", "-", a.quien.lower()).strip("-")
+        ind = ret["indemnizacion_madrid"] if a.circ == "Madrid" else ret["indemnizacion_resto"]
+        d = {"id": base, "nombre": a.quien, "circ": a.circ, "grupo": a.grupo.lower(), "marca": "", "estado": "activo", "cargo": "", "nota": "",
+             "historial": [{"fecha": when, "tipo": "alta", "detalle": a.detalle or "Toma posesión (sustituyendo vacante)",
+                            "asignacion": ret["asignacion_constitucional"], "indemnizacion": ind, "complemento": 0}]}
+        if any(x["id"] == base for x in doc["diputados"]):
+            sys.exit("ya existe ese id")
+        doc["diputados"].append(d)
+    else:
+        d = _dip_find(doc, a.quien)
+        last = d["historial"][-1]
+        ev = {"fecha": when, "tipo": a.tipo, "detalle": a.detalle or a.tipo, "asignacion": last["asignacion"],
+              "indemnizacion": last["indemnizacion"], "complemento": last["complemento"]}
+        if a.tipo == "baja":
+            d["estado"] = "baja"; ev.update(asignacion=0, indemnizacion=0, complemento=0)
+        elif a.tipo == "cargo":
+            c = ret["complementos"].get(a.cargo or "")
+            if not c:
+                sys.exit("--cargo debe ser uno de: " + ", ".join(ret["complementos"]))
+            d["cargo"] = a.cargo
+            ev["complemento"] = round(sum(c.values()), 2)
+            ev["detalle"] = a.detalle or f"Nombrado/a {a.cargo}"
+        elif a.tipo == "grupo":
+            if not a.grupo:
+                sys.exit("--grupo requerido")
+            d["grupo"] = a.grupo.lower()
+        d["historial"].append(ev)
+    doc["meta"]["actualizado"] = when
+    _write(DIP_FILE, doc)
+    _log("congreso", f"Diputados: {a.tipo} · {d['nombre']}" + (f" · {a.detalle}" if a.detalle else ""), when)
+    print(f"OK · {d['nombre']} · {a.tipo} · {when}")
 
 
 def cmd_set(a) -> None:
@@ -637,6 +695,14 @@ def validate() -> list[str]:
     errors += [f"mundo.json: id duplicado '{i}'" for i in set(ids) if ids.count(i) > 1]
     for c in w["paises"]:
         errors += [f"mundo.json: {c['id']}: organización desconocida '{o}'" for o in c["orgs"] if o not in w["orgs"]]
+    dd = _read(DIP_FILE)
+    ids = [d["id"] for d in dd["diputados"]]
+    errors += [f"diputados.json: id duplicado '{i}'" for i in set(ids) if ids.count(i) > 1]
+    gids = {p["id"] for p in _read(PARTY_FILE)["partidos"]}
+    for d in dd["diputados"]:
+        if d["grupo"] not in gids and d["grupo"] != "frente-amplio" and d["grupo"] != "adelante":
+            if d["grupo"] not in {"fa", "adelante", "psoe", "pp", "vox", "erc", "junts", "bildu", "pnv", "bng", "cca", "upn"}:
+                errors.append(f"diputados.json: {d['id']}: grupo desconocido '{d['grupo']}'")
     return errors
 
 
@@ -926,6 +992,9 @@ def main() -> None:
     s = sub.add_parser("seats"); s.add_argument("--year", required=True, choices=["2023", "2026"]); s.add_argument("pairs", nargs="+")
     s.set_defaults(fn=cmd_seats)
 
+    s = sub.add_parser("dip", help="historial de diputados (alta/baja/cargo/grupo/otro)")
+    s.add_argument("tipo", choices=["alta", "baja", "cargo", "grupo", "otro"]); s.add_argument("quien", help="id o parte del nombre (en 'alta', el nombre completo)")
+    s.add_argument("--detalle"); s.add_argument("--fecha"); s.add_argument("--cargo"); s.add_argument("--circ"); s.add_argument("--grupo"); s.set_defaults(fn=cmd_dip)
     sub.add_parser("validate").set_defaults(fn=cmd_validate)
     s = sub.add_parser("check-links"); s.add_argument("--timeout", type=int, default=10); s.set_defaults(fn=cmd_check_links)
 

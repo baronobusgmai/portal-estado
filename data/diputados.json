@@ -1,0 +1,7078 @@
+{
+ "meta": {
+  "legislatura": "XVI (provisional)",
+  "actualizado": "2026-11-30",
+  "fuente": "Listado de agencia (Infobae/Europa Press, 30-nov-2026); retribuciones: congreso.es (cuantías 2026, brutas mensuales)",
+  "aviso": "Lista PROVISIONAL tomada de prensa: suma 351 nombres frente a 350 escaños y hay desajustes en Baleares, Madrid, Murcia y Las Palmas; PSOE 117 vs 116 y Vox 51 vs 52 en el escrutinio. Verificar con el BOE/Congreso cuando se proclamen los electos.",
+  "retribuciones": {
+   "asignacion_constitucional": 3366.99,
+   "indemnizacion_madrid": 1032.38,
+   "indemnizacion_resto": 2162.85,
+   "nota": "La indemnización de territorio fuera de Madrid está exenta de IRPF; la de Madrid tributa. Importes brutos/mes.",
+   "complementos": {
+    "presidente": {
+     "mesa": 3683.74,
+     "representacion": 4000.26,
+     "libre_disposicion": 3279.85
+    },
+    "vicepresidente": {
+     "mesa": 1449.9,
+     "representacion": 1211.65,
+     "libre_disposicion": 847.57
+    },
+    "secretario": {
+     "mesa": 1132.08,
+     "representacion": 981.04,
+     "libre_disposicion": 811.91
+    },
+    "portavoz": {
+     "mesa": 0,
+     "representacion": 2087.08,
+     "libre_disposicion": 1110.33
+    },
+    "portavoz_adjunto": {
+     "mesa": 0,
+     "representacion": 1704.48,
+     "libre_disposicion": 792.57
+    },
+    "presidente_comision": {
+     "mesa": 0,
+     "representacion": 1712.5,
+     "libre_disposicion": 0
+    },
+    "vicepresidente_comision": {
+     "mesa": 0,
+     "representacion": 1252.04,
+     "libre_disposicion": 0
+    },
+    "secretario_comision": {
+     "mesa": 0,
+     "representacion": 834.71,
+     "libre_disposicion": 0
+    }
+   }
+  }
+ },
+ "diputados": [
+  {
+   "id": "francisco-navarro",
+   "nombre": "Francisco Navarro",
+   "circ": "Albacete",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Albacete (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carmen-navarro",
+   "nombre": "Carmen Navarro",
+   "circ": "Albacete",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Albacete (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "amparo-torres",
+   "nombre": "Amparo Torres",
+   "circ": "Albacete",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Albacete (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ruben-herrero",
+   "nombre": "Rubén Herrero",
+   "circ": "Albacete",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Albacete (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "macarena-montesinos",
+   "nombre": "Macarena Montesinos",
+   "circ": "Alicante",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Alicante (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "cesar-sanchez-perez",
+   "nombre": "César Sánchez Pérez",
+   "circ": "Alicante",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Alicante (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "maria-gomez-garcia",
+   "nombre": "María Gómez García",
+   "circ": "Alicante",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Alicante (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "joaquin-melgarejo",
+   "nombre": "Joaquín Melgarejo",
+   "circ": "Alicante",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Alicante (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "celia-lastra",
+   "nombre": "Celia Lastra",
+   "circ": "Alicante",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Alicante (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "toni-frances",
+   "nombre": "Toni Francés",
+   "circ": "Alicante",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Alicante (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "pilar-gay",
+   "nombre": "Pilar Gay",
+   "circ": "Alicante",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Alicante (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "fulgencio-jose-cerdan",
+   "nombre": "Fulgencio José Cerdán",
+   "circ": "Alicante",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Alicante (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "david-garcia-gomis",
+   "nombre": "David García Gomis",
+   "circ": "Alicante",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Alicante (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ana-cerdan-martinez",
+   "nombre": "Ana Cerdán Martínez",
+   "circ": "Alicante",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Alicante (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jose-maria-sanchez-garcia",
+   "nombre": "José María Sánchez García",
+   "circ": "Alicante",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Alicante (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "teresa-perez",
+   "nombre": "Teresa Pérez",
+   "circ": "Alicante",
+   "grupo": "fa",
+   "marca": "Front Valencià Podemos",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Alicante (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carmen-crespo",
+   "nombre": "Carmen Crespo",
+   "circ": "Almería",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Almería (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "rafael-hernando",
+   "nombre": "Rafael Hernando",
+   "circ": "Almería",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Almería (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "rocio-de-meer",
+   "nombre": "Rocío de Meer",
+   "circ": "Almería",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Almería (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "rodrigo-javier-alonso",
+   "nombre": "Rodrigo Javier Alonso",
+   "circ": "Almería",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Almería (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "anabel-mateos",
+   "nombre": "Anabel Mateos",
+   "circ": "Almería",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Almería (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "juan-antonio-lorenzo",
+   "nombre": "Juan Antonio Lorenzo",
+   "circ": "Almería",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Almería (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "javier-hurtado",
+   "nombre": "Javier Hurtado",
+   "circ": "Álava",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Álava (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ana-lopez-de-uralde",
+   "nombre": "Ana López de Uralde",
+   "circ": "Álava",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Álava (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "mikel-otero",
+   "nombre": "Mikel Otero",
+   "circ": "Álava",
+   "grupo": "bildu",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Álava (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "inaki-oyarzabal",
+   "nombre": "Iñaki Oyarzábal",
+   "circ": "Álava",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Álava (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "adriana-lastra",
+   "nombre": "Adriana Lastra",
+   "circ": "Asturias",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Asturias (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "roberto-garcia-moris",
+   "nombre": "Roberto García Moris",
+   "circ": "Asturias",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Asturias (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "maria-alvarez-collada",
+   "nombre": "María Álvarez Collada",
+   "circ": "Asturias",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Asturias (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "angela-pumariega",
+   "nombre": "Ángela Pumariega",
+   "circ": "Asturias",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Asturias (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "mario-arias",
+   "nombre": "Mario Arias",
+   "circ": "Asturias",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Asturias (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "mercedes-fernandez",
+   "nombre": "Mercedes Fernández",
+   "circ": "Asturias",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Asturias (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jose-maria-figaredo",
+   "nombre": "José María Figaredo",
+   "circ": "Asturias",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Asturias (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "hector-palencia",
+   "nombre": "Héctor Palencia",
+   "circ": "Ávila",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Ávila (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "piedad-sanchez-garcia",
+   "nombre": "Piedad Sánchez García",
+   "circ": "Ávila",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Ávila (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "manuela-riva",
+   "nombre": "Manuela Riva",
+   "circ": "Ávila",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Ávila (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "teresa-tortonda",
+   "nombre": "Teresa Tortonda",
+   "circ": "Badajoz",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Badajoz (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "antonio-cavacasillas",
+   "nombre": "Antonio Cavacasillas",
+   "circ": "Badajoz",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Badajoz (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "yolanda-garcia-seco",
+   "nombre": "Yolanda García Seco",
+   "circ": "Badajoz",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Badajoz (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "angel-caballero",
+   "nombre": "Ángel Caballero",
+   "circ": "Badajoz",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Badajoz (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ignacio-hoces",
+   "nombre": "Ignacio Hoces",
+   "circ": "Badajoz",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Badajoz (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jose-vicente-mari",
+   "nombre": "José Vicente Marí",
+   "circ": "Baleares",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Baleares (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "antonia-roca",
+   "nombre": "Antònia Roca",
+   "circ": "Baleares",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Baleares (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "joan-mesquida",
+   "nombre": "Joan Mesquida",
+   "circ": "Baleares",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Baleares (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "francisca-porquer",
+   "nombre": "Francisca Porquer",
+   "circ": "Baleares",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Baleares (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "francina-armengol",
+   "nombre": "Francina Armengol",
+   "circ": "Baleares",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Baleares (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "marc-pons",
+   "nombre": "Marc Pons",
+   "circ": "Baleares",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Baleares (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "isabel-cerezo",
+   "nombre": "Isabel Cerezo",
+   "circ": "Baleares",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Baleares (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "antonio-salva",
+   "nombre": "Antonio Salvà",
+   "circ": "Baleares",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Baleares (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carme-gomila",
+   "nombre": "Carmé Gomila",
+   "circ": "Baleares",
+   "grupo": "erc",
+   "marca": "Aramés-Front Ampli-ERC",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Baleares (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jordi-hereu",
+   "nombre": "Jordi Hereu",
+   "circ": "Barcelona",
+   "grupo": "psoe",
+   "marca": "PSC",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "eva-granados",
+   "nombre": "Eva Granados",
+   "circ": "Barcelona",
+   "grupo": "psoe",
+   "marca": "PSC",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jose-zaragoza",
+   "nombre": "José Zaragoza",
+   "circ": "Barcelona",
+   "grupo": "psoe",
+   "marca": "PSC",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "belinda-morillo",
+   "nombre": "Belinda Morillo",
+   "circ": "Barcelona",
+   "grupo": "psoe",
+   "marca": "PSC",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "francisco-aranda",
+   "nombre": "Francisco Aranda",
+   "circ": "Barcelona",
+   "grupo": "psoe",
+   "marca": "PSC",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "rosa-sanz-sanchez",
+   "nombre": "Rosa Sanz Sánchez",
+   "circ": "Barcelona",
+   "grupo": "psoe",
+   "marca": "PSC",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carlos-prieto",
+   "nombre": "Carlos Prieto",
+   "circ": "Barcelona",
+   "grupo": "psoe",
+   "marca": "PSC",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carmen-garcia-calvillo",
+   "nombre": "Carmen García-Calvillo",
+   "circ": "Barcelona",
+   "grupo": "psoe",
+   "marca": "PSC",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "arnau-ramirez",
+   "nombre": "Arnau Ramírez",
+   "circ": "Barcelona",
+   "grupo": "psoe",
+   "marca": "PSC",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "andrea-canelo",
+   "nombre": "Andrea Canelo",
+   "circ": "Barcelona",
+   "grupo": "psoe",
+   "marca": "PSC",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "gabriel-rufian",
+   "nombre": "Gabriel Rufián",
+   "circ": "Barcelona",
+   "grupo": "erc",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "mireia-ingla",
+   "nombre": "Mireia Ingla",
+   "circ": "Barcelona",
+   "grupo": "erc",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jordi-albert-caballero",
+   "nombre": "Jordi Albert Caballero",
+   "circ": "Barcelona",
+   "grupo": "erc",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "laura-pelay",
+   "nombre": "Laura Pelay",
+   "circ": "Barcelona",
+   "grupo": "erc",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "david-minoves",
+   "nombre": "David Minoves",
+   "circ": "Barcelona",
+   "grupo": "erc",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alex-ramon",
+   "nombre": "Àlex Ramon",
+   "circ": "Barcelona",
+   "grupo": "erc",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alejandra-sandoval",
+   "nombre": "Alejandra Sandoval",
+   "circ": "Barcelona",
+   "grupo": "fa",
+   "marca": "Podemos",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "xavier-garcia-albiol",
+   "nombre": "Xavier García Albiol",
+   "circ": "Barcelona",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "marta-urgelles",
+   "nombre": "Marta Urgellés",
+   "circ": "Barcelona",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "juan-bautista-milian",
+   "nombre": "Juan Bautista Milián",
+   "circ": "Barcelona",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "belen-marron",
+   "nombre": "Belén Marrón",
+   "circ": "Barcelona",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "nacho-martin-blanco",
+   "nombre": "Nacho Martín Blanco",
+   "circ": "Barcelona",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "cristina-aguera",
+   "nombre": "Cristina Agüera",
+   "circ": "Barcelona",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "juanjo-aizcorbe",
+   "nombre": "Juanjo Aizcorbe",
+   "circ": "Barcelona",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carina-mejias",
+   "nombre": "Carina Mejías",
+   "circ": "Barcelona",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ignacio-font-cuberta",
+   "nombre": "Ignacio Font Cuberta",
+   "circ": "Barcelona",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ada-colau",
+   "nombre": "Ada Colau",
+   "circ": "Barcelona",
+   "grupo": "fa",
+   "marca": "Comuns Front Ampli",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ernest-urtasun",
+   "nombre": "Ernest Urtasun",
+   "circ": "Barcelona",
+   "grupo": "fa",
+   "marca": "Comuns Front Ampli",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "julia-miralles-de-imperial",
+   "nombre": "Juliá Miralles de Imperial",
+   "circ": "Barcelona",
+   "grupo": "fa",
+   "marca": "Comuns Front Ampli",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "miriam-nogueras",
+   "nombre": "Miriam Nogueras",
+   "circ": "Barcelona",
+   "grupo": "junts",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "josep-pages",
+   "nombre": "Josep Pagès",
+   "circ": "Barcelona",
+   "grupo": "junts",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "pilar-calvo",
+   "nombre": "Pilar Calvo",
+   "circ": "Barcelona",
+   "grupo": "junts",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Barcelona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "patxi-lopez",
+   "nombre": "Patxi López",
+   "circ": "Bizkaia",
+   "grupo": "psoe",
+   "marca": "PSE",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Bizkaia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "maria-guijarro",
+   "nombre": "María Guijarro",
+   "circ": "Bizkaia",
+   "grupo": "psoe",
+   "marca": "PSE",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Bizkaia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "gabriel-blanco",
+   "nombre": "Gabriel Blanco",
+   "circ": "Bizkaia",
+   "grupo": "psoe",
+   "marca": "PSE",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Bizkaia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "oskar-matute",
+   "nombre": "Oskar Matute",
+   "circ": "Bizkaia",
+   "grupo": "bildu",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Bizkaia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "marije-fullaondo",
+   "nombre": "Marije Fullaondo",
+   "circ": "Bizkaia",
+   "grupo": "bildu",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Bizkaia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "idoia-sagastizabal",
+   "nombre": "Idoia Sagastizábal",
+   "circ": "Bizkaia",
+   "grupo": "pnv",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Bizkaia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "igotz-lopez",
+   "nombre": "Igotz López",
+   "circ": "Bizkaia",
+   "grupo": "pnv",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Bizkaia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "esther-martinez-fernandez",
+   "nombre": "Esther Martínez Fernández",
+   "circ": "Bizkaia",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Bizkaia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "angel-ibanez",
+   "nombre": "Ángel Ibáñez",
+   "circ": "Burgos",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Burgos (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "andrea-ballesteros",
+   "nombre": "Andrea Ballesteros",
+   "circ": "Burgos",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Burgos (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "esther-pena",
+   "nombre": "Esther Peña",
+   "circ": "Burgos",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Burgos (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alvaro-morales",
+   "nombre": "Álvaro Morales",
+   "circ": "Burgos",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Burgos (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "cristina-teniente",
+   "nombre": "Cristina Teniente",
+   "circ": "Cáceres",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cáceres (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carlos-floriano",
+   "nombre": "Carlos Floriano",
+   "circ": "Cáceres",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cáceres (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "irene-pozas",
+   "nombre": "Irene Pozas",
+   "circ": "Cáceres",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cáceres (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "antonio-diaz",
+   "nombre": "Antonio Díaz",
+   "circ": "Cáceres",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cáceres (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "maria-jose-garcia-pelayo",
+   "nombre": "María José García-Pelayo",
+   "circ": "Cádiz",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cádiz (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "miguel-angel-sastre",
+   "nombre": "Miguel Ángel Sastre",
+   "circ": "Cádiz",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cádiz (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "macarena-lorente",
+   "nombre": "Macarena Lorente",
+   "circ": "Cádiz",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cádiz (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jose-manuel-albarez",
+   "nombre": "José Manuel Albarez",
+   "circ": "Cádiz",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cádiz (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carmen-sanchez",
+   "nombre": "Carmen Sánchez",
+   "circ": "Cádiz",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cádiz (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "blanca-armario",
+   "nombre": "Blanca Armario",
+   "circ": "Cádiz",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cádiz (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alfonso-benito-carreto",
+   "nombre": "Alfonso Benito Carreto",
+   "circ": "Cádiz",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cádiz (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "maria-sanchez-barrada",
+   "nombre": "María Sánchez Barrada",
+   "circ": "Cádiz",
+   "grupo": "adelante",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cádiz (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "isabel-urrutia",
+   "nombre": "Isabel Urrutia",
+   "circ": "Cantabria",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cantabria (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "felix-de-las-cuevas",
+   "nombre": "Félix de las Cuevas",
+   "circ": "Cantabria",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cantabria (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "susana-herran",
+   "nombre": "Susana Herrán",
+   "circ": "Cantabria",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cantabria (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "eduardo-magaldi",
+   "nombre": "Eduardo Magaldi",
+   "circ": "Cantabria",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cantabria (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "emilio-del-valle",
+   "nombre": "Emilio del Valle",
+   "circ": "Cantabria",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cantabria (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "elena-albalat",
+   "nombre": "Elena Albalat",
+   "circ": "Castellón",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Castellón (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "oscar-clavell",
+   "nombre": "Óscar Clavell",
+   "circ": "Castellón",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Castellón (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "maria-jimenez-roman",
+   "nombre": "María Jiménez Román",
+   "circ": "Castellón",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Castellón (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "sergio-bou",
+   "nombre": "Sergio Bou",
+   "circ": "Castellón",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Castellón (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alberto-asarta",
+   "nombre": "Alberto Asarta",
+   "circ": "Castellón",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Castellón (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carmen-funez",
+   "nombre": "Carmen Fúñez",
+   "circ": "Ciudad Real",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Ciudad Real (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "enrique-belda",
+   "nombre": "Enrique Belda",
+   "circ": "Ciudad Real",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Ciudad Real (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "isabel-rodriguez",
+   "nombre": "Isabel Rodríguez",
+   "circ": "Ciudad Real",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Ciudad Real (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "julian",
+   "nombre": "Julián",
+   "circ": "Ciudad Real",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "apellido no indicado en la fuente",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Ciudad Real (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ricardo-chamorro",
+   "nombre": "Ricardo Chamorro",
+   "circ": "Ciudad Real",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Ciudad Real (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "lorena-guerra",
+   "nombre": "Lorena Guerra",
+   "circ": "Córdoba",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Córdoba (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "fernando-priego",
+   "nombre": "Fernando Priego",
+   "circ": "Córdoba",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Córdoba (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "cristina-casanueva",
+   "nombre": "Cristina Casanueva",
+   "circ": "Córdoba",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Córdoba (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alberto-mayoral",
+   "nombre": "Alberto Mayoral",
+   "circ": "Córdoba",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Córdoba (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carmen-lara",
+   "nombre": "Carmen Lara",
+   "circ": "Córdoba",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Córdoba (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jose-ramirez-del-rio",
+   "nombre": "José Ramírez del Río",
+   "circ": "Córdoba",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Córdoba (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "miguel-tellado",
+   "nombre": "Miguel Tellado",
+   "circ": "A Coruña",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por A Coruña (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "fabiola-garcia-martinez",
+   "nombre": "Fabiola García Martínez",
+   "circ": "A Coruña",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por A Coruña (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alvaro-perez",
+   "nombre": "Álvaro Pérez",
+   "circ": "A Coruña",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por A Coruña (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "olaya-otero",
+   "nombre": "Olaya Otero",
+   "circ": "A Coruña",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por A Coruña (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "obdulia-taboadela",
+   "nombre": "Obdulia Taboadela",
+   "circ": "A Coruña",
+   "grupo": "psoe",
+   "marca": "PSdeG",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por A Coruña (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "julian-reina",
+   "nombre": "Julián Reina",
+   "circ": "A Coruña",
+   "grupo": "psoe",
+   "marca": "PSdeG",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por A Coruña (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "nestor-rego",
+   "nombre": "Néstor Rego",
+   "circ": "A Coruña",
+   "grupo": "bng",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por A Coruña (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "rosana-perez",
+   "nombre": "Rosana Pérez",
+   "circ": "A Coruña",
+   "grupo": "bng",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por A Coruña (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "raquel-oliver",
+   "nombre": "Raquel Oliver",
+   "circ": "Cuenca",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cuenca (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carlos-sahuquillo",
+   "nombre": "Carlos Sahuquillo",
+   "circ": "Cuenca",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cuenca (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ismael-ivan-velez",
+   "nombre": "Ismael Iván Vélez",
+   "circ": "Cuenca",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Cuenca (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "oihana-etxebarrieta",
+   "nombre": "Oihana Etxebarrieta",
+   "circ": "Gipuzkoa",
+   "grupo": "bildu",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Gipuzkoa (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "gorka-elejabarrieta",
+   "nombre": "Gorka Elejabarrieta",
+   "circ": "Gipuzkoa",
+   "grupo": "bildu",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Gipuzkoa (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "aizpea-otaegi",
+   "nombre": "Aizpea Otaegi",
+   "circ": "Gipuzkoa",
+   "grupo": "bildu",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Gipuzkoa (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "rafaela-romero",
+   "nombre": "Rafaela Romero",
+   "circ": "Gipuzkoa",
+   "grupo": "psoe",
+   "marca": "PSE",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Gipuzkoa (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jose-ignacio-asensio",
+   "nombre": "José Ignacio Asensio",
+   "circ": "Gipuzkoa",
+   "grupo": "psoe",
+   "marca": "PSE",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Gipuzkoa (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "maribel-vaquero",
+   "nombre": "Maribel Vaquero",
+   "circ": "Gipuzkoa",
+   "grupo": "pnv",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Gipuzkoa (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "marc-lamua",
+   "nombre": "Marc Lamuà",
+   "circ": "Girona",
+   "grupo": "psoe",
+   "marca": "PSC",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Girona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "blanca-cercas",
+   "nombre": "Blanca Cercas",
+   "circ": "Girona",
+   "grupo": "psoe",
+   "marca": "PSC",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Girona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "teresa-jorda",
+   "nombre": "Teresa Jordà",
+   "circ": "Girona",
+   "grupo": "erc",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Girona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "marta-madrenas",
+   "nombre": "Marta Madrenas",
+   "circ": "Girona",
+   "grupo": "junts",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Girona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "diana-moya",
+   "nombre": "Diana Moya",
+   "circ": "Girona",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Girona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ignasi-mulleras",
+   "nombre": "Ignasi Mulleras",
+   "circ": "Girona",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Girona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jorge-saavedra",
+   "nombre": "Jorge Saavedra",
+   "circ": "Granada",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Granada (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "lourdes-ramirez",
+   "nombre": "Lourdes Ramírez",
+   "circ": "Granada",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Granada (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "joaquin-camacho",
+   "nombre": "Joaquín Camacho",
+   "circ": "Granada",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Granada (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "maria-jose-sanchez-sanchez",
+   "nombre": "María José Sánchez Sánchez",
+   "circ": "Granada",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Granada (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jose-antonio-rodriguez-salas",
+   "nombre": "José Antonio Rodríguez Salas",
+   "circ": "Granada",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Granada (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jacobo-gonzalez-robatto",
+   "nombre": "Jacobo González-Robatto",
+   "circ": "Granada",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Granada (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "elisa-gomez-caminero",
+   "nombre": "Elisa Gómez-Caminero",
+   "circ": "Granada",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Granada (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "itziar-asenjo",
+   "nombre": "Itziar Asenjo",
+   "circ": "Guadalajara",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Guadalajara (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "maria-jesus-merino",
+   "nombre": "María Jesús Merino",
+   "circ": "Guadalajara",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Guadalajara (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "angel-lopez-maraver",
+   "nombre": "Ángel López Maraver",
+   "circ": "Guadalajara",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Guadalajara (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "pilar-miranda",
+   "nombre": "Pilar Miranda",
+   "circ": "Huelva",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Huelva (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "manuel-garcia-felix",
+   "nombre": "Manuel García Félix",
+   "circ": "Huelva",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Huelva (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "gabriel-cruz",
+   "nombre": "Gabriel Cruz",
+   "circ": "Huelva",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Huelva (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "maria-luisa-faneca",
+   "nombre": "María Luisa Faneca",
+   "circ": "Huelva",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Huelva (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "tomas-fernandez-rios",
+   "nombre": "Tomás Fernández Ríos",
+   "circ": "Huelva",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Huelva (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ana-isabel-alos",
+   "nombre": "Ana Isabel Alós",
+   "circ": "Huesca",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Huesca (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jose-ignacio-gramun",
+   "nombre": "José Ignacio Gramún",
+   "circ": "Huesca",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Huesca (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "begona-nasarre",
+   "nombre": "Begoña Nasarre",
+   "circ": "Huesca",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Huesca (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "luis-mariano-chiqui-camacho",
+   "nombre": "Luis Mariano \"Chiqui\" Camacho",
+   "circ": "Jaén",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Jaén (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "mariola-aranda",
+   "nombre": "Mariola Aranda",
+   "circ": "Jaén",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Jaén (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "isabel-uceda",
+   "nombre": "Isabel Uceda",
+   "circ": "Jaén",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Jaén (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "juanfran-serrano",
+   "nombre": "Juanfran Serrano",
+   "circ": "Jaén",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Jaén (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "francisco-jose-alcaraz",
+   "nombre": "Francisco José Alcaraz",
+   "circ": "Jaén",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Jaén (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ester-munoz",
+   "nombre": "Ester Muñoz",
+   "circ": "León",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por León (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ricardo-gavilanes",
+   "nombre": "Ricardo Gavilanes",
+   "circ": "León",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por León (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alfonso-cendon",
+   "nombre": "Alfonso Cendón",
+   "circ": "León",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por León (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "lorena-valle",
+   "nombre": "Lorena Valle",
+   "circ": "León",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por León (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "cristina-moron",
+   "nombre": "Cristina Morón",
+   "circ": "Lleida",
+   "grupo": "psoe",
+   "marca": "PSC",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Lleida (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ines-granollers",
+   "nombre": "Inés Granollers",
+   "circ": "Lleida",
+   "grupo": "erc",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Lleida (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "isidre-gavin",
+   "nombre": "Isidre Gavín",
+   "circ": "Lleida",
+   "grupo": "junts",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Lleida (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "roger-melero",
+   "nombre": "Roger Melero",
+   "circ": "Lleida",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Lleida (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "francisco-conde",
+   "nombre": "Francisco Conde",
+   "circ": "Lugo",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Lugo (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "cristina-abades",
+   "nombre": "Cristina Abades",
+   "circ": "Lugo",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Lugo (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jaime-de-olano",
+   "nombre": "Jaime de Olano",
+   "circ": "Lugo",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Lugo (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "patricia-otero",
+   "nombre": "Patricia Otero",
+   "circ": "Lugo",
+   "grupo": "psoe",
+   "marca": "PSdeG",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Lugo (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alberto-nunez",
+   "nombre": "Alberto Núñez",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "nombre incompleto en la fuente",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "cayetana-alvarez-de-toledo",
+   "nombre": "Cayetana Álvarez de Toledo",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "borja-semper",
+   "nombre": "Borja Sémper",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alma-ezcurra",
+   "nombre": "Alma Ezcurra",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jaime-de-los-santos",
+   "nombre": "Jaime de los Santos",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "marta-varela",
+   "nombre": "Marta Varela",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carlos-novillo",
+   "nombre": "Carlos Novillo",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "mar-sanchez",
+   "nombre": "Mar Sánchez",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alberto-nadal",
+   "nombre": "Alberto Nadal",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "paloma-martin-martin",
+   "nombre": "Paloma Martín Martín",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ildefonso-castro",
+   "nombre": "Ildefonso Castro",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "maria-martin-revuelta",
+   "nombre": "María Martín Revuelta",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "enrique-nunez",
+   "nombre": "Enrique Núñez",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "lucia-fernandez-alonso",
+   "nombre": "Lucía Fernández Alonso",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "manuel-cobo",
+   "nombre": "Manuel Cobo",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "rocio-garcia-alcantara",
+   "nombre": "Rocío García Alcántara",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "pedro-munoz-abrines",
+   "nombre": "Pedro Muñoz Abrines",
+   "circ": "Madrid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "pedro-sanchez",
+   "nombre": "Pedro Sánchez",
+   "circ": "Madrid",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "margarita-robles",
+   "nombre": "Margarita Robles",
+   "circ": "Madrid",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "felix-bolanos",
+   "nombre": "Félix Bolaños",
+   "circ": "Madrid",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "pilar-sanchez-acera",
+   "nombre": "Pilar Sánchez Acera",
+   "circ": "Madrid",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "fernando-grande-marlaska",
+   "nombre": "Fernando Grande-Marlaska",
+   "circ": "Madrid",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "manuela-villa",
+   "nombre": "Manuela Villa",
+   "circ": "Madrid",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "rafael-simancas",
+   "nombre": "Rafael Simancas",
+   "circ": "Madrid",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "arantzazu-figueroa",
+   "nombre": "Arantzazu Figueroa",
+   "circ": "Madrid",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "borja-cabezon",
+   "nombre": "Borja Cabezón",
+   "circ": "Madrid",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "lorena-morales",
+   "nombre": "Lorena Morales",
+   "circ": "Madrid",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "santiago-abascal",
+   "nombre": "Santiago Abascal",
+   "circ": "Madrid",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "montserrat-lluis",
+   "nombre": "Montserrat Lluís",
+   "circ": "Madrid",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "juan-sergio-redondo",
+   "nombre": "Juan Sergio Redondo",
+   "circ": "Madrid",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "pepa-millan",
+   "nombre": "Pepa Millán",
+   "circ": "Madrid",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "cristian-toro",
+   "nombre": "Cristian Toro",
+   "circ": "Madrid",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "maria-de-la-cabeza-ruiz",
+   "nombre": "María de la Cabeza Ruiz",
+   "circ": "Madrid",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "emilio-delgado",
+   "nombre": "Emilio Delgado",
+   "circ": "Madrid",
+   "grupo": "fa",
+   "marca": "Más Madrid",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "tesh-sidi",
+   "nombre": "Tesh Sidi",
+   "circ": "Madrid",
+   "grupo": "fa",
+   "marca": "Más Madrid",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "eduardo-rubino",
+   "nombre": "Eduardo Rubiño",
+   "circ": "Madrid",
+   "grupo": "fa",
+   "marca": "Más Madrid",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "antonio-valero",
+   "nombre": "Antonio Valero",
+   "circ": "Madrid",
+   "grupo": "fa",
+   "marca": "IU",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "veronica-martinez-barbero",
+   "nombre": "Verónica Martínez Barbero",
+   "circ": "Madrid",
+   "grupo": "fa",
+   "marca": "Sumar",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Madrid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 1032.38,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "elias-bendodo",
+   "nombre": "Elías Bendodo",
+   "circ": "Málaga",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Málaga (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "paloma-saborido",
+   "nombre": "Paloma Saborido",
+   "circ": "Málaga",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "independiente",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Málaga (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "angel-gonzalez",
+   "nombre": "Ángel González",
+   "circ": "Málaga",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Málaga (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "francisca-caracuel",
+   "nombre": "Francisca Caracuel",
+   "circ": "Málaga",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Málaga (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jose-bernal",
+   "nombre": "José Bernal",
+   "circ": "Málaga",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Málaga (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "desiree-flores",
+   "nombre": "Desiree Flores",
+   "circ": "Málaga",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Málaga (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "javier-salas",
+   "nombre": "Javier Salas",
+   "circ": "Málaga",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Málaga (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carlos-hernandez-quero",
+   "nombre": "Carlos Hernández Quero",
+   "circ": "Málaga",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Málaga (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "patricia-rueda",
+   "nombre": "Patricia Rueda",
+   "circ": "Málaga",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Málaga (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "juan-jesus-ruiz-ballesteros",
+   "nombre": "Juan Jesús Ruiz Ballesteros",
+   "circ": "Málaga",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Málaga (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ana-jimenez",
+   "nombre": "Ana Jiménez",
+   "circ": "Málaga",
+   "grupo": "adelante",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Málaga (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "mirian-guardiola",
+   "nombre": "Mirian Guardiola",
+   "circ": "Murcia",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Murcia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "diego-aviles",
+   "nombre": "Diego Avilés",
+   "circ": "Murcia",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Murcia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carmen-conesa",
+   "nombre": "Carmen Conesa",
+   "circ": "Murcia",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Murcia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "juan-luis-pedreno",
+   "nombre": "Juan Luis Pedreño",
+   "circ": "Murcia",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Murcia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "maria-gonzalez-veracruz",
+   "nombre": "María González Veracruz",
+   "circ": "Murcia",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Murcia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "miguel-ortega",
+   "nombre": "Miguel Ortega",
+   "circ": "Murcia",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Murcia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "caridad-rives",
+   "nombre": "Caridad Rives",
+   "circ": "Murcia",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Murcia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carlos-lopez-martinez",
+   "nombre": "Carlos López Martínez",
+   "circ": "Murcia",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Murcia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "joaquin-robles",
+   "nombre": "Joaquín Robles",
+   "circ": "Murcia",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Murcia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ascension-gomez",
+   "nombre": "Ascensión Gómez",
+   "circ": "Murcia",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Murcia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "luis-gestoso",
+   "nombre": "Luis Gestoso",
+   "circ": "Murcia",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Murcia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "leticia-san-martin",
+   "nombre": "Leticia San Martín",
+   "circ": "Navarra",
+   "grupo": "upn",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Navarra (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "sergio-sayas",
+   "nombre": "Sergio Sayas",
+   "circ": "Navarra",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Navarra (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "elma-saiz",
+   "nombre": "Elma Saiz",
+   "circ": "Navarra",
+   "grupo": "psoe",
+   "marca": "PSN",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Navarra (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "juan-cruz",
+   "nombre": "Juan Cruz",
+   "circ": "Navarra",
+   "grupo": "psoe",
+   "marca": "PSN",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Navarra (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "eneko-maiz",
+   "nombre": "Eneko Maiz",
+   "circ": "Navarra",
+   "grupo": "bildu",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Navarra (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ana-belen-vazquez",
+   "nombre": "Ana Belén Vázquez",
+   "circ": "Ourense",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Ourense (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "roberto-gonzalez-rodriguez",
+   "nombre": "Roberto González Rodríguez",
+   "circ": "Ourense",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Ourense (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "rosa-quintana",
+   "nombre": "Rosa Quintana",
+   "circ": "Ourense",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Ourense (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carmen-rodriguez-dacosta",
+   "nombre": "Carmen Rodríguez Dacosta",
+   "circ": "Ourense",
+   "grupo": "psoe",
+   "marca": "PSdeG",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Ourense (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "milagros-marcos",
+   "nombre": "Milagros Marcos",
+   "circ": "Palencia",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Palencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "luis-miguel-carcel",
+   "nombre": "Luis Miguel Cárcel",
+   "circ": "Palencia",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Palencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "mariluz-martinez-seijo",
+   "nombre": "Mariluz Martínez Seijo",
+   "circ": "Palencia",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Palencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "dolores-corujo",
+   "nombre": "Dolores Corujo",
+   "circ": "Las Palmas",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Las Palmas (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "luc-andre-diouf",
+   "nombre": "Luc Andre Diouf",
+   "circ": "Las Palmas",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Las Palmas (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "vanesa-cabrera",
+   "nombre": "Vanesa Cabrera",
+   "circ": "Las Palmas",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Las Palmas (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "sergio-ramos",
+   "nombre": "Sergio Ramos",
+   "circ": "Las Palmas",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Las Palmas (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "teresa-ortega",
+   "nombre": "Teresa Ortega",
+   "circ": "Las Palmas",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Las Palmas (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "teodoro-claret",
+   "nombre": "Teodoro Claret",
+   "circ": "Las Palmas",
+   "grupo": "cca",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Las Palmas (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alberto-rodriguez-almeida",
+   "nombre": "Alberto Rodríguez Almeida",
+   "circ": "Las Palmas",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Las Palmas (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "julio-garcia-comesana",
+   "nombre": "Julio García Comesaña",
+   "circ": "Pontevedra",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Pontevedra (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "pepa-pardo",
+   "nombre": "Pepa Pardo",
+   "circ": "Pontevedra",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Pontevedra (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "pedro-puy",
+   "nombre": "Pedro Puy",
+   "circ": "Pontevedra",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Pontevedra (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "abel-losada",
+   "nombre": "Abel Losada",
+   "circ": "Pontevedra",
+   "grupo": "psoe",
+   "marca": "PSdeG",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Pontevedra (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "marica-adrio",
+   "nombre": "Marica Adrio",
+   "circ": "Pontevedra",
+   "grupo": "psoe",
+   "marca": "PSdeG",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Pontevedra (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "manuel-pazos",
+   "nombre": "Manuel Pazos",
+   "circ": "Pontevedra",
+   "grupo": "psoe",
+   "marca": "PSdeG",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Pontevedra (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carmen-da-silva",
+   "nombre": "Carmen Da Silva",
+   "circ": "Pontevedra",
+   "grupo": "bng",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Pontevedra (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "cuca-gamarra",
+   "nombre": "Cuca Gamarra",
+   "circ": "La Rioja",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por La Rioja (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alberto-galiana",
+   "nombre": "Alberto Galiana",
+   "circ": "La Rioja",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por La Rioja (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "elisa-garrido",
+   "nombre": "Elisa Garrido",
+   "circ": "La Rioja",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por La Rioja (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "raul-diaz-marin",
+   "nombre": "Raúl Díaz Marín",
+   "circ": "La Rioja",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por La Rioja (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carmen-seguin",
+   "nombre": "Carmen Seguín",
+   "circ": "Salamanca",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Salamanca (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jose-antonio-bermudez-de-castro",
+   "nombre": "José Antonio Bermúdez de Castro",
+   "circ": "Salamanca",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Salamanca (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "david-serrada",
+   "nombre": "David Serrada",
+   "circ": "Salamanca",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Salamanca (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "laura-magdalena-miguel",
+   "nombre": "Laura Magdalena Miguel",
+   "circ": "Salamanca",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Salamanca (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jose-antonio-valbuena",
+   "nombre": "José Antonio Valbuena",
+   "circ": "Santa Cruz de Tenerife",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Santa Cruz de Tenerife (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "marta-arocha",
+   "nombre": "Marta Arocha",
+   "circ": "Santa Cruz de Tenerife",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Santa Cruz de Tenerife (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "sergio-matos",
+   "nombre": "Sergio Matos",
+   "circ": "Santa Cruz de Tenerife",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Santa Cruz de Tenerife (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "gustavo-gonzalez-de-vega",
+   "nombre": "Gustavo González de Vega",
+   "circ": "Santa Cruz de Tenerife",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Santa Cruz de Tenerife (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "noelia-gonzalez-daza",
+   "nombre": "Noelia González Daza",
+   "circ": "Santa Cruz de Tenerife",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Santa Cruz de Tenerife (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "cristina-valido",
+   "nombre": "Cristina Valido",
+   "circ": "Santa Cruz de Tenerife",
+   "grupo": "cca",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Santa Cruz de Tenerife (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alejandro-gomez",
+   "nombre": "Alejandro Gómez",
+   "circ": "Santa Cruz de Tenerife",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Santa Cruz de Tenerife (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "pablo-perez-coronado",
+   "nombre": "Pablo Pérez Coronado",
+   "circ": "Segovia",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Segovia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "marta-puertas",
+   "nombre": "Marta Puertas",
+   "circ": "Segovia",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Segovia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jose-luis-aceves",
+   "nombre": "José Luis Aceves",
+   "circ": "Segovia",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Segovia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "juan-bravo",
+   "nombre": "Juan Bravo",
+   "circ": "Sevilla",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Sevilla (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "soledad-cruz-guzman",
+   "nombre": "Soledad Cruz-Guzmán",
+   "circ": "Sevilla",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Sevilla (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ricardo-tarno",
+   "nombre": "Ricardo Tarno",
+   "circ": "Sevilla",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Sevilla (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "lourdes-fuster",
+   "nombre": "Lourdes Fuster",
+   "circ": "Sevilla",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Sevilla (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alfonso-rodriguez-gomez-de-celis",
+   "nombre": "Alfonso Rodríguez Gómez de Celis",
+   "circ": "Sevilla",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Sevilla (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carmen-castilla",
+   "nombre": "Carmen Castilla",
+   "circ": "Sevilla",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Sevilla (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "francisco-toscano",
+   "nombre": "Francisco Toscano",
+   "circ": "Sevilla",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Sevilla (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "trinidad-argota",
+   "nombre": "Trinidad Argota",
+   "circ": "Sevilla",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Sevilla (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "reyes-romero",
+   "nombre": "Reyes Romero",
+   "circ": "Sevilla",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Sevilla (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "fernando-rodriguez-galisteo",
+   "nombre": "Fernando Rodríguez Galisteo",
+   "circ": "Sevilla",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Sevilla (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "luis-de-los-santos",
+   "nombre": "Luis de los Santos",
+   "circ": "Sevilla",
+   "grupo": "adelante",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Sevilla (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "inmaculada-martinez-vargas",
+   "nombre": "Inmaculada Martínez Vargas",
+   "circ": "Sevilla",
+   "grupo": "adelante",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Sevilla (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "tomas-cabezon",
+   "nombre": "Tomás Cabezón",
+   "circ": "Soria",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Soria (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "luis-rey",
+   "nombre": "Luis Rey",
+   "circ": "Soria",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Soria (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ione-montalvo",
+   "nombre": "Ione Montalvo",
+   "circ": "Tarragona",
+   "grupo": "psoe",
+   "marca": "PSC",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Tarragona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "andreu-martin-martinez",
+   "nombre": "Andreu Martín Martínez",
+   "circ": "Tarragona",
+   "grupo": "psoe",
+   "marca": "PSC",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Tarragona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "norma-pujol",
+   "nombre": "Norma Pujol",
+   "circ": "Tarragona",
+   "grupo": "erc",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Tarragona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "eduard-rovira",
+   "nombre": "Eduard Rovira",
+   "circ": "Tarragona",
+   "grupo": "erc",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Tarragona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "monica-landete",
+   "nombre": "Mónica Landete",
+   "circ": "Tarragona",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Tarragona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jordi-albert-de-la-fuente",
+   "nombre": "Jordi Albert de la Fuente",
+   "circ": "Tarragona",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Tarragona (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alberto-herrero",
+   "nombre": "Alberto Herrero",
+   "circ": "Teruel",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Teruel (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "herminio-sancho",
+   "nombre": "Herminio Sancho",
+   "circ": "Teruel",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Teruel (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "daniel-alda",
+   "nombre": "Daniel Alda",
+   "circ": "Teruel",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Teruel (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carlos-velazquez",
+   "nombre": "Carlos Velázquez",
+   "circ": "Toledo",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Toledo (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carolina-agudo",
+   "nombre": "Carolina Agudo",
+   "circ": "Toledo",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Toledo (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jose-manuel-velasco",
+   "nombre": "José Manuel Velasco",
+   "circ": "Toledo",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Toledo (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "milagros-tolon",
+   "nombre": "Milagros Tolón",
+   "circ": "Toledo",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Toledo (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "sergio-gutierrez",
+   "nombre": "Sergio Gutiérrez",
+   "circ": "Toledo",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Toledo (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "manuel-mariscal",
+   "nombre": "Manuel Mariscal",
+   "circ": "Toledo",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Toledo (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "maria-jose-catala",
+   "nombre": "María José Catalá",
+   "circ": "Valencia",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ricardo-gabaldon",
+   "nombre": "Ricardo Gabaldón",
+   "circ": "Valencia",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "belen-hoyo",
+   "nombre": "Belén Hoyo",
+   "circ": "Valencia",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "fernando-de-rosa",
+   "nombre": "Fernando de Rosa",
+   "circ": "Valencia",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "esperanza-reynal",
+   "nombre": "Esperanza Reynal",
+   "circ": "Valencia",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "luis-santamaria",
+   "nombre": "Luis Santamaría",
+   "circ": "Valencia",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "pilar-bernabe",
+   "nombre": "Pilar Bernabé",
+   "circ": "Valencia",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "arcadi-espana",
+   "nombre": "Arcadi España",
+   "circ": "Valencia",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "rebeca-torro",
+   "nombre": "Rebeca Torró",
+   "circ": "Valencia",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jose-enrique-munoz-lladro",
+   "nombre": "José Enrique Muñoz Lladró",
+   "circ": "Valencia",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carmen-martinez-ramirez",
+   "nombre": "Carmen Martínez Ramírez",
+   "circ": "Valencia",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ignacio-gil-lazaro",
+   "nombre": "Ignacio Gil Lázaro",
+   "circ": "Valencia",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ana-maria-bellver",
+   "nombre": "Ana María Bellver",
+   "circ": "Valencia",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carlos-flores-juberias",
+   "nombre": "Carlos Flores Juberías",
+   "circ": "Valencia",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "agueda-mico",
+   "nombre": "Àgueda Micó",
+   "circ": "Valencia",
+   "grupo": "fa",
+   "marca": "Compromís Front Valencià",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "alberto-ibanez",
+   "nombre": "Alberto Ibáñez",
+   "circ": "Valencia",
+   "grupo": "fa",
+   "marca": "Compromís Front Valencià",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valencia (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "maria-pardo",
+   "nombre": "María Pardo",
+   "circ": "Valladolid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valladolid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "eduardo-carazo",
+   "nombre": "Eduardo Carazo",
+   "circ": "Valladolid",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valladolid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "ana-redondo",
+   "nombre": "Ana Redondo",
+   "circ": "Valladolid",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valladolid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "jose-domingo-castano",
+   "nombre": "José Domingo Castaño",
+   "circ": "Valladolid",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valladolid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "pablo-saez",
+   "nombre": "Pablo Saez",
+   "circ": "Valladolid",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Valladolid (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "montserrat-chimen",
+   "nombre": "Montserrat Chimen",
+   "circ": "Zamora",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Zamora (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "fernando-martinez-maillo",
+   "nombre": "Fernando Martínez-Maíllo",
+   "circ": "Zamora",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Zamora (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "antidio-fagundez",
+   "nombre": "Antidio Fagúndez",
+   "circ": "Zamora",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Zamora (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "rocio-divar",
+   "nombre": "Rocío Dívar",
+   "circ": "Zaragoza",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Zaragoza (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "javier-campoy",
+   "nombre": "Javier Campoy",
+   "circ": "Zaragoza",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Zaragoza (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "susana-cobos",
+   "nombre": "Susana Cobos",
+   "circ": "Zaragoza",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Zaragoza (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "fernando-beltran",
+   "nombre": "Fernando Beltrán",
+   "circ": "Zaragoza",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Zaragoza (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "marta-gracia",
+   "nombre": "Marta Gracia",
+   "circ": "Zaragoza",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Zaragoza (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "marina-rodriguez-hernando",
+   "nombre": "Marina Rodríguez Hernando",
+   "circ": "Zaragoza",
+   "grupo": "fa",
+   "marca": "Chunta Aragonesista",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Zaragoza (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "carmen-rouco",
+   "nombre": "Carmen Rouco",
+   "circ": "Zaragoza",
+   "grupo": "vox",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Zaragoza (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "rafael-martinez-penalver",
+   "nombre": "Rafael Martínez Peñalver",
+   "circ": "Ceuta",
+   "grupo": "pp",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Ceuta (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  },
+  {
+   "id": "riduan-moh",
+   "nombre": "Riduan Moh",
+   "circ": "Melilla",
+   "grupo": "psoe",
+   "marca": "",
+   "estado": "activo",
+   "cargo": "",
+   "nota": "apellido incompleto en la fuente",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "tipo": "alta",
+     "detalle": "Elegido/a diputado/a por Melilla (29-N)",
+     "asignacion": 3366.99,
+     "indemnizacion": 2162.85,
+     "complemento": 0
+    }
+   ]
+  }
+ ]
+}

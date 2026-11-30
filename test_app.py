@@ -87,3 +87,12 @@ def test_world(client=None):
     assert len(d["paises"]) >= 20 and "G20" in d["orgs"]
     assert not [e for e in A.validate() if "mundo" in e]
     assert c.get("/").status_code == 200 and b"view-world" in c.get("/").data
+
+
+def test_diputados():
+    import app as A
+    c = A.create_app().test_client()
+    d = c.get("/api/diputados").get_json()
+    assert len(d["diputados"]) > 300 and d["meta"]["retribuciones"]["asignacion_constitucional"] == 3366.99
+    assert not [e for e in A.validate() if "diputados" in e]
+    assert b"dip-t" in c.get("/").data
