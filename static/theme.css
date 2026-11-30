@@ -283,3 +283,16 @@ dialog.wdlg::backdrop{background:rgba(0,0,0,.55)}
 .chlist time{opacity:.7;font-size:.8rem}.chlist b{grid-column:2}.chlist span{grid-column:2;font-size:.9rem}
 @media(max-width:600px){.chlist li{grid-template-columns:1fr}.chlist b,.chlist span{grid-column:1}}
 .tabs{flex-wrap:wrap!important;overflow-x:visible!important}
+
+/* ---- Historia y conceptos ---- */
+.heraname{margin:1.6rem 0 .6rem;padding-bottom:.3rem;border-bottom:2px solid var(--accent,#4af);font-size:1rem;letter-spacing:.04em}
+.hev{display:grid;grid-template-columns:110px 1fr;gap:.2rem 1rem;padding:.7rem 0;border-bottom:1px solid rgba(127,127,127,.2)}
+.hy{font:700 1.4rem monospace;color:var(--accent,#4af)}.hy small{display:block;font:400 .7rem sans-serif;opacity:.7}
+.hev p{margin:.2rem 0 .4rem;font-size:.92rem}.hev .wtag{background:transparent;color:inherit;cursor:pointer;font:inherit;font-size:.72rem}
+.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:.8rem;margin-top:.8rem}
+.gcard{border:1px solid rgba(127,127,127,.35);border-radius:8px;padding:.8rem;background:rgba(127,127,127,.08)}.gcard small{opacity:.65;display:block;text-transform:uppercase;font-size:.65rem;letter-spacing:.08em}.gcard p{font-size:.88rem;margin:.4rem 0 0}
+.calc{margin-top:2rem;padding:1rem;border:1px solid var(--accent,#4af);border-radius:10px}
+.calc input{padding:.3rem .45rem;border:1px solid rgba(127,127,127,.5);background:transparent;color:inherit;border-radius:5px;font:inherit;width:100%;max-width:150px}
+.calc label input{width:90px}.dt,.dq{border-collapse:collapse;width:100%;margin:.6rem 0;font-size:.85rem}.dt th,.dt td,.dq th,.dq td{padding:4px 8px;border-bottom:1px solid rgba(127,127,127,.25);text-align:left}
+.dt td.s{font-weight:700;font-size:1.1rem;color:var(--accent,#4af)}.dq td.w{background:rgba(74,170,255,.25);font-weight:700}
+@media(max-width:600px){.hev{grid-template-columns:1fr}}

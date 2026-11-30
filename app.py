@@ -50,6 +50,7 @@ LINKS_FILE = DATA / "enlaces.json"
 WORLD_FILE = DATA / "mundo.json"
 DIP_FILE = DATA / "diputados.json"
 TRANS_FILE = DATA / "transicion.json"
+HIST_FILE = DATA / "historia.json"
 RESULTS_FILE = DATA / "resultados.json"
 FLAG_DIR = BASE / "static" / "flags"
 CONGRESS_SEATS = 350
@@ -488,6 +489,10 @@ def create_app() -> Flask:
             return jsonify({"error": str(e)}), 400
         return jsonify(doc)
 
+    @app.get("/api/historia")
+    def api_historia():
+        return jsonify(cached(HIST_FILE))
+
     @app.get("/api/cambios")
     def api_cambios():
         log = cached(LOG_FILE)
@@ -728,6 +733,13 @@ def validate() -> list[str]:
     errors += [f"mundo.json: id duplicado '{i}'" for i in set(ids) if ids.count(i) > 1]
     for c in w["paises"]:
         errors += [f"mundo.json: {c['id']}: organización desconocida '{o}'" for o in c["orgs"] if o not in w["orgs"]]
+    h = _read(HIST_FILE)
+    cids = {c["id"] for c in h["conceptos"]}
+    eras = {e["id"] for e in h["eras"]}
+    for e in h["eventos"]:
+        if e["era"] not in eras:
+            errors.append(f"historia.json: era desconocida en '{e['titulo']}'")
+        errors += [f"historia.json: concepto desconocido '{c}' en '{e['titulo']}'" for c in e["conceptos"] if c not in cids]
     tr = _read(TRANS_FILE)
     errors += [f"transicion.json: estado inválido en '{h['id']}'" for h in tr["hitos"] if h["estado"] not in ("pendiente", "hecho")]
     dd = _read(DIP_FILE)

@@ -105,3 +105,11 @@ def test_cambios_transicion():
     assert d["entries"] and d["transicion"]["gobierno_en_funciones"] and len(d["transicion"]["hitos"]) >= 6
     assert d["entries"] == sorted(d["entries"], key=lambda e: e["date"], reverse=True)
     assert not [e for e in A.validate() if "transicion" in e]
+
+
+def test_historia():
+    import app as A
+    c = A.create_app().test_client()
+    d = c.get("/api/historia").get_json()
+    assert len(d["eventos"]) > 30 and any(x["id"] == "dhondt" for x in d["conceptos"])
+    assert not [e for e in A.validate() if "historia" in e]

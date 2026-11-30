@@ -161,3 +161,6 @@ Pestaña «Cambios y transición»: línea de hitos (`data/transicion.json`) e h
 python3 app.py hito constitucion --fecha 2026-12-17 --detalle "Mesa: …"
 python3 app.py hito en-funciones --estado hecho --fecha 2026-12-20   # fin del Gobierno en funciones
 ```
+
+## Historia y conceptos
+Pestaña «Historia y conceptos» (`data/historia.json`, API `/api/historia`): cronología 1812-2026 por épocas, con buscador y chips ⓘ que abren la explicación de cada concepto; glosario de 31 conceptos (D'Hondt, investidura, moción de censura, art. 155…) y calculadora D'Hondt interactiva. Texto redactado por IA a partir de conocimiento general: contrastar fechas antes de publicar.

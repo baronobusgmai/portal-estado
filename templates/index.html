@@ -29,6 +29,7 @@
     <button class="tab" data-view="parl">Congreso y partidos</button>
     <button class="tab" data-view="world">Mundo</button>
     <button class="tab" data-view="links">Enlaces</button>
+    <button class="tab" data-view="historia">Historia y conceptos</button>
     <button class="tab" data-view="cambios">Cambios y transición</button>
     <button class="tab" data-view="gallery">Infografías</button>
   </nav>
@@ -144,6 +145,24 @@
     <div id="linkdir"></div>
   </div>
 
+  <div id="view-historia" class="view" hidden>
+    <h2 class="vt">Historia política de España</h2>
+    <p class="vs" id="h-aviso"></p>
+    <div class="seg"><button class="chip on" data-hs="cron">Cronología</button><button class="chip" data-hs="glos">Conceptos clave</button></div>
+    <div id="h-cron">
+      <div class="chips" id="h-eras"></div>
+      <input id="h-q" class="wq" type="search" placeholder="Buscar en la cronología…" aria-label="Buscar en la cronología">
+      <div id="h-line" class="hline"></div>
+    </div>
+    <div id="h-glos" hidden>
+      <input id="g-q" class="wq" type="search" placeholder="Buscar un concepto (D'Hondt, investidura…)" aria-label="Buscar concepto">
+      <div class="chips" id="g-groups"></div>
+      <div id="g-grid" class="ggrid"></div>
+      <section id="dhondt" class="calc"></section>
+    </div>
+    <dialog id="h-dlg" class="wdlg"></dialog>
+  </div>
+
   <div id="view-cambios" class="view" hidden>
     <h2 class="vt">Transición de Gobierno</h2>
     <p class="vs" id="tr-nota"></p>
@@ -179,5 +198,6 @@
   <script src="{{ url_for('static', filename='world.js') }}"></script>
   <script src="{{ url_for('static', filename='dip.js') }}"></script>
   <script src="{{ url_for('static', filename='cambios.js') }}"></script>
+  <script src="{{ url_for('static', filename='historia.js') }}"></script>
 </body>
 </html>

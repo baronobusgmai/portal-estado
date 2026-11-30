@@ -1,0 +1,681 @@
+{
+ "aviso": "Resumen divulgativo redactado por IA a partir de conocimiento general: puede contener errores de fechas o matices. Para estudio o publicación, contrástalo con fuentes académicas. Los hechos posteriores a 2023, salvo el 29-N, no están incluidos de forma completa.",
+ "eras": [
+  {
+   "id": "antecedentes",
+   "nombre": "Antecedentes (1812-1873)"
+  },
+  {
+   "id": "restauracion",
+   "nombre": "Restauración (1874-1923)"
+  },
+  {
+   "id": "dictadura",
+   "nombre": "Dictadura de Primo de Rivera (1923-1930)"
+  },
+  {
+   "id": "republica",
+   "nombre": "Segunda República (1931-1936)"
+  },
+  {
+   "id": "guerra",
+   "nombre": "Guerra Civil (1936-1939)"
+  },
+  {
+   "id": "franquismo",
+   "nombre": "Franquismo (1939-1975)"
+  },
+  {
+   "id": "transicion",
+   "nombre": "Transición (1975-1982)"
+  },
+  {
+   "id": "democracia",
+   "nombre": "Democracia (1982-hoy)"
+  }
+ ],
+ "eventos": [
+  {
+   "anio": 1812,
+   "fecha": "19-mar-1812",
+   "era": "antecedentes",
+   "titulo": "Constitución de Cádiz («La Pepa»)",
+   "texto": "Las Cortes reunidas en Cádiz, durante la guerra contra Napoleón, aprueban la primera Constitución liberal española: soberanía nacional, separación de poderes y monarquía moderada. Fernando VII la derogará en 1814.",
+   "conceptos": [
+    "constitucion"
+   ]
+  },
+  {
+   "anio": 1833,
+   "fecha": "29-sep-1833",
+   "era": "antecedentes",
+   "titulo": "Muerte de Fernando VII y guerras carlistas",
+   "texto": "Reina Isabel II, niña, con regencia. Su tío Carlos María Isidro disputa el trono: comienzan las guerras carlistas (hasta 1876), que enfrentan liberalismo y absolutismo y marcan el siglo XIX.",
+   "conceptos": [
+    "carlismo"
+   ]
+  },
+  {
+   "anio": 1868,
+   "fecha": "sep-1868",
+   "era": "antecedentes",
+   "titulo": "La Gloriosa",
+   "texto": "Pronunciamiento liberal que destrona a Isabel II. Sigue el Sexenio Democrático: Constitución de 1869, reinado de Amadeo de Saboya (1870-73).",
+   "conceptos": []
+  },
+  {
+   "anio": 1873,
+   "fecha": "11-feb-1873",
+   "era": "antecedentes",
+   "titulo": "Primera República",
+   "texto": "Tras la abdicación de Amadeo I se proclama la República. Dura menos de dos años, con cuatro presidentes, la rebelión cantonal y la guerra carlista.",
+   "conceptos": []
+  },
+  {
+   "anio": 1874,
+   "fecha": "29-dic-1874",
+   "era": "restauracion",
+   "titulo": "Pronunciamiento de Sagunto: Restauración borbónica",
+   "texto": "El general Martínez Campos proclama rey a Alfonso XII. Cánovas del Castillo diseña un sistema liberal-conservador estable.",
+   "conceptos": [
+    "turnismo"
+   ]
+  },
+  {
+   "anio": 1876,
+   "fecha": "30-jun-1876",
+   "era": "restauracion",
+   "titulo": "Constitución de 1876",
+   "texto": "Texto flexible y de compromiso que rige hasta 1923. Cortes bicamerales y monarquía como pieza central.",
+   "conceptos": [
+    "constitucion"
+   ]
+  },
+  {
+   "anio": 1898,
+   "fecha": "10-dic-1898",
+   "era": "restauracion",
+   "titulo": "Desastre del 98",
+   "texto": "Tras la guerra con EE. UU., el Tratado de París supone la pérdida de Cuba, Puerto Rico y Filipinas. Abre una profunda crisis de identidad y el «regeneracionismo».",
+   "conceptos": []
+  },
+  {
+   "anio": 1902,
+   "fecha": "17-may-1902",
+   "era": "restauracion",
+   "titulo": "Alfonso XIII asume el trono",
+   "texto": "Termina la regencia de María Cristina y el rey empieza a reinar. El turno entre conservadores y liberales se desgasta y crecen republicanos, socialistas, anarquistas y nacionalistas.",
+   "conceptos": [
+    "turnismo",
+    "caciquismo"
+   ]
+  },
+  {
+   "anio": 1909,
+   "fecha": "jul-1909",
+   "era": "restauracion",
+   "titulo": "Semana Trágica de Barcelona",
+   "texto": "Revuelta contra el envío de reservistas a Marruecos, con quema de conventos y dura represión (fusilamiento de Francisco Ferrer).",
+   "conceptos": []
+  },
+  {
+   "anio": 1917,
+   "fecha": "1917",
+   "era": "restauracion",
+   "titulo": "Crisis de 1917",
+   "texto": "Coinciden las Juntas de Defensa militares, la Asamblea de Parlamentarios y una huelga general. Muestra el agotamiento del sistema.",
+   "conceptos": []
+  },
+  {
+   "anio": 1921,
+   "fecha": "jul-1921",
+   "era": "restauracion",
+   "titulo": "Desastre de Annual",
+   "texto": "Grave derrota militar en el Protectorado de Marruecos, con miles de muertos. Desencadena el expediente Picasso y la inestabilidad política.",
+   "conceptos": []
+  },
+  {
+   "anio": 1923,
+   "fecha": "13-sep-1923",
+   "era": "dictadura",
+   "titulo": "Golpe de Primo de Rivera",
+   "texto": "El capitán general de Cataluña da un golpe con la aceptación de Alfonso XIII. Suspende la Constitución e instaura una dictadura que dura hasta 1930.",
+   "conceptos": [
+    "dictadura"
+   ]
+  },
+  {
+   "anio": 1930,
+   "fecha": "28-ene-1930",
+   "era": "dictadura",
+   "titulo": "Dimisión de Primo de Rivera",
+   "texto": "Lo sucede Dámaso Berenguer («dictablanda»). En agosto, el Pacto de San Sebastián reúne a los republicanos contra la monarquía.",
+   "conceptos": []
+  },
+  {
+   "anio": 1931,
+   "fecha": "14-abr-1931",
+   "era": "republica",
+   "titulo": "Proclamación de la Segunda República",
+   "texto": "Tras el triunfo republicano en las grandes ciudades en las municipales del 12 de abril, Alfonso XIII abandona España. El 9 de diciembre se aprueba una Constitución que reconoce el sufragio femenino.",
+   "conceptos": [
+    "sufragio"
+   ]
+  },
+  {
+   "anio": 1933,
+   "fecha": "19-nov-1933",
+   "era": "republica",
+   "titulo": "Primeras elecciones con voto femenino",
+   "texto": "Ganan las derechas (CEDA y radicales). Comienza el «bienio negro», con tensión social creciente.",
+   "conceptos": [
+    "sufragio"
+   ]
+  },
+  {
+   "anio": 1934,
+   "fecha": "oct-1934",
+   "era": "republica",
+   "titulo": "Revolución de octubre",
+   "texto": "Huelga insurreccional, sobre todo en Asturias, duramente reprimida. Companys proclama el Estado catalán en Barcelona y se suspende el Estatuto.",
+   "conceptos": []
+  },
+  {
+   "anio": 1936,
+   "fecha": "16-feb-1936",
+   "era": "republica",
+   "titulo": "Victoria del Frente Popular",
+   "texto": "Coalición de izquierdas gana las elecciones. Polarización extrema y violencia política durante la primavera.",
+   "conceptos": [
+    "frentepopular"
+   ]
+  },
+  {
+   "anio": 1936,
+   "fecha": "17-18-jul-1936",
+   "era": "guerra",
+   "titulo": "Golpe militar e inicio de la Guerra Civil",
+   "texto": "El golpe parcialmente fracasa y divide al país en dos zonas. Comienza una guerra de casi tres años, con intervención extranjera (Alemania e Italia con los sublevados; la URSS con la República).",
+   "conceptos": []
+  },
+  {
+   "anio": 1937,
+   "fecha": "26-abr-1937",
+   "era": "guerra",
+   "titulo": "Bombardeo de Gernika",
+   "texto": "La aviación alemana de la Legión Cóndor bombardea la villa vasca. Se convierte en símbolo internacional de los horrores de la guerra.",
+   "conceptos": []
+  },
+  {
+   "anio": 1939,
+   "fecha": "1-abr-1939",
+   "era": "guerra",
+   "titulo": "Fin de la guerra y victoria franquista",
+   "texto": "Franco declara el final de la guerra. Más de 400.000 personas parten al exilio, entre ellas casi todo el Gobierno republicano.",
+   "conceptos": []
+  },
+  {
+   "anio": 1939,
+   "fecha": "1939-1975",
+   "era": "franquismo",
+   "titulo": "Dictadura de Franco",
+   "texto": "Régimen personalista, con partido único (FET y de las JONS), sin libertades políticas, represión y censura. Se apoya en el Ejército, la Iglesia y Falange. Se estructura con las Leyes Fundamentales.",
+   "conceptos": [
+    "leyesfundamentales",
+    "dictadura"
+   ]
+  },
+  {
+   "anio": 1947,
+   "fecha": "1947",
+   "era": "franquismo",
+   "titulo": "Ley de Sucesión",
+   "texto": "Define España como «Reino» sin rey: Franco será jefe del Estado vitalicio y propondrá a su sucesor.",
+   "conceptos": [
+    "leyesfundamentales"
+   ]
+  },
+  {
+   "anio": 1959,
+   "fecha": "1959",
+   "era": "franquismo",
+   "titulo": "Plan de Estabilización",
+   "texto": "Los tecnócratas abren la economía. Siguen el desarrollismo, el turismo y la emigración: la sociedad cambia más rápido que el régimen.",
+   "conceptos": []
+  },
+  {
+   "anio": 1969,
+   "fecha": "22-jul-1969",
+   "era": "franquismo",
+   "titulo": "Juan Carlos designado sucesor",
+   "texto": "Franco nombra «sucesor a título de Rey» a Juan Carlos de Borbón, nieto de Alfonso XIII.",
+   "conceptos": []
+  },
+  {
+   "anio": 1973,
+   "fecha": "20-dic-1973",
+   "era": "franquismo",
+   "titulo": "Asesinato de Carrero Blanco",
+   "texto": "ETA mata al presidente del Gobierno, delfín del régimen. Se acelera la crisis del franquismo.",
+   "conceptos": []
+  },
+  {
+   "anio": 1975,
+   "fecha": "20-nov-1975",
+   "era": "transicion",
+   "titulo": "Muerte de Franco",
+   "texto": "Dos días después Juan Carlos I es proclamado Rey. Comienza la Transición.",
+   "conceptos": [
+    "transicion"
+   ]
+  },
+  {
+   "anio": 1976,
+   "fecha": "jul-1976",
+   "era": "transicion",
+   "titulo": "Adolfo Suárez, presidente del Gobierno",
+   "texto": "El Rey nombra a Suárez tras la salida de Arias Navarro. El 15 de diciembre, referéndum de la Ley para la Reforma Política, que desmonta el régimen desde dentro («de la ley a la ley»).",
+   "conceptos": [
+    "reformapolitica"
+   ]
+  },
+  {
+   "anio": 1977,
+   "fecha": "15-jun-1977",
+   "era": "transicion",
+   "titulo": "Primeras elecciones democráticas desde 1936",
+   "texto": "Gana la UCD de Suárez, seguida del PSOE. Antes se legalizó el PCE (abril). En octubre, los Pactos de la Moncloa abordan la crisis económica con un amplio consenso.",
+   "conceptos": [
+    "moncloa",
+    "dhondt"
+   ]
+  },
+  {
+   "anio": 1978,
+   "fecha": "6-dic-1978",
+   "era": "transicion",
+   "titulo": "Referéndum y Constitución de 1978",
+   "texto": "Las Cortes aprueban el texto el 31 de octubre; el referéndum lo ratifica el 6 de diciembre (más del 87 % de síes) y se publica el 29 de diciembre. Establece una monarquía parlamentaria y el Estado de las autonomías.",
+   "conceptos": [
+    "constitucion",
+    "autonomias"
+   ]
+  },
+  {
+   "anio": 1979,
+   "fecha": "dic-1979",
+   "era": "transicion",
+   "titulo": "Primeros Estatutos de Autonomía",
+   "texto": "Se aprueban los del País Vasco y Cataluña, primeros del nuevo Estado autonómico.",
+   "conceptos": [
+    "estatuto"
+   ]
+  },
+  {
+   "anio": 1981,
+   "fecha": "23-feb-1981",
+   "era": "transicion",
+   "titulo": "Intento de golpe del 23-F",
+   "texto": "El teniente coronel Tejero asalta el Congreso durante la investidura de Calvo-Sotelo. El Rey se opone y el golpe fracasa: consolida la democracia.",
+   "conceptos": []
+  },
+  {
+   "anio": 1982,
+   "fecha": "28-oct-1982",
+   "era": "democracia",
+   "titulo": "Mayoría absoluta del PSOE",
+   "texto": "Felipe González gana con 202 escaños, la mayor mayoría de la democracia. Primera alternancia pacífica de izquierda al poder.",
+   "conceptos": [
+    "mayoria"
+   ]
+  },
+  {
+   "anio": 1986,
+   "fecha": "1-ene-1986",
+   "era": "democracia",
+   "titulo": "Ingreso en la CEE",
+   "texto": "España entra en la Comunidad Económica Europea (hoy UE). En marzo, referéndum para permanecer en la OTAN.",
+   "conceptos": []
+  },
+  {
+   "anio": 1992,
+   "fecha": "1992",
+   "era": "democracia",
+   "titulo": "Juegos de Barcelona y Expo de Sevilla",
+   "texto": "Año de proyección internacional del país.",
+   "conceptos": []
+  },
+  {
+   "anio": 1996,
+   "fecha": "mar-1996",
+   "era": "democracia",
+   "titulo": "Alternancia: José María Aznar",
+   "texto": "El PP gana sin mayoría absoluta y gobierna con apoyo de CiU, PNV y Coalición Canaria. En 2000 obtiene mayoría absoluta.",
+   "conceptos": [
+    "pactos"
+   ]
+  },
+  {
+   "anio": 2002,
+   "fecha": "1-ene-2002",
+   "era": "democracia",
+   "titulo": "Llega el euro",
+   "texto": "Las pesetas dejan de circular.",
+   "conceptos": []
+  },
+  {
+   "anio": 2004,
+   "fecha": "11-14-mar-2004",
+   "era": "democracia",
+   "titulo": "Atentados del 11-M y victoria de Zapatero",
+   "texto": "Los atentados en Madrid causan 193 muertos. Tres días después gana el PSOE de José Luis Rodríguez Zapatero.",
+   "conceptos": []
+  },
+  {
+   "anio": 2008,
+   "fecha": "2008",
+   "era": "democracia",
+   "titulo": "Crisis económica",
+   "texto": "Estalla la burbuja inmobiliaria. Altísimo desempleo y recortes durante años.",
+   "conceptos": []
+  },
+  {
+   "anio": 2011,
+   "fecha": "15-may-2011",
+   "era": "democracia",
+   "titulo": "Movimiento 15-M y mayoría absoluta del PP",
+   "texto": "Protestas masivas contra la clase política. En noviembre el PP de Rajoy gana con mayoría absoluta.",
+   "conceptos": []
+  },
+  {
+   "anio": 2014,
+   "fecha": "19-jun-2014",
+   "era": "democracia",
+   "titulo": "Abdicación de Juan Carlos I: Felipe VI",
+   "texto": "El Rey abdica (anuncio el 2 de junio) y su hijo es proclamado Felipe VI.",
+   "conceptos": [
+    "corona"
+   ]
+  },
+  {
+   "anio": 2015,
+   "fecha": "dic-2015",
+   "era": "democracia",
+   "titulo": "Fin del bipartidismo",
+   "texto": "Entran con fuerza Podemos y Ciudadanos; PP y PSOE bajan. Sin mayorías claras, se repiten elecciones en 2016.",
+   "conceptos": [
+    "bipartidismo"
+   ]
+  },
+  {
+   "anio": 2017,
+   "fecha": "1-oct-2017",
+   "era": "democracia",
+   "titulo": "Referéndum del 1-O y artículo 155",
+   "texto": "El Parlament declara la independencia el 27 de octubre; el Gobierno aplica por primera vez el artículo 155 de la Constitución y convoca elecciones en Cataluña.",
+   "conceptos": [
+    "art155"
+   ]
+  },
+  {
+   "anio": 2018,
+   "fecha": "1-jun-2018",
+   "era": "democracia",
+   "titulo": "Primera moción de censura con éxito",
+   "texto": "Prospera la moción contra Rajoy y Pedro Sánchez se convierte en presidente.",
+   "conceptos": [
+    "mocion"
+   ]
+  },
+  {
+   "anio": 2020,
+   "fecha": "ene-2020",
+   "era": "democracia",
+   "titulo": "Primer Gobierno de coalición",
+   "texto": "PSOE y Unidas Podemos forman Gobierno tras dos elecciones en 2019. Poco después llega la pandemia de COVID-19.",
+   "conceptos": [
+    "pactos"
+   ]
+  },
+  {
+   "anio": 2023,
+   "fecha": "23-jul-2023",
+   "era": "democracia",
+   "titulo": "Elecciones de 2023",
+   "texto": "El PP gana (137 escaños) pero sin mayoría; Sánchez es investido en noviembre con apoyos de partidos nacionalistas e independentistas.",
+   "conceptos": [
+    "investidura"
+   ]
+  },
+  {
+   "anio": 2026,
+   "fecha": "29-nov-2026",
+   "era": "democracia",
+   "titulo": "Elecciones generales del 29-N",
+   "texto": "Escrutinio provisional: PP 134, PSOE 116, Vox 52. Está pendiente la formación del Gobierno; mientras tanto, el anterior sigue en funciones. Ver las pestañas Elecciones y Cambios y transición.",
+   "conceptos": [
+    "investidura",
+    "enfunciones"
+   ]
+  }
+ ],
+ "conceptos": [
+  {
+   "id": "dhondt",
+   "nombre": "Sistema D'Hondt",
+   "grupo": "Cómo se reparten los escaños",
+   "texto": "Método de reparto proporcional con el que se asignan los escaños de cada circunscripción. Se divide el número de votos de cada lista entre 1, 2, 3… y los escaños se adjudican a los cocientes más altos. Favorece algo a los partidos grandes y penaliza a los pequeños con voto disperso. En el Congreso se aplica provincia a provincia, con lo que provincias pequeñas (pocos escaños) dan resultados poco proporcionales. Pruébalo abajo con la calculadora.",
+   "calc": true
+  },
+  {
+   "id": "circunscripcion",
+   "nombre": "Circunscripción electoral",
+   "grupo": "Cómo se reparten los escaños",
+   "texto": "Cada provincia es una circunscripción (más Ceuta y Melilla). Cada una tiene un mínimo de 2 diputados (Ceuta y Melilla, 1) y el resto de los 350 se reparte en proporción a la población. Por eso Madrid elige 37 y Soria 2.",
+   "calc": true
+  },
+  {
+   "id": "barrera",
+   "nombre": "Barrera electoral del 3 %",
+   "grupo": "Cómo se reparten los escaños",
+   "texto": "Solo participan en el reparto D'Hondt las listas con al menos el 3 % de los votos válidos de la circunscripción. Los votos en blanco cuentan como válidos para calcularlo; los nulos no.",
+   "calc": true
+  },
+  {
+   "id": "listacerrada",
+   "nombre": "Lista cerrada y bloqueada",
+   "grupo": "Cómo se reparten los escaños",
+   "texto": "El elector vota una lista de partido completa, sin poder cambiar el orden ni tachar nombres. Se elige a los candidatos por el orden en que figuran.",
+   "calc": false
+  },
+  {
+   "id": "sufragio",
+   "nombre": "Sufragio universal y voto femenino",
+   "grupo": "Derechos",
+   "texto": "Derecho de voto de toda la ciudadanía adulta. En España el voto femenino llegó con la Segunda República (Constitución de 1931; se ejerció por primera vez en 1933). Se suspendió bajo el franquismo y volvió en 1977.",
+   "calc": false
+  },
+  {
+   "id": "constitucion",
+   "nombre": "Constitución",
+   "grupo": "Instituciones",
+   "texto": "Norma suprema del Estado, que organiza los poderes y reconoce derechos. España ha tenido varias (1812, 1837, 1845, 1869, 1876, 1931 y la vigente de 1978).",
+   "calc": false
+  },
+  {
+   "id": "cortes",
+   "nombre": "Cortes Generales",
+   "grupo": "Instituciones",
+   "texto": "Parlamento de España, formado por el Congreso de los Diputados (350 miembros, la cámara que inviste al Gobierno) y el Senado (cámara de representación territorial). Aprueban las leyes y controlan al Gobierno.",
+   "calc": false
+  },
+  {
+   "id": "mayoria",
+   "nombre": "Mayoría simple y absoluta",
+   "grupo": "Instituciones",
+   "texto": "Mayoría simple: más síes que noes. Mayoría absoluta: la mitad más uno de los miembros de la cámara; en el Congreso, 176 de 350. Se exige para las leyes orgánicas y para investir al presidente en primera votación.",
+   "calc": false
+  },
+  {
+   "id": "investidura",
+   "nombre": "Investidura",
+   "grupo": "Gobierno",
+   "texto": "Votación en el Congreso que da la confianza al candidato a presidente del Gobierno propuesto por el Rey tras consultar a los grupos (art. 99 CE). Exige mayoría absoluta en la primera votación y simple, 48 horas después, en la segunda. Si en dos meses desde la primera nadie es investido, se disuelven las Cortes y hay nuevas elecciones.",
+   "calc": false
+  },
+  {
+   "id": "enfunciones",
+   "nombre": "Gobierno en funciones",
+   "grupo": "Gobierno",
+   "texto": "Tras unas elecciones, la dimisión o la pérdida de la confianza, el Gobierno continúa solo con el despacho ordinario de los asuntos públicos hasta que toma posesión el nuevo (art. 101 CE).",
+   "calc": false
+  },
+  {
+   "id": "mocion",
+   "nombre": "Moción de censura constructiva",
+   "grupo": "Gobierno",
+   "texto": "Mecanismo por el que el Congreso retira la confianza al presidente. Es «constructiva»: debe incluir un candidato alternativo y aprobarse por mayoría absoluta (art. 113 CE). Hasta 2023 solo prosperó una vez, en 2018 (contra Rajoy).",
+   "calc": false
+  },
+  {
+   "id": "confianza",
+   "nombre": "Cuestión de confianza",
+   "grupo": "Gobierno",
+   "texto": "El presidente puede pedir al Congreso que respalde su programa o una política general (art. 112 CE). Si la pierde, debe dimitir.",
+   "calc": false
+  },
+  {
+   "id": "disolucion",
+   "nombre": "Disolución de las Cortes",
+   "grupo": "Gobierno",
+   "texto": "El presidente puede proponer al Rey disolver las Cortes y convocar elecciones (art. 115 CE), salvo si hay en trámite una moción de censura.",
+   "calc": false
+  },
+  {
+   "id": "decretoley",
+   "nombre": "Decreto-ley",
+   "grupo": "Leyes",
+   "texto": "Norma con rango de ley que aprueba el Gobierno en caso de extraordinaria y urgente necesidad (art. 86 CE). Debe ser convalidado por el Congreso en 30 días.",
+   "calc": false
+  },
+  {
+   "id": "leyorganica",
+   "nombre": "Ley orgánica",
+   "grupo": "Leyes",
+   "texto": "Ley sobre derechos fundamentales, estatutos de autonomía o régimen electoral, entre otros. Requiere mayoría absoluta del Congreso en una votación final sobre el conjunto (art. 81 CE).",
+   "calc": false
+  },
+  {
+   "id": "corona",
+   "nombre": "La Corona y el refrendo",
+   "grupo": "Instituciones",
+   "texto": "El Rey es jefe del Estado y símbolo de su unidad. Sus actos deben ser refrendados por el Gobierno o el presidente del Congreso, que asumen la responsabilidad (art. 56 y 64 CE). Propone el candidato a la investidura y sanciona las leyes.",
+   "calc": false
+  },
+  {
+   "id": "autonomias",
+   "nombre": "Estado de las autonomías",
+   "grupo": "Territorio",
+   "texto": "Modelo de organización territorial de la Constitución de 1978. Hoy hay 17 comunidades autónomas y 2 ciudades autónomas, con competencias y parlamentos propios, reconocidas en sus estatutos. Se difunde la fórmula informal «café para todos».",
+   "calc": false
+  },
+  {
+   "id": "estatuto",
+   "nombre": "Estatuto de Autonomía",
+   "grupo": "Territorio",
+   "texto": "Norma básica de cada comunidad autónoma: define sus instituciones y competencias. Es ley orgánica y se aprueba en las Cortes.",
+   "calc": false
+  },
+  {
+   "id": "art155",
+   "nombre": "Artículo 155 CE",
+   "grupo": "Territorio",
+   "texto": "Permite al Gobierno, con aprobación del Senado por mayoría absoluta, adoptar medidas para obligar a una comunidad a cumplir sus obligaciones constitucionales si actúa contra el interés general. Solo se aplicó en 2017 en Cataluña.",
+   "calc": false
+  },
+  {
+   "id": "tc",
+   "nombre": "Tribunal Constitucional",
+   "grupo": "Instituciones",
+   "texto": "Intérprete supremo de la Constitución: controla que leyes y normas la respeten y resuelve recursos de amparo y conflictos entre el Estado y las comunidades.",
+   "calc": false
+  },
+  {
+   "id": "turnismo",
+   "nombre": "Turnismo",
+   "grupo": "Historia",
+   "texto": "Pacto no escrito de la Restauración por el que conservadores (Cánovas) y liberales (Sagasta) se alternaban en el Gobierno, con elecciones arregladas por el Gobierno entrante.",
+   "calc": false
+  },
+  {
+   "id": "caciquismo",
+   "nombre": "Caciquismo y pucherazo",
+   "grupo": "Historia",
+   "texto": "Red de influencias locales (caciques) que manipulaba el voto en la Restauración; el fraude electoral se conocía como «pucherazo».",
+   "calc": false
+  },
+  {
+   "id": "carlismo",
+   "nombre": "Carlismo",
+   "grupo": "Historia",
+   "texto": "Movimiento tradicionalista y legitimista que defendía los derechos al trono de Carlos María Isidro y sus descendientes, con base en el norte (País Vasco, Navarra y Cataluña interior).",
+   "calc": false
+  },
+  {
+   "id": "dictadura",
+   "nombre": "Dictadura",
+   "grupo": "Historia",
+   "texto": "Régimen en el que el poder se concentra en una persona o grupo sin elecciones libres ni división de poderes. España vivió la de Primo de Rivera (1923-1930) y la de Franco (1939-1975).",
+   "calc": false
+  },
+  {
+   "id": "frentepopular",
+   "nombre": "Frente Popular",
+   "grupo": "Historia",
+   "texto": "Alianza electoral de izquierdas (republicanos, PSOE, PCE y otros) que ganó las elecciones de febrero de 1936.",
+   "calc": false
+  },
+  {
+   "id": "leyesfundamentales",
+   "nombre": "Leyes Fundamentales",
+   "grupo": "Historia",
+   "texto": "Conjunto de normas que hacían las veces de constitución del franquismo (Fuero de los Españoles, Ley de Sucesión, Ley Orgánica del Estado…).",
+   "calc": false
+  },
+  {
+   "id": "transicion",
+   "nombre": "Transición",
+   "grupo": "Historia",
+   "texto": "Proceso de paso de la dictadura a la democracia (1975-1982), basado en el consenso entre reformistas del régimen y la oposición democrática, con la Constitución de 1978 como principal resultado.",
+   "calc": false
+  },
+  {
+   "id": "reformapolitica",
+   "nombre": "Ley para la Reforma Política",
+   "grupo": "Historia",
+   "texto": "Ley de 1976 que permitió pasar del régimen franquista a una democracia utilizando las propias instituciones del régimen. Fue aprobada por las Cortes franquistas y ratificada en referéndum.",
+   "calc": false
+  },
+  {
+   "id": "moncloa",
+   "nombre": "Pactos de la Moncloa",
+   "grupo": "Historia",
+   "texto": "Acuerdos de octubre de 1977 entre Gobierno, partidos y sindicatos para controlar la inflación y la crisis, con reformas políticas y sociales. Simbolizaron el consenso de la Transición.",
+   "calc": false
+  },
+  {
+   "id": "bipartidismo",
+   "nombre": "Bipartidismo",
+   "grupo": "Historia",
+   "texto": "Dominio de dos grandes partidos (PSOE y PP) que se alternaron en el poder desde 1982. Se rompe en 2015 con la entrada de nuevas fuerzas.",
+   "calc": false
+  },
+  {
+   "id": "pactos",
+   "nombre": "Pactos de gobierno y apoyos parlamentarios",
+   "grupo": "Gobierno",
+   "texto": "Cuando ningún partido alcanza la mayoría absoluta, el candidato necesita acuerdos con otros grupos, ya sea en un Gobierno de coalición o con un apoyo externo (investidura y presupuestos).",
+   "calc": false
+  }
+ ]
+}
