@@ -71,6 +71,7 @@ DIP_FILE = DATA / "diputados.json"
 TRANS_FILE = DATA / "transicion.json"
 HIST_FILE = DATA / "historia.json"
 LEG_FILE = DATA / "legislaturas.json"
+DATOS_FILE = DATA / "datos.json"
 RESULTS_FILE = DATA / "resultados.json"
 FLAG_DIR = BASE / "static" / "flags"
 CONGRESS_SEATS = 350
@@ -509,6 +510,10 @@ def create_app() -> Flask:
             return jsonify({"error": str(e)}), 400
         return jsonify(doc)
 
+    @app.get("/api/datos")
+    def api_datos():
+        return jsonify(cached(DATOS_FILE))
+
     @app.get("/api/legislaturas")
     def api_legislaturas():
         leg = json.loads(json.dumps(cached(LEG_FILE)))
@@ -840,6 +845,9 @@ def validate() -> list[str]:
     errors += [f"mundo.json: id duplicado '{i}'" for i in set(ids) if ids.count(i) > 1]
     for c in w["paises"]:
         errors += [f"mundo.json: {c['id']}: organización desconocida '{o}'" for o in c["orgs"] if o not in w["orgs"]]
+    for a in _read(DATOS_FILE)["autonomicas"]:
+        if sum(p["e"] for p in a["partidos"]) != a["total"]:
+            errors.append(f"datos.json: {a['id']}: los escaños no suman {a['total']}")
     h = _read(HIST_FILE)
     cids = {c["id"] for c in h["conceptos"]}
     eras = {e["id"] for e in h["eras"]}
@@ -895,6 +903,7 @@ def all_links() -> list[tuple[str, str]]:
     out |= {(a["wiki"], k) for k, a in _read(AUTO_FILE).items()}
     out |= {(u, "enlaces") for g in _read(LINKS_FILE) for _l, u in g["links"]}
     out |= {(p["web"], "partido:" + p["id"]) for p in _read(PARTY_FILE)["partidos"]}
+    out |= {(u, "datos:" + a["id"]) for a in _read(DATOS_FILE)["autonomicas"] for _, u in a["fuentes"]}
     out |= {(c["web"], "mundo:" + c["id"]) for c in _read(WORLD_FILE)["paises"] if c["web"].startswith("http")}
     return sorted(out)
 

@@ -1,0 +1,309 @@
+{
+ "aviso": "Datos tomados de prensa y Wikipedia (fuentes enlazadas en cada bloque), consultados el 1-dic-2026. Contrastar con las juntas electorales y los boletines oficiales antes de citarlos.",
+ "autonomicas": [
+  {
+   "id": "extremadura",
+   "nombre": "Extremadura",
+   "fecha": "2025-12-21",
+   "total": 65,
+   "mayoria": 33,
+   "participacion": 60.8,
+   "partidos": [
+    {
+     "n": "PP",
+     "e": 29,
+     "c": "#1e8fd5"
+    },
+    {
+     "n": "PSOE",
+     "e": 18,
+     "c": "#e30613"
+    },
+    {
+     "n": "Vox",
+     "e": 11,
+     "c": "#63be21"
+    },
+    {
+     "n": "Unidos por Extremadura",
+     "e": 7,
+     "c": "#9b2d8e"
+    }
+   ],
+   "nota": "Gana el PP de María Guardiola sin mayoría absoluta; el PSOE cae a su mínimo (de 28 a 18). La investidura de Guardiola falló en marzo de 2026; consta una votación posterior en abril: verificar el resultado final.",
+   "fuentes": [
+    [
+     "Wikipedia (EN)",
+     "https://en.wikipedia.org/wiki/2025_Extremaduran_regional_election"
+    ],
+    [
+     "RTVC",
+     "https://rtvc.es/resultado-de-las-elecciones-en-extremadura-21-de-diciembre-de-2025/"
+    ]
+   ]
+  },
+  {
+   "id": "aragon",
+   "nombre": "Aragón",
+   "fecha": "2026-02-08",
+   "total": 67,
+   "mayoria": 34,
+   "participacion": 65.09,
+   "partidos": [
+    {
+     "n": "PP",
+     "e": 26,
+     "c": "#1e8fd5"
+    },
+    {
+     "n": "PSOE",
+     "e": 18,
+     "c": "#e30613"
+    },
+    {
+     "n": "Vox",
+     "e": 14,
+     "c": "#63be21"
+    },
+    {
+     "n": "CHA",
+     "e": 6,
+     "c": "#2a9d6e"
+    },
+    {
+     "n": "Aragón-Teruel Existe",
+     "e": 2,
+     "c": "#e0a400"
+    },
+    {
+     "n": "IU-Movimiento Sumar",
+     "e": 1,
+     "c": "#c2185b"
+    }
+   ],
+   "nota": "Jorge Azcón (PP) fue investido presidente el 29-abr-2026 con 39 votos: PP (26) y Vox (13), según Wikipedia. Vox duplica escaños (de 7 a 14).",
+   "fuentes": [
+    [
+     "Wikipedia (EN)",
+     "https://en.wikipedia.org/wiki/2026_Aragonese_regional_election"
+    ],
+    [
+     "Newtral",
+     "https://www.newtral.es/resultados-elecciones-aragon-2026/20260208/"
+    ]
+   ]
+  },
+  {
+   "id": "cyl",
+   "nombre": "Castilla y León",
+   "fecha": "2026-03-15",
+   "total": 82,
+   "mayoria": 42,
+   "participacion": 65.6,
+   "partidos": [
+    {
+     "n": "PP",
+     "e": 33,
+     "c": "#1e8fd5"
+    },
+    {
+     "n": "PSOE",
+     "e": 30,
+     "c": "#e30613"
+    },
+    {
+     "n": "Vox",
+     "e": 14,
+     "c": "#63be21"
+    },
+    {
+     "n": "UPL",
+     "e": 3,
+     "c": "#7a1f3d"
+    },
+    {
+     "n": "Soria ¡Ya!",
+     "e": 1,
+     "c": "#e0a400"
+    },
+    {
+     "n": "Por Ávila",
+     "e": 1,
+     "c": "#888"
+    }
+   ],
+   "nota": "Gana el PP de Alfonso Fernández Mañueco; necesita a Vox para gobernar. El PSOE sube dos escaños. Escrutinio ≥99 % en la fuente.",
+   "fuentes": [
+    [
+     "RTVC",
+     "https://rtvc.es/elecciones-autonomicas-en-castilla-y-leon-15-marzo-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "andalucia",
+   "nombre": "Andalucía",
+   "fecha": "2026-05-17",
+   "total": 109,
+   "mayoria": 55,
+   "participacion": null,
+   "partidos": [
+    {
+     "n": "PP",
+     "e": 53,
+     "c": "#1e8fd5"
+    },
+    {
+     "n": "PSOE",
+     "e": 28,
+     "c": "#e30613"
+    },
+    {
+     "n": "Vox",
+     "e": 15,
+     "c": "#63be21"
+    },
+    {
+     "n": "Adelante Andalucía",
+     "e": 8,
+     "c": "#2e8b57"
+    },
+    {
+     "n": "Por Andalucía",
+     "e": 5,
+     "c": "#c2185b"
+    }
+   ],
+   "nota": "Juanma Moreno (PP) gana pero se queda a 2 escaños de la mayoría absoluta (55), por lo que depende de Vox. Candidata del PSOE: María Jesús Montero.",
+   "fuentes": [
+    [
+     "Diario de León",
+     "https://www.diariodeleon.es/nacional/260517/2085312/cuatro-cuatro-moreno-queda-mayoria-andalucia-tambien-dependera-vox-extremadura-aragon-cyl.html"
+    ]
+   ]
+  }
+ ],
+ "economia": {
+  "titulo": "Presupuestos y cuentas públicas",
+  "aviso": "Cifras del Gobierno de nov-2025 (previsiones). Los Presupuestos de 2023 seguían prorrogados entonces; no he podido confirmar si se aprobaron los de 2026: verificar.",
+  "cifras": [
+   {
+    "k": "Techo de gasto 2026",
+    "v": "212.026 M€",
+    "n": "sin fondos europeos; 216.177 M€ con ellos (+8,5 % sobre 2025)"
+   },
+   {
+    "k": "Déficit objetivo 2026",
+    "v": "2,1 % del PIB",
+    "n": "todas las administraciones"
+   },
+   {
+    "k": "Deuda pública prevista",
+    "v": "100,9 % del PIB",
+    "n": "bajaría al 99 % en 2028"
+   },
+   {
+    "k": "Ingresos tributarios 2025",
+    "v": "> 325.000 M€",
+    "n": "estimación; +8,5 % en 2026"
+   }
+  ],
+  "fuentes": [
+   [
+    "Ara.cat (18-nov-2025)",
+    "https://es.ara.cat/economia/macroeconomia/gobierno-espanol-aprueba-techo-gasto-record-212-026-millones-euros_1_5565476.html"
+   ]
+  ]
+ },
+ "estado_cifras": [
+  {
+   "k": "Diputados",
+   "v": "350",
+   "n": "mayoría absoluta: 176"
+  },
+  {
+   "k": "Circunscripciones",
+   "v": "52",
+   "n": "50 provincias + Ceuta y Melilla"
+  },
+  {
+   "k": "Comunidades autónomas",
+   "v": "17 + 2",
+   "n": "ciudades autónomas: Ceuta y Melilla"
+  },
+  {
+   "k": "Municipios",
+   "v": "≈ 8.100",
+   "n": "aprox.; verificar con el INE"
+  },
+  {
+   "k": "Eurodiputados de España",
+   "v": "61",
+   "n": "Parlamento Europeo (legislatura 2024-29)"
+  },
+  {
+   "k": "Plazo máximo de investidura",
+   "v": "2 meses",
+   "n": "desde la 1.ª votación, art. 99.5 CE"
+  },
+  {
+   "k": "Barrera electoral",
+   "v": "3 %",
+   "n": "de los votos válidos en la circunscripción"
+  },
+  {
+   "k": "Escaños mínimos por provincia",
+   "v": "2",
+   "n": "Ceuta y Melilla: 1"
+  }
+ ],
+ "calendario": [
+  {
+   "fecha": "2026-12-04",
+   "hasta": "2026-12-07",
+   "t": "Escrutinio definitivo por las Juntas Electorales Provinciales (incluye voto exterior; puede cambiar algún escaño)",
+   "estado": "previsto"
+  },
+  {
+   "fecha": "2026-12-08",
+   "t": "Proclamación de electos y entrega de credenciales (a partir de esta fecha)",
+   "estado": "previsto"
+  },
+  {
+   "fecha": "2026-12-23",
+   "t": "Constitución del Congreso y del Senado, 10:00 (elección de las Mesas) — información de Moncloa",
+   "estado": "previsto"
+  },
+  {
+   "fecha": "2026-12-28",
+   "hasta": "2026-12-31",
+   "t": "Ronda de consultas del Rey en La Zarzuela (sin fecha cerrada; puede pasar a enero)",
+   "estado": "sin confirmar"
+  },
+  {
+   "fecha": "2027-01-06",
+   "t": "Pascua Militar: si el nuevo Gobierno no ha tomado posesión, Sánchez seguiría en funciones",
+   "estado": "referencia"
+  },
+  {
+   "fecha": "2027-01-01",
+   "t": "Debate de investidura de Feijóo: enero de 2027, sin día fijado (la prensa apunta incluso a la segunda quincena)",
+   "estado": "sin confirmar",
+   "aprox": true
+  }
+ ],
+ "calendario_fuentes": [
+  [
+   "El Confidencial Digital",
+   "https://www.elconfidencialdigital.com/monarquia/espana/calendario-29-n-feijoo-encara-investidura-enero/202611301749521507080.html"
+  ],
+  [
+   "El Diario de Madrid",
+   "https://www.eldiariodemadrid.es/politica/calendario-investidura-fechas-clave-nuevo-gobierno-38-diputados-que-representaran-madrid/20261130114248148363.html"
+  ],
+  [
+   "Mundiario",
+   "https://www.mundiario.com/politica/investidura-feijoo-calendario-plazos-que-tiene-que-pasar-ahora-formar-gobierno-espana/20261130055901455771.html"
+  ]
+ ]
+}

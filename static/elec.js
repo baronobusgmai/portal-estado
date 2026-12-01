@@ -15,7 +15,7 @@
     const s26 = id => R && R.partidos[id] && R.partidos[id].escanos != null ? R.partidos[id].escanos : null;
     const s23 = id => (R && R.base2023[id]) || 0;
     const hasData = () => ORDER.some(id => s26(id) != null);
-    const fmt = (v, d = 1) => v == null ? "—" : Number(v).toLocaleString("es-ES", { maximumFractionDigits: d });
+    const fmt = (v, d = 1) => v == null ? "—" : Number(v).toLocaleString("es-ES", { maximumFractionDigits: (Number(v) > 99 && Number(v) < 100) ? 2 : d });
     const now = () => Date.now() + offset;
 
     // ---------- hemiciclo genérico

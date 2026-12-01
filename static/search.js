@@ -12,7 +12,7 @@
     if (IDX) return IDX;
     if (loading) return loading;
     loading = (async () => {
-      const [dip, w, h, ex] = await Promise.all([jget("/api/diputados"), jget("/api/world"), jget("/api/historia"), jget("/api/extra")]);
+      const [dip, w, h, ex, dk] = await Promise.all([jget("/api/diputados"), jget("/api/world"), jget("/api/historia"), jget("/api/extra"), jget("/api/datos")]);
       const P = window.Portal, X = [];
       if (P) P.state.nodes.forEach(n => X.push({ k: "Institución", t: n.name, s: (n.holders || []).map(h => h.name).filter(Boolean).join(", "), q: n.name + " " + (n.holders || []).map(h => h.name).join(" ") + " " + (n.summary || ""), go: () => { tab("inst"); P.openNode(n.id); } }));
       if (dip) dip.diputados.forEach(d => X.push({ k: "Diputado/a", t: d.nombre, s: `${d.grupo.toUpperCase()} · ${d.circ}`, q: d.nombre + " " + d.circ + " " + d.grupo + " " + d.marca, go: () => { tab("parl"); setq("#dip-q", d.nombre); document.querySelector("#dip-t").scrollIntoView({ behavior: "smooth" }); } }));
@@ -21,6 +21,9 @@
         h.eventos.forEach(e => X.push({ k: "Historia", t: `${e.anio} · ${e.titulo}`, s: e.fecha, q: e.titulo + " " + e.texto + " " + e.anio, go: () => { tab("historia"); document.querySelector('[data-hs="cron"]').click(); setq("#h-q", e.titulo); } })); }
       if (ex) { ex.partidos.forEach(p => X.push({ k: "Partido", t: `${p.siglas} · ${p.nombre}`, s: p.ideologia || "", q: p.siglas + " " + p.nombre + " " + (p.lider || ""), go: () => { tab("parl"); document.querySelector("#parties").scrollIntoView({ behavior: "smooth" }); } }));
         Object.entries(ex.autonomias || {}).forEach(([id, a]) => X.push({ k: "Autonomía", t: a.nombre || id, s: `${a.capital} · ${a.partido}`, q: (a.nombre || id) + " " + a.capital + " " + a.partido, go: () => { tab("auto"); P && P.openNode(id); } })); }
+      if (dk) { dk.autonomicas.forEach(a => X.push({ k: "Autonómicas", t: `${a.nombre} · ${a.fecha.slice(0, 4)}`, s: a.partidos.slice(0, 3).map(p => p.n + " " + p.e).join(", "), q: a.nombre + " " + a.nota + " autonomicas", go: () => { tab("datos"); } }));
+        dk.calendario.forEach(c => X.push({ k: "Calendario", t: c.t.slice(0, 80), s: c.fecha, q: c.t + " investidura calendario", go: () => tab("datos") }));
+        dk.estado_cifras.concat(dk.economia.cifras).forEach(c => X.push({ k: "Dato", t: `${c.k}: ${c.v}`, s: c.n, q: c.k + " " + c.n, go: () => tab("datos") })); }
       IDX = X; return X;
     })();
     return loading;

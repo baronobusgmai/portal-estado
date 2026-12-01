@@ -124,3 +124,11 @@ def test_legislaturas_export_import(tmp_path, monkeypatch):
         assert sum(e["escanos"].values()) <= 350
     assert c.get("/api/export").status_code == 200  # loopback = admin en local
     assert A.seed_data() == []                      # sin PORTAL_DATA_DIR no hace nada
+
+
+def test_datos():
+    import app as A
+    c = A.create_app().test_client()
+    d = c.get("/api/datos").get_json()
+    assert len(d["autonomicas"]) == 4 and d["calendario"]
+    assert not [e for e in A.validate() if "datos" in e]

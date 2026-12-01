@@ -29,6 +29,7 @@
     <button class="tab" data-view="parl">Congreso y partidos</button>
     <button class="tab" data-view="world">Mundo</button>
     <button class="tab" data-view="links">Enlaces</button>
+    <button class="tab" data-view="datos">Datos clave</button>
     <button class="tab" data-view="historia">Historia y conceptos</button>
     <button class="tab" data-view="cambios">Cambios y transición</button>
     <button class="tab" data-view="gallery">Infografías</button>
@@ -151,6 +152,21 @@
     <div id="linkdir"></div>
   </div>
 
+  <div id="view-datos" class="view" hidden>
+    <h2 class="vt">Calendario hacia el nuevo Gobierno</h2>
+    <p class="vs" id="dk-aviso"></p>
+    <ol id="dk-cal" class="trline"></ol>
+    <p class="vs" id="dk-calsrc"></p>
+    <h2 class="vt">Elecciones autonómicas 2025-2026</h2>
+    <div id="dk-aut" class="ggrid"></div>
+    <h2 class="vt" id="dk-etit"></h2>
+    <p class="vs" id="dk-eav"></p>
+    <div id="dk-eco" class="statgrid"></div>
+    <p class="vs" id="dk-esrc"></p>
+    <h2 class="vt">El Estado en cifras</h2>
+    <div id="dk-est" class="statgrid"></div>
+  </div>
+
   <div id="view-historia" class="view" hidden>
     <h2 class="vt">Historia política de España</h2>
     <p class="vs" id="h-aviso"></p>
@@ -209,6 +225,7 @@
   <script src="{{ url_for('static', filename='cambios.js') }}"></script>
   <script src="{{ url_for('static', filename='historia.js') }}"></script>
   <script src="{{ url_for('static', filename='comparador.js') }}"></script>
+  <script src="{{ url_for('static', filename='datos.js') }}"></script>
   <script src="{{ url_for('static', filename='search.js') }}"></script>
 </body>
 </html>

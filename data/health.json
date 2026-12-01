@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-11-30T08:00:31",
+ "checked_at": "2026-12-01T08:00:29",
  "data_valid": true,
  "errors": [],
  "offline": false,
- "links_total": 191,
- "links_ok": 169,
+ "links_total": 193,
+ "links_ok": 170,
  "broken": [
   {
    "node": "ca-clm",
@@ -22,6 +22,12 @@
    "node": "mundo:kr",
    "url": "https://english.president.go.kr",
    "status": "ERR URLError",
+   "ok": false
+  },
+  {
+   "node": "partido:adelante",
+   "url": "https://es.wikipedia.org/wiki/Adelante_Andalucía",
+   "status": "ERR UnicodeEncodeError",
    "ok": false
   },
   {
@@ -67,27 +73,21 @@
    "ok": false
   },
   {
-   "node": "partido:upn",
-   "url": "https://upn.org",
-   "status": "ERR URLError",
-   "ok": false
-  },
-  {
    "node": "ca-murcia",
    "url": "https://www.asambleamurcia.es",
    "status": 400,
    "ok": false
   },
   {
-   "node": "ca-cyl",
-   "url": "https://www.cortescyl.es",
-   "status": "ERR URLError",
+   "node": "ca-clm",
+   "url": "https://www.castillalamancha.es",
+   "status": "ERR RemoteDisconnected",
    "ok": false
   },
   {
-   "node": "m-exteriores",
-   "url": "https://www.exteriores.gob.es",
-   "status": "ERR TimeoutError",
+   "node": "ca-cyl",
+   "url": "https://www.cortescyl.es",
+   "status": "ERR URLError",
    "ok": false
   },
   {
@@ -136,6 +136,12 @@
    "node": "partido:psn-psoe",
    "url": "https://www.socialistasdenavarra.es",
    "status": "ERR URLError",
+   "ok": false
+  },
+  {
+   "node": "m-transportes",
+   "url": "https://www.transportes.gob.es",
+   "status": 404,
    "ok": false
   }
  ],

@@ -3,7 +3,7 @@
   "legislatura": "XVI (provisional)",
   "actualizado": "2026-11-30",
   "fuente": "Listado de agencia (Infobae/Europa Press, 30-nov-2026); retribuciones: congreso.es (cuantías 2026, brutas mensuales)",
-  "aviso": "Lista PROVISIONAL tomada de prensa: suma 351 nombres frente a 350 escaños y hay desajustes en Baleares, Madrid, Murcia y Las Palmas; PSOE 117 vs 116 y Vox 51 vs 52 en el escrutinio. Verificar con el BOE/Congreso cuando se proclamen los electos.",
+  "aviso": "Lista PROVISIONAL tomada de prensa: suma 351 nombres frente a 350 escaños y hay desajustes en Baleares, Murcia y Las Palmas (Madrid cuadra: 38 escaños en 2026 según El Diario de Madrid); PSOE 117 vs 116 y Vox 51 vs 52 en el escrutinio. Verificar con el BOE/Congreso cuando se proclamen los electos.",
   "retribuciones": {
    "asignacion_constitucional": 3366.99,
    "indemnizacion_madrid": 1032.38,
@@ -3756,13 +3756,13 @@
   },
   {
    "id": "alberto-nunez",
-   "nombre": "Alberto Núñez",
+   "nombre": "Alberto Núñez Feijóo",
    "circ": "Madrid",
    "grupo": "pp",
    "marca": "",
    "estado": "activo",
    "cargo": "",
-   "nota": "nombre incompleto en la fuente",
+   "nota": "",
    "historial": [
     {
      "fecha": "2026-11-29",
@@ -3896,7 +3896,7 @@
   },
   {
    "id": "mar-sanchez",
-   "nombre": "Mar Sánchez",
+   "nombre": "María del Mar Sánchez Sierra",
    "circ": "Madrid",
    "grupo": "pp",
    "marca": "",
@@ -3936,7 +3936,7 @@
   },
   {
    "id": "paloma-martin-martin",
-   "nombre": "Paloma Martín Martín",
+   "nombre": "Paloma Martín",
    "circ": "Madrid",
    "grupo": "pp",
    "marca": "",
@@ -3956,7 +3956,7 @@
   },
   {
    "id": "ildefonso-castro",
-   "nombre": "Ildefonso Castro",
+   "nombre": "Ildefonso Castro López",
    "circ": "Madrid",
    "grupo": "pp",
    "marca": "",
@@ -3996,7 +3996,7 @@
   },
   {
    "id": "enrique-nunez",
-   "nombre": "Enrique Núñez",
+   "nombre": "José Enrique Núñez Guijarro",
    "circ": "Madrid",
    "grupo": "pp",
    "marca": "",
@@ -4236,7 +4236,7 @@
   },
   {
    "id": "arantzazu-figueroa",
-   "nombre": "Arantzazu Figueroa",
+   "nombre": "Aránzazu Figueroa Toledo",
    "circ": "Madrid",
    "grupo": "psoe",
    "marca": "",
@@ -4316,7 +4316,7 @@
   },
   {
    "id": "montserrat-lluis",
-   "nombre": "Montserrat Lluís",
+   "nombre": "Montserrat Lluís Serret",
    "circ": "Madrid",
    "grupo": "vox",
    "marca": "",
@@ -4336,7 +4336,7 @@
   },
   {
    "id": "juan-sergio-redondo",
-   "nombre": "Juan Sergio Redondo",
+   "nombre": "Juan Sergio Redondo Pacheco",
    "circ": "Madrid",
    "grupo": "vox",
    "marca": "",
@@ -4356,7 +4356,7 @@
   },
   {
    "id": "pepa-millan",
-   "nombre": "Pepa Millán",
+   "nombre": "Pepa Millán Parro",
    "circ": "Madrid",
    "grupo": "vox",
    "marca": "",
@@ -4396,7 +4396,7 @@
   },
   {
    "id": "maria-de-la-cabeza-ruiz",
-   "nombre": "María de la Cabeza Ruiz",
+   "nombre": "María de la Cabeza Ruiz Solás",
    "circ": "Madrid",
    "grupo": "vox",
    "marca": "",
@@ -4456,7 +4456,7 @@
   },
   {
    "id": "eduardo-rubino",
-   "nombre": "Eduardo Rubiño",
+   "nombre": "Eduardo Fernández Rubiño",
    "circ": "Madrid",
    "grupo": "fa",
    "marca": "Más Madrid",
@@ -4476,7 +4476,7 @@
   },
   {
    "id": "antonio-valero",
-   "nombre": "Antonio Valero",
+   "nombre": "Juan Antonio Valero Morales",
    "circ": "Madrid",
    "grupo": "fa",
    "marca": "IU",

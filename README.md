@@ -175,3 +175,6 @@ Por defecto el disco de Render es efímero. Opciones:
 
 ## Otras utilidades
 Comparador de legislaturas y simulador de mayorías (pestaña Congreso), buscador global (`/` o botón «Buscar»), botón «Imprimir» (hoja de estilos de impresión), aviso de novedades en «Cambios y transición», revisión semanal de enlaces (`.github/workflows/links.yml`).
+
+## Datos clave
+Pestaña «Datos clave» (`data/datos.json`, API `/api/datos`): calendario previsto hacia el nuevo Gobierno (fechas de prensa del 30-nov, no oficiales), elecciones autonómicas 2025-26 (Extremadura, Aragón, Castilla y León, Andalucía) con fuentes enlazadas, cuentas públicas (previsiones de nov-2025) y el Estado en cifras. Los hitos de `transicion.json` se han rellenado con esas fechas previstas.
